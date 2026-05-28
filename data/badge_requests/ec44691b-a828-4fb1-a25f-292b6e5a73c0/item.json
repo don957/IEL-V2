@@ -1,0 +1,20 @@
+{
+  "id": "ec44691b-a828-4fb1-a25f-292b6e5a73c0",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-15T18:34:34.634042Z",
+  "updated_at": "2025-08-16T03:22:24.091485Z",
+  "doc_id": null,
+  "user_id": "e154dfd1-d224-411c-9510-17390593a4d5",
+  "badge_id": "507ac143-52fb-41d2-9d22-98887300cab9",
+  "form_entry_id": "821cc63b-1cd0-442c-8b74-2a8a2bb37213",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/56ffe7c-IEL%20Badges%20%2823%29.png": "assets/1-IEL_Badges__23_.png",
+    "public/56ffe7c-IEL Badges (23).png": "assets/1-IEL_Badges__23_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/56ffe7c-IEL%20Badges%20%2823%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/jlindenstraus\" class=\"underline text-blue-600\">Jessica Lindenstraus</a></div><div><b>Badge:</b> <a href=\"/badge/507ac143-52fb-41d2-9d22-98887300cab9\" class=\"underline text-blue-600\">Strategic Advisor</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>One challenge I anticipate is to prepare a policy pitch that includes community voices while also appealing to the interests of the decision-maker. While New York elected officials largely support community schools, I would like to advocate for the protection of federal grants our community schools rely on. So far, I&#39;ve signed petitions and sent letters, but I&#39;d like to use data and research to support the importance of this issue and how it addresses other federal priorities.</p><p></p><p>I liked Javier&#39;s strategy of utilizing networks to secure meetings and attention of decision-makers. This reminds me of the sign-on approach, where decision-makers may feel pressure to support a policy when high-profile individuals or organizations support it. I definitely think this approach would be effective in elevating a policy issue to a busy decision-maker&#39;s attention.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

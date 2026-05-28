@@ -1,0 +1,20 @@
+{
+  "id": "bb88b749-f3df-41e6-ac48-23871b60f8d2",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-12T00:42:34.673087Z",
+  "updated_at": "2026-02-16T16:33:39.668700Z",
+  "doc_id": null,
+  "user_id": "880808ee-9df1-4054-a69a-ed44db948667",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "3a3e6a6d-edca-4246-8c75-4a1189dbf131",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/dorcas-anima-donkor\" class=\"underline text-blue-600\">Dorcas Anima Donkor</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your learnings here!:</div><div class=\"flex flex-col gap-2\"><p>How do these resources contribute to our understanding of grassroots movements?</p><p>These resources provide members with an opportunity to have constructive conversations.</p><p></p><p>How could these tools or strategies be applied to organizing within your own community or school?</p><p>By bringing people together to engage in conversations centered on issues critical to community growth, we create space for collective learning and action. My community includes teachers, students, and families. Too often, students may feel that their voices are overlooked simply because of their age. Through shared practices and intentional dialogue, all members of the community, including students, are empowered to contribute their perspectives, knowledge, and resources. These collective contributions can play a meaningful role in shaping and advancing policies that better serve our communities.</p><p></p><p>What are the strengths and limitations of the shared resources in terms of practical application?</p><p>Shared resources promote equity of thought and contributions. All members will feel heard since everyone is given the chance contribute and share their knowledge on the topic. It also creates a supportive environment, which makes members gain insights from one another. Altogether, it promotes shared knowledge. </p><p>The downside may be that if it is not well-regulated, discussions may go on and on without proper resolution. Despite it being a way for multiple voices, if not well regulated, members who have power may hijack the convesations suppressed voices.</p><p></p><p></p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

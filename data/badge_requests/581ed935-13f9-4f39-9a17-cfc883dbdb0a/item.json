@@ -1,0 +1,20 @@
+{
+  "id": "581ed935-13f9-4f39-9a17-cfc883dbdb0a",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-03-03T07:01:56.420508Z",
+  "updated_at": "2026-03-03T14:25:42.862406Z",
+  "doc_id": null,
+  "user_id": "caf2b3f9-abce-4bc2-ba4c-a3fb0e68d0b0",
+  "badge_id": "3d05231d-97d8-414e-8d65-087456626644",
+  "form_entry_id": "0560888b-0d5b-41a7-ad2e-131803ce9d70",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/dd38278-IEL%20Badges%20%288%29.png": "assets/1-IEL_Badges__8_.png",
+    "public/dd38278-IEL Badges (8).png": "assets/1-IEL_Badges__8_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/dd38278-IEL%20Badges%20%288%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/rachel-amstutz\" class=\"underline text-blue-600\">Rachel Amstutz</a></div><div><b>Badge:</b> <a href=\"/badge/3d05231d-97d8-414e-8d65-087456626644\" class=\"underline text-blue-600\">Knowledge Builder</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contributions here!:</div><div class=\"flex flex-col gap-2\"><p>By the time I got to this one (I&#39;ve been super sick, hospitalized, etc), the team had completed an outstanding concept map and the board was locked.  I read through all the contributions and first sought to add a &quot;big rock.&quot;  However, I found that the team really had those covered.  I was tossing around an idea related to collaborating with other groups to identify political allies and those who might need to hear the message more/better/often to understand and consider supporting. But I couldn&#39;t really decide where that fit. In my mind, it&#39;s about networking with like-minded groups to advocate at the federal/state/local level with the key decisions makers.  </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

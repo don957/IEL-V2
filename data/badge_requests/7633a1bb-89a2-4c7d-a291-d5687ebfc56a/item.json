@@ -1,0 +1,20 @@
+{
+  "id": "7633a1bb-89a2-4c7d-a291-d5687ebfc56a",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-11T02:24:44.347423Z",
+  "updated_at": "2025-08-11T13:29:54.148062Z",
+  "doc_id": null,
+  "user_id": "fba9b897-fe75-47f2-8f22-1d9394e171b2",
+  "badge_id": "bef11cc6-3c2b-435f-a893-97df9d17ab2a",
+  "form_entry_id": "ea23432c-9307-4018-85f2-e0be2622d54a",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/1605398-IEL%20Badges%20%289%29.png": "assets/1-IEL_Badges__9_.png",
+    "public/1605398-IEL Badges (9).png": "assets/1-IEL_Badges__9_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/1605398-IEL%20Badges%20%289%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/schylar-meadows\" class=\"underline text-blue-600\">Schylar Meadows</a></div><div><b>Badge:</b> <a href=\"/badge/bef11cc6-3c2b-435f-a893-97df9d17ab2a\" class=\"underline text-blue-600\">Problem Solver</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>It was an excellent shared learning experience to see what resources have worked for others. I found it on trend that You Tube as a social media platform is a &quot;go to&quot; resource. I like the idea that we shared resources through the lens of a certain idea or issue we may have worked on in the past or are working on now. I will utilize the crowd sourced resource idea in my policy work. This in itself could be a great tool for engagement and coalition building! </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

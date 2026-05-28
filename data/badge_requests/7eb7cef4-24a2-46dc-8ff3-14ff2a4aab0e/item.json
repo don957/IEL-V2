@@ -1,0 +1,20 @@
+{
+  "id": "7eb7cef4-24a2-46dc-8ff3-14ff2a4aab0e",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-20T18:05:33.084749Z",
+  "updated_at": "2025-08-20T19:20:22.843826Z",
+  "doc_id": null,
+  "user_id": "15fc03c0-d1cd-4acd-8b1b-fb145d00c0dc",
+  "badge_id": "1b2ce000-0095-4555-bb84-22f9280efe02",
+  "form_entry_id": "b5c50642-3ed4-42ef-a2fc-bb930818c027",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png": "assets/1-IEL_Badges__24_.png",
+    "public/ed2e425-IEL Badges (24).png": "assets/1-IEL_Badges__24_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/tiffany-gipson\" class=\"underline text-blue-600\">Tiffany Gipson</a></div><div><b>Badge:</b> <a href=\"/badge/1b2ce000-0095-4555-bb84-22f9280efe02\" class=\"underline text-blue-600\">Solution Architect</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>There are 2 challenges I believe we will have to strategize around - 1) the mistaken narrative that the community schools strategy is only for underperforming schools, and 2) the lack of understanding of how to leverage expanded learning as a critical pillar and prototype space for the exploration of the school community&#39;s new way of being.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

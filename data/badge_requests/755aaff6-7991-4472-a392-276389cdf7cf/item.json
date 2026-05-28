@@ -1,0 +1,20 @@
+{
+  "id": "755aaff6-7991-4472-a392-276389cdf7cf",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-17T19:58:54.856451Z",
+  "updated_at": "2025-08-19T01:38:57.011124Z",
+  "doc_id": null,
+  "user_id": "c70ff365-8820-4a16-a9d2-0fbd1ba0943b",
+  "badge_id": "3d05231d-97d8-414e-8d65-087456626644",
+  "form_entry_id": "c4a73739-d798-48b1-ab2f-0f4d13e212b5",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/dd38278-IEL%20Badges%20%288%29.png": "assets/1-IEL_Badges__8_.png",
+    "public/dd38278-IEL Badges (8).png": "assets/1-IEL_Badges__8_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/dd38278-IEL%20Badges%20%288%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/robert-popik\" class=\"underline text-blue-600\">Robert Popik</a></div><div><b>Badge:</b> <a href=\"/badge/3d05231d-97d8-414e-8d65-087456626644\" class=\"underline text-blue-600\">Knowledge Builder</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contributions here!:</div><div class=\"flex flex-col gap-2\"><p>Through the resources and insights shared by IEL as well as our cohort members within this module, I’ve begun to assess what stakeholders my own community school engages at the decision making table and at what level we engage them. Currently, we engage teachers, staff, students, and core CBO partnerships at a high level. Parents and families have remained at mid-level engagement, leaving alumni and unaffiliated small businesses and organizations in the community at a low-engagement level. The mid to low level engagement of these stakeholders is an area that we have begun to discuss at a surface level within the school leadership team, but going forward I hope to strategize with our leadership on how to more intentionally engage parents, alumni, and small business, not just on outcomes of initiatives but with real opportunities that cultivate ownership within the school community. </p><p></p><p>Through the first 3 modules, I am also finding that the way the community school model plays out within my own school community is quite “top-down” as opposed to the various grassroots movements we have discussed so far. Perhaps, there will always be an element of “top-down” decision making within community schools, simply given the fact that schools are hierarchical institutions. How can school leaders drive grassroots movements within neighborhoods and school communities when they are wrapped up on schooling hierarchies? This is a question that I will continue to interrogate throughout this program and I welcome any thoughts and feedback from folks as we move forward. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

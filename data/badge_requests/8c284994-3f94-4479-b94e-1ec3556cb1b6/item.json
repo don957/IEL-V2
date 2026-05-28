@@ -1,0 +1,20 @@
+{
+  "id": "8c284994-3f94-4479-b94e-1ec3556cb1b6",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-03-03T07:50:08.333122Z",
+  "updated_at": "2026-03-03T14:25:44.694119Z",
+  "doc_id": null,
+  "user_id": "caf2b3f9-abce-4bc2-ba4c-a3fb0e68d0b0",
+  "badge_id": "507ac143-52fb-41d2-9d22-98887300cab9",
+  "form_entry_id": "6db71277-781a-4d11-b936-7ee19a370a07",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/56ffe7c-IEL%20Badges%20%2823%29.png": "assets/1-IEL_Badges__23_.png",
+    "public/56ffe7c-IEL Badges (23).png": "assets/1-IEL_Badges__23_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/56ffe7c-IEL%20Badges%20%2823%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/rachel-amstutz\" class=\"underline text-blue-600\">Rachel Amstutz</a></div><div><b>Badge:</b> <a href=\"/badge/507ac143-52fb-41d2-9d22-98887300cab9\" class=\"underline text-blue-600\">Strategic Advisor</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p></p><p>Barbara Boone</p><p>My real-world challenge was ensuring that community voices - especially those of children - were truly heard during a meeting with decision makers.</p><p></p><p>I was presenting to the school board about the importance of the school garden for social and emotional learning. To bring the issue to life, I had invited five elementary school students and their families to share their personal stories. We practiced ahead of time, but once they were in front of the board, the anxiety took over. Some students forgot what they wanted to say which stretched the presentations far beyond our planned time. To “help” move things along the board president placed a large, visible timer in front of each child to enforce a strict time limit. While well-intentioned, this only increased their anxiety. This pressure made it harder for them to speak, and ultimately, not every child had the chance to share their story.</p><p></p><p>To ensure their voices were still represented, I adapted. The children wrote out their stories, adding drawings or photos of themselves in the garden. I compiled these into a slide presentation for the board. The children were then able to simply read their story out loud - which was a lot easier. For the younger children, we recorded them telling their stories to their parents in a more comfortable setting and were able to capture the genuine, heartfelt accounts that might not have emerged under the stress of public speaking. This experience reminded me that while live testimony is powerful, it’s just as important to create multiple, accessible ways for community members - especially children - to share their voices.</p><p></p><p>Rachel Amstutz</p><p>Ohhh how I love this example. And... ohhh could I feel the panic in the moment of the big adults and the big timer and the stress the kids felt. Love your adaptations. Another consideration is to bring the &#39;important adults&#39; to the school or center. The kids are comfortable there. You could pull a few kids into a conference room to share and / or let them take the adults on a tour and point to key features. For more shy students, they could hand out a flyer, artifact, or postcard with info on it.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

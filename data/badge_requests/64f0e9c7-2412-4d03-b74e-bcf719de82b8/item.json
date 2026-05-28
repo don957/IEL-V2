@@ -1,0 +1,20 @@
+{
+  "id": "64f0e9c7-2412-4d03-b74e-bcf719de82b8",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-17T18:34:22.116555Z",
+  "updated_at": "2026-02-22T00:02:14.897890Z",
+  "doc_id": null,
+  "user_id": "06276ed4-9553-42a5-a484-a67eab83f714",
+  "badge_id": "1b2ce000-0095-4555-bb84-22f9280efe02",
+  "form_entry_id": "b4fe894c-2aff-46f3-ae89-cf87542b7d5d",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png": "assets/1-IEL_Badges__24_.png",
+    "public/ed2e425-IEL Badges (24).png": "assets/1-IEL_Badges__24_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/kate-bauer-jones\" class=\"underline text-blue-600\">Kate Bauer-Jones</a></div><div><b>Badge:</b> <a href=\"/badge/1b2ce000-0095-4555-bb84-22f9280efe02\" class=\"underline text-blue-600\">Solution Architect</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>The tension around quality, clear, tight aligned messaging versus inclusive scope that leaves no one out is one I care deeply about. I’ve witnessed firsthand how diffuse messaging and a lack of clarity around purpose can derail genuinely important work, even when everyone at the table is passionate and well-intentioned. Inclusion done without intentionality can paradoxically undermine the very goals we&#39;re trying to advance; a policy conversation laser-focused on getting children fed can lose its momentum and coherence when it expands to absorb every related but tangential issue that advocates rightly care about. And while the dotted lines to rainforest deforestation or global labor practices are real, following them too far can pull energy and attention away from the children we set out to serve. Clear, focused, and purposeful advocacy tools are not about leaving people out, they are about protecting the integrity of the work and ensuring that our collective energy translates into real, tangible impact for the communities who need it most.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

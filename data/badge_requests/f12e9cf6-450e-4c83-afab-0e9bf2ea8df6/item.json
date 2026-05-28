@@ -1,0 +1,20 @@
+{
+  "id": "f12e9cf6-450e-4c83-afab-0e9bf2ea8df6",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-07T00:35:14.478105Z",
+  "updated_at": "2025-08-07T19:26:58.378632Z",
+  "doc_id": null,
+  "user_id": "55128900-ae89-44ef-908a-5ac51867de19",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "c76065a6-039f-4c59-9d99-780f453723a4",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/lanisha-makle-ridley\" class=\"underline text-blue-600\">Lanisha Makle-Ridley</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your learnings here!:</div><div class=\"flex flex-col gap-2\"><p>the social learning activity was amazing. The branches of ideas was very interesting and sparked my interest and fueled ideas. Definitely want to bring that forward to a team building activity. Learned about the different types of grassroots efforts, such as social transformation, citizen action and empowerment, advocacy mobilization. Made the realization that although grassroots efforts are impactful; there must be a sustaining force as these efforts/movements take time to yield fruit.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

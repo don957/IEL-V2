@@ -1,0 +1,20 @@
+{
+  "id": "b6664727-f708-4556-83eb-c72cdd568681",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-19T21:18:23.345588Z",
+  "updated_at": "2025-08-19T22:39:52.861466Z",
+  "doc_id": null,
+  "user_id": "15fc03c0-d1cd-4acd-8b1b-fb145d00c0dc",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "1dfa7879-1acf-42bd-81c7-1d8fe91f956d",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/tiffany-gipson\" class=\"underline text-blue-600\">Tiffany Gipson</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your learnings here!:</div><div class=\"flex flex-col gap-2\"><p>1. Resources that are shared in common-sense language work to create a shared understanding of not only the task at hand, but the shared strategies, roles, and responsibilities to handle that work. </p><p>2. Working to create a new narrative that doesn&#39;t speak about community schools as a model to only support deficit-ridden schools and districts is how I would begin to explore these resources. Creating new mental models about not only what the work is, but also who benefits from the work, will be important.</p><p>3. I would be looking at different modalities to share the resources on an ongoing basis. The message has to be heard often and in many ways for people to see how it supports their local context.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

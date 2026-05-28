@@ -1,0 +1,20 @@
+{
+  "id": "c2a05594-8ce4-4761-b6f5-1b13acbc1f1e",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-19T00:01:39.152177Z",
+  "updated_at": "2025-08-19T01:36:27.771711Z",
+  "doc_id": null,
+  "user_id": "a01b02c1-e653-4b46-9e87-8a3b24b1f542",
+  "badge_id": "1b2ce000-0095-4555-bb84-22f9280efe02",
+  "form_entry_id": "4e1fbdd5-78d7-412c-bfc8-8ba88ab2b432",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png": "assets/1-IEL_Badges__24_.png",
+    "public/ed2e425-IEL Badges (24).png": "assets/1-IEL_Badges__24_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/maliyah-mason\" class=\"underline text-blue-600\">Maliyah Mason</a></div><div><b>Badge:</b> <a href=\"/badge/1b2ce000-0095-4555-bb84-22f9280efe02\" class=\"underline text-blue-600\">Solution Architect</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>I think the problem that resonated the most with me is the identification of the right content and resources to be included in a toolkit. I have a tendency to like more information than less, and will either bog myself down with details that are unnecessary, or spend too much time researching information to make myself a more confident expert. I&#39;ve seen quite a few proposed solutions, like developing toolkits in layers, or series, modules, etc. The other is using the lessons of diversity and communicating with the needs of the community first to keep the information relevant to them. I gained the insights that visibility can be a great way of engaging your network and making sure that your toolkit is shared to the right hands in a timely matter that keeps your work relevant!</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

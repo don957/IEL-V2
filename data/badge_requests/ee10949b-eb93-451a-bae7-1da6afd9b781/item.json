@@ -1,0 +1,20 @@
+{
+  "id": "ee10949b-eb93-451a-bae7-1da6afd9b781",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-09T12:13:38.792693Z",
+  "updated_at": "2025-08-11T00:19:42.821615Z",
+  "doc_id": null,
+  "user_id": "aed73841-7f6b-4ead-85c5-3a1516f65f15",
+  "badge_id": "3d05231d-97d8-414e-8d65-087456626644",
+  "form_entry_id": "69f8b84d-f306-4346-883a-4b1765b42ccc",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/dd38278-IEL%20Badges%20%288%29.png": "assets/1-IEL_Badges__8_.png",
+    "public/dd38278-IEL Badges (8).png": "assets/1-IEL_Badges__8_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/dd38278-IEL%20Badges%20%288%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/nicholas-hartlep\" class=\"underline text-blue-600\">Nicholas Hartlep</a></div><div><b>Badge:</b> <a href=\"/badge/3d05231d-97d8-414e-8d65-087456626644\" class=\"underline text-blue-600\">Knowledge Builder</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contributions here!:</div><div class=\"flex flex-col gap-2\"><p>https://nkytribune.com/2025/07/opinion-nicholas-hartlep-cuts-to-humanities-funding-would-weaken-the-very-soul-of-the-commonwealth/  </p><p></p><p></p><p>Senator Mitch McConnell Senator Rand Paul </p><p>As a Kentuckian and a teacher educator who supports our state&#39;s Special Education teachers, I am reaching out to thank the Senate Appropriations Committee and urge support for passage of the strong, bipartisan Senate Education Spending Bill for Fiscal Year 2026. The Senate Labor, Health and Human Services, Education, and Related Service (Labor-H) bill is a resounding statement about the value of all parts of the Individuals with Disabilities Education Act (IDEA). </p><p>As you know, IDEA was established 50 years ago when many children with disabilities were rejected from public schools. Now, all children with disabilities are entitled to a public education that meets “their unique needs and prepare[s] them for further education, employment and independent living.” Recognizing the importance of creating a system to support children with disabilities, the law provides services for eligible children from birth through transition to adult life. It also provides support to states, school districts, special education professionals, and parents to effectively support all children with disabilities with the most up to date evidence-based strategies. </p><p>The Labor-H bill maintains all the components of IDEA, demonstrating the importance of the law and maintaining Congress’s 50 year commitment to children with disabilities. Thank you for your commitment to children with disabilities and IDEA. </p><p>Sincerely,</p><p>Dr. Nicholas Daniel Hartlep</p><p>Tax-Paying Resident</p><p>Lexington, KY </p><p>CC: Kentucky Council for Exceptional Children</p><p>Council for Exceptional Children</p><p>AACTE American Association of Colleges for Teacher Education</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

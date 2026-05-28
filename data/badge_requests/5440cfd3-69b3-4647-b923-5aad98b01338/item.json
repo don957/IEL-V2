@@ -1,0 +1,20 @@
+{
+  "id": "5440cfd3-69b3-4647-b923-5aad98b01338",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-04T16:47:49.119109Z",
+  "updated_at": "2026-02-06T20:09:22.767139Z",
+  "doc_id": null,
+  "user_id": "06276ed4-9553-42a5-a484-a67eab83f714",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "4eb88926-c19d-4345-a215-177ec86ec7d4",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/kate-bauer-jones\" class=\"underline text-blue-600\">Kate Bauer-Jones</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your learnings here!:</div><div class=\"flex flex-col gap-2\"><p>Some of the learning in this section most interesting to me was really tactical - I like the notes about co-building work across various languages (not just translating something in English to Spanish, for example, but authoring work in different languages and translating multi-directionally!). I think this can also work with tools - do we start with a written script and think about how we &quot;translate&quot; it to video, social media, etc? Where can we start with a different medium and think about translating it to written script? For me, the bottom line is around meeting people where they are and celebrating that as wholly valid, rather than asking them (literally and metaphorically!) to always come to us as we do the work. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

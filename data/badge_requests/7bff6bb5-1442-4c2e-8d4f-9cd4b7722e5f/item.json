@@ -1,0 +1,20 @@
+{
+  "id": "7bff6bb5-1442-4c2e-8d4f-9cd4b7722e5f",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-06T11:29:54.765388Z",
+  "updated_at": "2026-02-06T20:09:20.159059Z",
+  "doc_id": null,
+  "user_id": "6856a212-8ef1-49e1-abe2-cb495d635375",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "e2108def-9ff0-430b-9499-7cf5a355c0de",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/cgonzalez\" class=\"underline text-blue-600\">Cristina Gonzalez, EdD</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your learnings here!:</div><div class=\"flex flex-col gap-2\"><p>I learned that to build movements, we must develop the capacity to listen, share stories, and connect through stories. In connecting in a meaningful way, we find our individual and collective leadership. Movement building is about developing strategic, aligned, and collective systems that take into account the audience, the leadership, values, goals, and actions. Alignment supports overcoming hurdles together, engaging in diverse strategies, and deciding on the appropriate type of movement to lead. We connect through appropriate communication mechanisms in-person or digitally, but also take into account who is receiving our message, in what language, in what context, in what mental state, etc. To build bridges and connect with one another, we need to be receptive and reflective. The change and growth happen first within the individual, then within the collective/the movement, the community, and then within the legislative systems. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "e903f16a-dd52-460f-8fc8-bb1af8ec15d9",
+  "name": null,
+  "type": "form",
+  "version": 5,
+  "type_value": "form",
+  "fields": [
+    {
+      "id": "ec021e4b-9d9c-4a15-9c9f-1b44e421b903",
+      "label": "True or False: Coalitions must be registered as a 501c(3) to engage in advocacy activities.",
+      "position": 0,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "True",
+          "False"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "b6bbb551-d9d1-4c84-ace4-f12e1546caba",
+      "label": "Coalitions can serve the following purposes:",
+      "position": 1,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "Educate decision makers",
+          "Consolidate",
+          "Consolidate movements, groups, and organizations into a common goal",
+          "Give voice to those who might not otherwise have the opportunity to be heard",
+          "All of the above"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "22ad32ca-ec15-4a7d-a216-ba9789e1fc54",
+      "label": "Which of the following is a best practice for Coalitions",
+      "position": 2,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "Fundraise monies to compensate leadership",
+          "Stay connected to the people impacted by your work by co-creating your policy agenda/strategy",
+          "Draft a mission and vision for the Coalition",
+          "Recruit from aligned organizations or existing coalitions"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "32a113ef-ecae-408b-bd35-cf6e43bab82d",
+      "label": "In building a Coalition, you should:",
+      "position": 3,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "Compete with other organizations and coalitions for members",
+          "Charge a membership fee",
+          "Conduct a needs assessment to determine the assets and gaps you currently have in your membership",
+          "Meet on an ad hoc basis"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "c2948f7a-bfa4-4665-867d-ea5cd6e5ad37",
+      "label": "Partnering with established organizations or coalitions can:",
+      "position": 4,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "Expand your membership",
+          "Create a sense of legitimacy to your work or cause",
+          "Provide your coalition with regional or subject matter expertise",
+          "All of the above"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "2dc783c1-0eb4-4c37-a42a-11ba29435451",
+      "label": "Are there coalitions with which you are familiar? What practices do they engage in that you would like to emulate? Avoid?",
+      "position": 5,
+      "type": "text",
+      "options": {},
+      "required": false,
+      "answer": null
+    },
+    {
+      "id": "c93f2bf3-b3e2-4057-81f7-647e6a68e08d",
+      "label": "What strengths would you bring to a coalition? How can you create the conditions in which you can share those strengths for a common cause?",
+      "position": 6,
+      "type": "text",
+      "options": {},
+      "required": false,
+      "answer": null
+    }
+  ],
+  "inserted_at": "2024-09-13T15:30:40.423869Z",
+  "updated_at": "2024-11-08T16:37:39.783372Z",
+  "user_id": null,
+  "asset_errors": [],
+  "asset_map": {},
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"space-y-8\"><div class=\"space-y-6\"><div><form><div class=\"mb-5\"><div class=\"border-b border-slate-200\"><div class=\"sm:flex sm:items-baseline\"><h3 class=\"pb-4 text-lg leading-6 font-medium text-slate-900\">Test Form: </h3><div class=\"mt-4 sm:mt-0 sm:ml-10\"><nav class=\"-mb-px flex space-x-8\" aria-role=\"tabpanel\"></nav></div></div></div></div><div class=\"flex flex-col gap-4 sm:flex-row sm:justify-between\"><div class=\"w-full space-y-5 bg-white rounded-md shadow-md p-4\"><label for=\"ec021e4b-9d9c-4a15-9c9f-1b44e421b903\" class=\"block text-sm font-medium text-slate-700\">\n  True or False: Coalitions must be registered as a 501c(3) to engage in advocacy activities.\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"ec021e4b-9d9c-4a15-9c9f-1b44e421b903\" class=\"mt-4\"><legend class=\"sr-only\">\n    True or False: Coalitions must be registered as a 501c(3) to engage in advocacy activities.\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-ec021e4b-9d9c-4a15-9c9f-1b44e421b903-0\" name=\"radio[0]\" value=\"0\" title=\"True or False: Coalitions must be registered as a 501c(3) to engage in advocacy activities. radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-ec021e4b-9d9c-4a15-9c9f-1b44e421b903-0\" class=\"block text-sm font-medium text-slate-700\">\n  True\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-ec021e4b-9d9c-4a15-9c9f-1b44e421b903-1\" name=\"radio[0]\" value=\"1\" title=\"True or False: Coalitions must be registered as a 501c(3) to engage in advocacy activities. radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-ec021e4b-9d9c-4a15-9c9f-1b44e421b903-1\" class=\"block text-sm font-medium text-slate-700\">\n  False\n  \n</label></div></div></fieldset><label for=\"b6bbb551-d9d1-4c84-ace4-f12e1546caba\" class=\"block text-sm font-medium text-slate-700\">\n  Coalitions can serve the following purposes:\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"b6bbb551-d9d1-4c84-ace4-f12e1546caba\" class=\"mt-4\"><legend class=\"sr-only\">\n    Coalitions can serve the following purposes:\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-b6bbb551-d9d1-4c84-ace4-f12e1546caba-0\" name=\"radio[1]\" value=\"0\" title=\"Coalitions can serve the following purposes: radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-b6bbb551-d9d1-4c84-ace4-f12e1546caba-0\" class=\"block text-sm font-medium text-slate-700\">\n  Educate decision makers\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-b6bbb551-d9d1-4c84-ace4-f12e1546caba-1\" name=\"radio[1]\" value=\"1\" title=\"Coalitions can serve the following purposes: radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-b6bbb551-d9d1-4c84-ace4-f12e1546caba-1\" class=\"block text-sm font-medium text-slate-700\">\n  Consolidate\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-b6bbb551-d9d1-4c84-ace4-f12e1546caba-2\" name=\"radio[1]\" value=\"2\" title=\"Coalitions can serve the following purposes: radio choice 2\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-b6bbb551-d9d1-4c84-ace4-f12e1546caba-2\" class=\"block text-sm font-medium text-slate-700\">\n  Consolidate movements, groups, and organizations into a common goal\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-b6bbb551-d9d1-4c84-ace4-f12e1546caba-3\" name=\"radio[1]\" value=\"3\" title=\"Coalitions can serve the following purposes: radio choice 3\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-b6bbb551-d9d1-4c84-ace4-f12e1546caba-3\" class=\"block text-sm font-medium text-slate-700\">\n  Give voice to those who might not otherwise have the opportunity to be heard\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-b6bbb551-d9d1-4c84-ace4-f12e1546caba-4\" name=\"radio[1]\" value=\"4\" title=\"Coalitions can serve the following purposes: radio choice 4\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-b6bbb551-d9d1-4c84-ace4-f12e1546caba-4\" class=\"block text-sm font-medium text-slate-700\">\n  All of the above\n  \n</label></div></div></fieldset><label for=\"22ad32ca-ec15-4a7d-a216-ba9789e1fc54\" class=\"block text-sm font-medium text-slate-700\">\n  Which of the following is a best practice for Coalitions\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"22ad32ca-ec15-4a7d-a216-ba9789e1fc54\" class=\"mt-4\"><legend class=\"sr-only\">\n    Which of the following is a best practice for Coalitions\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-22ad32ca-ec15-4a7d-a216-ba9789e1fc54-0\" name=\"radio[2]\" value=\"0\" title=\"Which of the following is a best practice for Coalitions radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-22ad32ca-ec15-4a7d-a216-ba9789e1fc54-0\" class=\"block text-sm font-medium text-slate-700\">\n  Fundraise monies to compensate leadership\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-22ad32ca-ec15-4a7d-a216-ba9789e1fc54-1\" name=\"radio[2]\" value=\"1\" title=\"Which of the following is a best practice for Coalitions radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-22ad32ca-ec15-4a7d-a216-ba9789e1fc54-1\" class=\"block text-sm font-medium text-slate-700\">\n  Stay connected to the people impacted by your work by co-creating your policy agenda/strategy\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-22ad32ca-ec15-4a7d-a216-ba9789e1fc54-2\" name=\"radio[2]\" value=\"2\" title=\"Which of the following is a best practice for Coalitions radio choice 2\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-22ad32ca-ec15-4a7d-a216-ba9789e1fc54-2\" class=\"block text-sm font-medium text-slate-700\">\n  Draft a mission and vision for the Coalition\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-22ad32ca-ec15-4a7d-a216-ba9789e1fc54-3\" name=\"radio[2]\" value=\"3\" title=\"Which of the following is a best practice for Coalitions radio choice 3\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-22ad32ca-ec15-4a7d-a216-ba9789e1fc54-3\" class=\"block text-sm font-medium text-slate-700\">\n  Recruit from aligned organizations or existing coalitions\n  \n</label></div></div></fieldset><label for=\"32a113ef-ecae-408b-bd35-cf6e43bab82d\" class=\"block text-sm font-medium text-slate-700\">\n  In building a Coalition, you should:\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"32a113ef-ecae-408b-bd35-cf6e43bab82d\" class=\"mt-4\"><legend class=\"sr-only\">\n    In building a Coalition, you should:\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-32a113ef-ecae-408b-bd35-cf6e43bab82d-0\" name=\"radio[3]\" value=\"0\" title=\"In building a Coalition, you should: radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-32a113ef-ecae-408b-bd35-cf6e43bab82d-0\" class=\"block text-sm font-medium text-slate-700\">\n  Compete with other organizations and coalitions for members\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-32a113ef-ecae-408b-bd35-cf6e43bab82d-1\" name=\"radio[3]\" value=\"1\" title=\"In building a Coalition, you should: radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-32a113ef-ecae-408b-bd35-cf6e43bab82d-1\" class=\"block text-sm font-medium text-slate-700\">\n  Charge a membership fee\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-32a113ef-ecae-408b-bd35-cf6e43bab82d-2\" name=\"radio[3]\" value=\"2\" title=\"In building a Coalition, you should: radio choice 2\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-32a113ef-ecae-408b-bd35-cf6e43bab82d-2\" class=\"block text-sm font-medium text-slate-700\">\n  Conduct a needs assessment to determine the assets and gaps you currently have in your membership\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-32a113ef-ecae-408b-bd35-cf6e43bab82d-3\" name=\"radio[3]\" value=\"3\" title=\"In building a Coalition, you should: radio choice 3\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-32a113ef-ecae-408b-bd35-cf6e43bab82d-3\" class=\"block text-sm font-medium text-slate-700\">\n  Meet on an ad hoc basis\n  \n</label></div></div></fieldset><label for=\"c2948f7a-bfa4-4665-867d-ea5cd6e5ad37\" class=\"block text-sm font-medium text-slate-700\">\n  Partnering with established organizations or coalitions can:\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"c2948f7a-bfa4-4665-867d-ea5cd6e5ad37\" class=\"mt-4\"><legend class=\"sr-only\">\n    Partnering with established organizations or coalitions can:\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-c2948f7a-bfa4-4665-867d-ea5cd6e5ad37-0\" name=\"radio[4]\" value=\"0\" title=\"Partnering with established organizations or coalitions can: radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-c2948f7a-bfa4-4665-867d-ea5cd6e5ad37-0\" class=\"block text-sm font-medium text-slate-700\">\n  Expand your membership\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-c2948f7a-bfa4-4665-867d-ea5cd6e5ad37-1\" name=\"radio[4]\" value=\"1\" title=\"Partnering with established organizations or coalitions can: radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-c2948f7a-bfa4-4665-867d-ea5cd6e5ad37-1\" class=\"block text-sm font-medium text-slate-700\">\n  Create a sense of legitimacy to your work or cause\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-c2948f7a-bfa4-4665-867d-ea5cd6e5ad37-2\" name=\"radio[4]\" value=\"2\" title=\"Partnering with established organizations or coalitions can: radio choice 2\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-c2948f7a-bfa4-4665-867d-ea5cd6e5ad37-2\" class=\"block text-sm font-medium text-slate-700\">\n  Provide your coalition with regional or subject matter expertise\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-c2948f7a-bfa4-4665-867d-ea5cd6e5ad37-3\" name=\"radio[4]\" value=\"3\" title=\"Partnering with established organizations or coalitions can: radio choice 3\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-c2948f7a-bfa4-4665-867d-ea5cd6e5ad37-3\" class=\"block text-sm font-medium text-slate-700\">\n  All of the above\n  \n</label></div></div></fieldset><div><label for=\"text[5]\" class=\"block text-sm font-medium text-slate-700\">\n  Are there coalitions with which you are familiar? What practices do they engage in that you would like to emulate? Avoid?\n  \n</label><div class=\"mt-1\"><input id=\"text[5]\" label=\"Are there coalitions with which you are familiar? What practices do they engage in that you would like to emulate? Avoid?\" name=\"text[5]\" type=\"text\" class=\"shadow-sm focus:ring-blue-500 focus:border-blue-500 block w-full sm:text-sm border-slate-300 rounded-md\" placeholder=\"\"/></div></div><div><label for=\"text[6]\" class=\"block text-sm font-medium text-slate-700\">\n  What strengths would you bring to a coalition? How can you create the conditions in which you can share those strengths for a common cause?\n  \n</label><div class=\"mt-1\"><input id=\"text[6]\" label=\"What strengths would you bring to a coalition? How can you create the conditions in which you can share those strengths for a common cause?\" name=\"text[6]\" type=\"text\" class=\"shadow-sm focus:ring-blue-500 focus:border-blue-500 block w-full sm:text-sm border-slate-300 rounded-md\" placeholder=\"\"/></div></div><div class=\"flex justify-end\"><button type=\"submit\" class=\"px-4 py-2 text-sm rounded-md inline-flex items-center border border-transparent font-medium shadow-sm text-white bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500  disabled:opacity-50\">\n  Submit\n</button></div></div></div></form></div></div></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

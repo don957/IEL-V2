@@ -1,0 +1,20 @@
+{
+  "id": "4f57d98e-2195-4e5d-b405-a9765ffe038f",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-10T22:40:31.590843Z",
+  "updated_at": "2025-08-11T03:16:30.451279Z",
+  "doc_id": null,
+  "user_id": "fc19b0e5-7e99-4ded-af8d-4bab22fed695",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "77dde383-62b6-4dc7-8cfa-8544733c08ec",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/betsy-c-romero\" class=\"underline text-blue-600\">Betsy C Romero</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your learnings here!:</div><div class=\"flex flex-col gap-2\"><p>Going through the resources on grassroots strategy really helped me understand that real change doesn’t have to start with a big organization,  it can start with everyday people who care. Some of the most powerful movements in U.S. history, like civil rights, women’s suffrage, LGBTQ+ rights, were driven by communities coming together around a cause that mattered to them personally. That idea stuck with me: change starts close to home.</p><p></p><p>What stood out the most is that grassroots movements are less about formal structures and more about connection. It’s about identifying the communities I’m already part of, like school groups, faith communities, or social circles, and using those as a starting point. I’ve learned that personal stories, meaningful relationships, and a shared vision are what really bring people in and keep them engaged. People want to feel like they belong and that their actions matter.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

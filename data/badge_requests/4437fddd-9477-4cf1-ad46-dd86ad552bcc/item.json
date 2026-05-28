@@ -1,0 +1,20 @@
+{
+  "id": "4437fddd-9477-4cf1-ad46-dd86ad552bcc",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-24T04:48:00.309134Z",
+  "updated_at": "2026-02-24T14:25:53.912973Z",
+  "doc_id": null,
+  "user_id": "1029da32-0f76-49a3-80ea-9646c419bb7d",
+  "badge_id": "bef11cc6-3c2b-435f-a893-97df9d17ab2a",
+  "form_entry_id": "e4085f28-c276-42a2-8d97-d668e3b4c474",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/1605398-IEL%20Badges%20%289%29.png": "assets/1-IEL_Badges__9_.png",
+    "public/1605398-IEL Badges (9).png": "assets/1-IEL_Badges__9_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/1605398-IEL%20Badges%20%289%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/erin-d-maughan\" class=\"underline text-blue-600\">Erin D Maughan</a></div><div><b>Badge:</b> <a href=\"/badge/bef11cc6-3c2b-435f-a893-97df9d17ab2a\" class=\"underline text-blue-600\">Problem Solver</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>Is this the discussion board? I am not finding where to post and share about knowledge.....I am not able to see or find shared resources-there is no link.</p><p>I will say that having looked at all the other material however-the breadth of coalitions</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

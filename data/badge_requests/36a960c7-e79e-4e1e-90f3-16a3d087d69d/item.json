@@ -1,0 +1,20 @@
+{
+  "id": "36a960c7-e79e-4e1e-90f3-16a3d087d69d",
+  "status": "submitted",
+  "type": "badge_request",
+  "inserted_at": "2024-09-24T21:15:09.106386Z",
+  "updated_at": "2024-09-24T21:17:02.707693Z",
+  "doc_id": null,
+  "user_id": "f06e58a5-ec1c-4af2-ada3-422a6d0ef29a",
+  "badge_id": "f91f1a65-ac9a-458f-bb2e-243f24a05a47",
+  "form_entry_id": "76a07be1-874e-4938-8d21-eb3f51271275",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/851fa23-Badge%20%2829%29.png": "assets/1-Badge__29_.png",
+    "public/851fa23-Badge (29).png": "assets/1-Badge__29_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/851fa23-Badge%20%2829%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/mytzy-rodriguez-kufner\" class=\"underline text-blue-600\">Mytzy Rodriguez-Kufner</a></div><div><b>Badge:</b> <a href=\"/badge/f91f1a65-ac9a-458f-bb2e-243f24a05a47\" class=\"underline text-blue-600\">Supporting Leaders of Tomorrow: Civic Engagement</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>Finished mini credential class on Immigrant Youth given by Dr. Sheikh.  I posted my lesson plan in a couple of areas, I am wondering if it was received or seen.  Kind regards, </p><p></p><p>Mytzy Rodriguez-Kufner (LEsson Plan Title TAPAS)</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "586cb0ac-a059-46f9-af54-e7cf4ec92777",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-10T10:30:45.782842Z",
+  "updated_at": "2025-08-11T03:11:10.739335Z",
+  "doc_id": null,
+  "user_id": "437f8a6f-56d9-48f9-946e-58f3e249b544",
+  "badge_id": "bef11cc6-3c2b-435f-a893-97df9d17ab2a",
+  "form_entry_id": "79afbd0d-ee6d-47f1-8d52-5293dc819dc5",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/1605398-IEL%20Badges%20%289%29.png": "assets/1-IEL_Badges__9_.png",
+    "public/1605398-IEL Badges (9).png": "assets/1-IEL_Badges__9_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/1605398-IEL%20Badges%20%289%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/theresa-ann-pedersen\" class=\"underline text-blue-600\">Theresa Ann Pedersen</a></div><div><b>Badge:</b> <a href=\"/badge/bef11cc6-3c2b-435f-a893-97df9d17ab2a\" class=\"underline text-blue-600\">Problem Solver</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>RESPONSE TO A POST: Thank you, @maliyah-mason ! I was drawn to the resources you posted. You had me at video and blog! This week we held our yearly leadership summit in Tokyo, Japan, and I was knee-deep in hospitality, fellowship, coaching, and community. Your resources allowed me to dig in and engage under time pressure and on the go. I was inspired by the work of the AHA and the member engagement article. Both were timely and allowed me to engage in this activity. I am looking deeper into how we can engage our members in the work of the SAC at each overseas school.</p><p></p><p>MY OWN POST: Theresa Ann Pedersen</p><p>7:30 pm</p><p>I am so grateful for this group! This is a treasure trove of resources that I was frantically copying, downloading, and filing for later! One that I saw shared I just used in my work with local schools near our campus in Iowa. Partners for Rural Impact https://partnersrural.org/ has been a powerful site to share at recent meetings with school leaders in our graduate program. We are working through the six indicators in a course I am teaching this term. I also plan to share this with my team at the DoDEA CIL, as we work for school improvement</p><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

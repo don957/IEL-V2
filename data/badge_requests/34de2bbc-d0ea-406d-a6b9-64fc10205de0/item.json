@@ -1,0 +1,20 @@
+{
+  "id": "34de2bbc-d0ea-406d-a6b9-64fc10205de0",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-16T01:39:18.791255Z",
+  "updated_at": "2026-02-16T07:36:06.551388Z",
+  "doc_id": null,
+  "user_id": "4c592dee-f736-434b-b177-ffeda75f31f4",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "473543fc-70f8-44a2-8149-5f506c26b320",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/dr-jessika-washington\" class=\"underline text-blue-600\">Dr. Jessika Washington</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your learnings here!:</div><div class=\"flex flex-col gap-2\"><p>The grassroots strategy holds significant importance in our current times. The absence of social norms and the neglect of fundamental humanistic principles affect many individuals. Fostering genuine and authentic relationships through connection and transparency serves as a catalyst for social change. I am convinced that this kind of social reform and transformation is essential for advancing new policies.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

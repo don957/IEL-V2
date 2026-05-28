@@ -1,0 +1,20 @@
+{
+  "id": "eff990bc-1e06-4e4c-ba5a-5f694b0571b6",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-16T04:05:12.715359Z",
+  "updated_at": "2026-02-16T07:37:58.910244Z",
+  "doc_id": null,
+  "user_id": "6012a806-d25e-440e-b00f-423b9cdf883c",
+  "badge_id": "1b2ce000-0095-4555-bb84-22f9280efe02",
+  "form_entry_id": "30a6cfdf-5f9d-47f4-b91a-653aa092eb2a",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png": "assets/1-IEL_Badges__24_.png",
+    "public/ed2e425-IEL Badges (24).png": "assets/1-IEL_Badges__24_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/emily-henley\" class=\"underline text-blue-600\">Emily Henley</a></div><div><b>Badge:</b> <a href=\"/badge/1b2ce000-0095-4555-bb84-22f9280efe02\" class=\"underline text-blue-600\">Solution Architect</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>I was able to take the ideas of others and put them into my toolkit of knowledge I am learning from EPFP and use it to guide my feedback to my most recent advocacy day. I am excited to see if anyone comments on what I shared on how to make it better. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

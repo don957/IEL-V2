@@ -1,0 +1,20 @@
+{
+  "id": "5376706f-a7bc-4dab-ba39-217633ad3017",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-15T21:59:46.279618Z",
+  "updated_at": "2026-02-15T23:09:35.585695Z",
+  "doc_id": null,
+  "user_id": "c5fa4293-93e5-41c0-87e5-9c767bcddc9b",
+  "badge_id": "3d05231d-97d8-414e-8d65-087456626644",
+  "form_entry_id": "f1c0106a-e527-46a3-82d7-850b75c8137c",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/dd38278-IEL%20Badges%20%288%29.png": "assets/1-IEL_Badges__8_.png",
+    "public/dd38278-IEL Badges (8).png": "assets/1-IEL_Badges__8_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/dd38278-IEL%20Badges%20%288%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/sam-barnett\" class=\"underline text-blue-600\">Sam Barnett</a></div><div><b>Badge:</b> <a href=\"/badge/3d05231d-97d8-414e-8d65-087456626644\" class=\"underline text-blue-600\">Knowledge Builder</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contributions here!:</div><div class=\"flex flex-col gap-2\"><p>Collaborative advocacy work can be more difficult than we&#39;d like it to be when groups are pitted against each other. This is something I&#39;ve seen in Indiana when policymakers like to force human service advocates to fight against one another for funding. I&#39;ve been asked by policymakers, &quot;who should we take the money from to fund your issue instead?&quot; It is important that advocates don&#39;t play into this divisive rhetoric. Child care, healthcare, education, public transit, etc... are all interconnected . We must align with each other, not fight against each other. Rather than play into divisive rhetoric, we must be prepared to argue why stand alone funding for our issue is paramount to increasing the workforce capacity, educational attainment, and overall health of society. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

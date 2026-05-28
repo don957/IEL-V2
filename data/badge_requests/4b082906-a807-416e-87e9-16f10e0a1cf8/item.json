@@ -1,0 +1,20 @@
+{
+  "id": "4b082906-a807-416e-87e9-16f10e0a1cf8",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-12T18:53:14.680307Z",
+  "updated_at": "2025-08-14T19:01:03.825499Z",
+  "doc_id": null,
+  "user_id": "b2fb43fc-49bd-47f0-af60-c998fbf19fc9",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "7b55d132-9fee-4157-861d-225dc15279f9",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/barbara-boone\" class=\"underline text-blue-600\">Barbara Boone</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your learnings here!:</div><div class=\"flex flex-col gap-2\"><p>I learned that grassroots strategies thrive on collaboration, shared ownership, and valuing diverse perspectives. Working through the Collaborative Concept Mapping process reinforced the importance of making connections between ideas, strategies, and lived experiences in a way that’s both visual and cooperative. I was also reminded that meaningful change starts when those most impacted are at the center of the process. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "f24fe4f8-a1bd-4305-b02b-0a879b5c9074",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-09-19T12:55:08.946796Z",
+  "updated_at": "2025-09-19T18:48:54.910756Z",
+  "doc_id": null,
+  "user_id": "f0a72133-8970-42a6-82ae-b3886c94e2d5",
+  "badge_id": "88bca5e5-8d7f-4c7b-9ab9-153219e8fb35",
+  "form_entry_id": "f7434dea-fbc3-4b68-84d2-251a24b0cc80",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png": "assets/1-IEL_Badges__22_.png",
+    "public/22c89dd-IEL Badges (22).png": "assets/1-IEL_Badges__22_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/joseph-r-williams\" class=\"underline text-blue-600\">Joseph R Williams</a></div><div><b>Badge:</b> <a href=\"/badge/88bca5e5-8d7f-4c7b-9ab9-153219e8fb35\" class=\"underline text-blue-600\">Platform Specialist</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>I use Facebook primarily as a hub for community connection and event promotion. It’s where families, parents, and local stakeholders are most active, so it works well for sharing flyers, livestreams, and photo recaps of summits or school events. The platform’s group features also allow for targeted engagement with specific audiences, like parent groups or coalition partners. Its strength lies in building relationships and mobilizing communities around events and resources.</p><p></p><p>On Instagram, my focus is on storytelling through visuals. Photos, reels, and stories highlight the human side of advocacy—whether it’s family voices, youth leadership, or behind-the-scenes snapshots from community schools work. Instagram is especially effective for reaching younger demographics and parents, offering an inspiring and accessible way to share quick updates and engage people who might not respond to dense policy content.</p><p></p><p>LinkedIn is where I lean into thought leadership and policy advocacy. It’s the best place to share reflections, policy briefs, and articles that elevate family engagement and community schools at a systems level. Because the audience includes trustees, policymakers, funders, and nonprofit leaders, it allows me to frame issues and solutions in a way that resonates with decision-makers while building credibility and influence.</p><p></p><p>In short, each platform serves a distinct purpose. Facebook is for community connection and grassroots outreach. Instagram is for visual storytelling that inspires and mobilizes. LinkedIn is for policy influence and professional credibility. Knowing how to tailor messaging to the strengths of each platform makes it possible to extend reach, deepen engagement, and ensure that advocacy resonates with the right audiences in the right spaces.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

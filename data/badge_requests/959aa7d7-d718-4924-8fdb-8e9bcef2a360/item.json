@@ -1,0 +1,20 @@
+{
+  "id": "959aa7d7-d718-4924-8fdb-8e9bcef2a360",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-10T22:31:16.578242Z",
+  "updated_at": "2025-08-11T03:18:37.222758Z",
+  "doc_id": null,
+  "user_id": "6f526356-7cc3-4e3b-9162-17de3b64f21e",
+  "badge_id": "3d05231d-97d8-414e-8d65-087456626644",
+  "form_entry_id": "883a4194-3dce-4af8-bf0f-32dce01fe398",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/dd38278-IEL%20Badges%20%288%29.png": "assets/1-IEL_Badges__8_.png",
+    "public/dd38278-IEL Badges (8).png": "assets/1-IEL_Badges__8_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/dd38278-IEL%20Badges%20%288%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/tess-dul\" class=\"underline text-blue-600\">Tess Dul</a></div><div><b>Badge:</b> <a href=\"/badge/3d05231d-97d8-414e-8d65-087456626644\" class=\"underline text-blue-600\">Knowledge Builder</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contributions here!:</div><div class=\"flex flex-col gap-2\"><p>I appreciate the concept map having lots of ideas in one space, with different branches to expand on different components of collaborative advocacy work. I agree with many people in the chat who have reflected on how the map helped them see how different concepts were connected.</p><p></p><p>I realized that there was a component missing from the map that impacts the diversity of the coalition - accessibility. I added a branch to the map to include strategies for bringing more people to the table - whether that table is in person or online.</p><p></p><p>Each branch and sub-branch of the map seems like it could be its own task force within the coalition.</p><p></p><p>I think it would be really challenging to help keep a large group organized and on the same page, especially with smaller working groups; however, I think it&#39;s possible and definitely worthwhile. I would encourage each group to keep a record of their meetings to share with the larger group to keep everyone on the same page.</p><p></p><p>I can ensure that diverse voices are meaningfully integrated into the policy-making process by inviting them to the table, making them feel welcome and heard, but also making the events accessible - providing an interpreter if needed, hosting events online as well as in person, etc.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

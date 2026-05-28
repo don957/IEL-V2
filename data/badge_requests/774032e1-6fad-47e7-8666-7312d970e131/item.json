@@ -1,0 +1,20 @@
+{
+  "id": "774032e1-6fad-47e7-8666-7312d970e131",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-03-03T03:12:52.840999Z",
+  "updated_at": "2026-03-03T04:44:53.372438Z",
+  "doc_id": null,
+  "user_id": "0bfc9434-7e58-4113-a818-aa63f1c34a9e",
+  "badge_id": "3d05231d-97d8-414e-8d65-087456626644",
+  "form_entry_id": "0efda26e-880e-4a52-ae40-98f64cd5a7bb",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/dd38278-IEL%20Badges%20%288%29.png": "assets/1-IEL_Badges__8_.png",
+    "public/dd38278-IEL Badges (8).png": "assets/1-IEL_Badges__8_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/dd38278-IEL%20Badges%20%288%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/linda-anderson\" class=\"underline text-blue-600\">Linda Anderson</a></div><div><b>Badge:</b> <a href=\"/badge/3d05231d-97d8-414e-8d65-087456626644\" class=\"underline text-blue-600\">Knowledge Builder</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contributions here!:</div><div class=\"flex flex-col gap-2\"><p>It is important to attend neighborhood association meetings to gather stakeholders&#39; input and be &quot;in the know&quot; of what is happening in that particular community. This is also where you can petition your ideas and generate momentum. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

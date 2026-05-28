@@ -1,0 +1,20 @@
+{
+  "id": "2ef95cc8-55f0-4bdc-9e96-19f17ea2b70c",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-07T22:16:39.078042Z",
+  "updated_at": "2025-08-19T01:39:55.770133Z",
+  "doc_id": null,
+  "user_id": "cc13e5e4-0b70-4a85-9af0-5d1adde81a2d",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "891762f3-86bc-4e3f-8825-67020d0f0bd9",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/kendri-cesar\" class=\"underline text-blue-600\">Kendri Cesar</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your learnings here!:</div><div class=\"flex flex-col gap-2\"><p>Knowledge sharing is the most difficult part of the modules for me because it is assuming I have knowledge on topic to share, when actually I am coming to this program with no prior experience in education or grassroots advocacy. So most of my sharing is actually about what I&#39;ve learned, not contributions to other folks who obviously have much more experience. Nonetheless, this section has been helpful in thinking about where to focus our efforts and brainstorming energy, towards accomplishing one of our major goals which is to have tribally controlled, culturally informed education. I think long term, social transformation will be important, as we need to change people&#39;s minds in seeing the role of tribes in the community, as sovereign governments but also potential partners who can do good things for the community overall and not just our own tribal citizens. There is an overall reluctance to trust tribes and see them as partners, or capable of doing hard, important things like providing an education system - which folks are not always willing to admit even to themselves. But we know that, healthy tribes make healthy communities. So this module has me thinking a lot about how to do that, combined with other methods like policy change and advocacy, and how to use power mapping and leverage relationships, recruiting more Native people to take on decision making positions, and doing broader education about our tribes and what we are capable of. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

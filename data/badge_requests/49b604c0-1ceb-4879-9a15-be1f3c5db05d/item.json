@@ -1,0 +1,20 @@
+{
+  "id": "49b604c0-1ceb-4879-9a15-be1f3c5db05d",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-11T02:56:40.583882Z",
+  "updated_at": "2025-08-11T03:14:48.097838Z",
+  "doc_id": null,
+  "user_id": "57bc64ce-3eee-4ade-b3fc-d48f176cc6b0",
+  "badge_id": "3d05231d-97d8-414e-8d65-087456626644",
+  "form_entry_id": "e2b09e31-4766-446a-8a2d-c7fb5069501a",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/dd38278-IEL%20Badges%20%288%29.png": "assets/1-IEL_Badges__8_.png",
+    "public/dd38278-IEL Badges (8).png": "assets/1-IEL_Badges__8_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/dd38278-IEL%20Badges%20%288%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/brooke-battle\" class=\"underline text-blue-600\">Brooke Battle</a></div><div><b>Badge:</b> <a href=\"/badge/3d05231d-97d8-414e-8d65-087456626644\" class=\"underline text-blue-600\">Knowledge Builder</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contributions here!:</div><div class=\"flex flex-col gap-2\"><p>This module highlighted the power of building intentional, connected networks to drive meaningful policy change. I learned that effective advocacy goes beyond shared goals. Advocacy requires trust, open communication, and the integration of diverse perspectives into every stage of the process. Seeing the connections between concepts in the map helped me understand how research, partnerships, and community engagement reinforce one another. My biggest takeaway is that collaboration is both strategic and relational, and when done well, it can create more sustainable, equitable, and impactful advocacy efforts.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

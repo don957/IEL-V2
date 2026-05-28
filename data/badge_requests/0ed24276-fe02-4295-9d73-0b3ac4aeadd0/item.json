@@ -1,0 +1,20 @@
+{
+  "id": "0ed24276-fe02-4295-9d73-0b3ac4aeadd0",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-21T15:38:20.701965Z",
+  "updated_at": "2026-02-22T00:33:55.822339Z",
+  "doc_id": null,
+  "user_id": "f8f0fe6b-808a-4ca4-a69e-caebcedb2b1b",
+  "badge_id": "34de5ef1-fbbb-41c9-bb49-bd92ab6bd16c",
+  "form_entry_id": "5fdeb1f3-1de6-4047-a4c1-03a309f8cd4b",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/0594e5a-IEL%20Badges%20%2814%29.png": "assets/1-IEL_Badges__14_.png",
+    "public/0594e5a-IEL Badges (14).png": "assets/1-IEL_Badges__14_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/0594e5a-IEL%20Badges%20%2814%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/aurora-torres\" class=\"underline text-blue-600\">Aurora Torres</a></div><div><b>Badge:</b> <a href=\"/badge/34de5ef1-fbbb-41c9-bb49-bd92ab6bd16c\" class=\"underline text-blue-600\">Insightful Contributor</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>&quot;Howdy!</p><p></p><p>I know how daunting it is to want to work with data and not have the opportunity to apply it yet. It is really important to build your skills by conducting research. I didn&#39;t know there was a specific word for using different groups to analyze; that seems like something that I have been doing in my classes and work, especially with going through interviews and finding specific words.&quot;</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

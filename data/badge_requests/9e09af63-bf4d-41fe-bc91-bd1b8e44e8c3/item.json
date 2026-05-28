@@ -1,0 +1,20 @@
+{
+  "id": "9e09af63-bf4d-41fe-bc91-bd1b8e44e8c3",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-09-15T21:32:00.359534Z",
+  "updated_at": "2025-09-19T18:52:30.629561Z",
+  "doc_id": null,
+  "user_id": "f0a72133-8970-42a6-82ae-b3886c94e2d5",
+  "badge_id": "bef11cc6-3c2b-435f-a893-97df9d17ab2a",
+  "form_entry_id": "91307c7f-ac8e-44e6-b3c9-aefc37839f86",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/1605398-IEL%20Badges%20%289%29.png": "assets/1-IEL_Badges__9_.png",
+    "public/1605398-IEL Badges (9).png": "assets/1-IEL_Badges__9_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/1605398-IEL%20Badges%20%289%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/joseph-r-williams\" class=\"underline text-blue-600\">Joseph R Williams</a></div><div><b>Badge:</b> <a href=\"/badge/bef11cc6-3c2b-435f-a893-97df9d17ab2a\" class=\"underline text-blue-600\">Problem Solver</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>Contribution: Problem–Solution in Coalition Building</p><p></p><p>The Problem</p><p>Coalitions often struggle when competing priorities and a lack of shared vision come into play. Leaders don’t always take the time to map what drives the coalition to come together and what will sustain it long-term. Another challenge is the wide range of organizational capacity among members. Coalitions can include groups with $0 budgets alongside organizations operating at $50K, $500K, or even $20M. Each partner is at a different stage of development, with different levels of staff, resources, and bandwidth. If this isn’t recognized, larger partners may dominate while smaller ones feel sidelined, weakening trust and buy-in.</p><p></p><p>The Solution</p><p></p><p>Map motivations and drivers early. Begin with a coalition “charter” that identifies the shared vision, goals, and what success looks like for everyone.</p><p></p><p>Acknowledge capacity differences. Conduct a light-touch assessment of what each organization can realistically contribute (time, money, staff, expertise).</p><p></p><p>Create tiered participation roles. Not every member can contribute equally; design roles that allow smaller organizations to contribute meaningfully without being overburdened, while larger partners can take on heavier lifts.</p><p></p><p>Build in incentives. Ensure members see value—whether it’s visibility, access to networks, shared data, or policy wins.</p><p></p><p>Revisit alignment regularly. Coalitions evolve; set checkpoints to review whether members are still aligned and adapt roles or strategies accordingly.</p><p></p><p>By naming these dynamics upfront and planning for them, coalition leaders can prevent disengagement, balance power, and sustain collaboration even across very different organizational contexts.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

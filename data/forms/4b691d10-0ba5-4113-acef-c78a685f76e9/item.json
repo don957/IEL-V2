@@ -1,0 +1,117 @@
+{
+  "id": "4b691d10-0ba5-4113-acef-c78a685f76e9",
+  "name": null,
+  "type": "form",
+  "version": 4,
+  "type_value": "form",
+  "fields": [
+    {
+      "id": "07a01a09-8147-44d2-b63d-ad13d56df0bc",
+      "label": "Networks can empower members and individuals to participate in the advocacy process by:",
+      "position": 0,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "Co-creating a policy agenda",
+          "Publishing research",
+          "Soliciting community feedback",
+          "Attending decision-maker meetings"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "682a6765-0586-42dd-8e94-bd7e259ed5ea",
+      "label": "The benefits of engaging in collaborative advocacy practices do not include:",
+      "position": 1,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "Gaining access to a diverse set of decision-makers",
+          "Increasing advocacy capacity",
+          "The sharing of information and resources",
+          "Cultivating competition"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "9c1feaee-c982-462d-9a28-2632a0d1e1cd",
+      "label": "Collaborating with organizations outside of your policy area or expertise can detract from your advocacy goals.",
+      "position": 2,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "True",
+          "False"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "013408ba-b347-47fe-9ec3-5219344b0472",
+      "label": "Creating working groups, task forces, and steering committees allows for:",
+      "position": 3,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "Deepening understanding of root causes",
+          "Diverse perspectives to inform your policy advocacy strategy",
+          "More nuanced and comprehensive policy recommendations",
+          "All of the above"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "205fc013-f33a-4222-a5c0-3da0907e2d78",
+      "label": "Partnerships lead to more sustainable advocacy strategies",
+      "position": 4,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "True",
+          "False"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "e1f9e1f4-d496-493d-9998-991fe90b0334",
+      "label": "What intimidates you about building your network? What excites you about making more connections? Why?",
+      "position": 5,
+      "type": "text",
+      "options": {},
+      "required": false,
+      "answer": null
+    },
+    {
+      "id": "dfa9937c-5b9e-4260-91d6-edd702dc596d",
+      "label": "How can you invite more diverse voices and perspectives into your network? How can you ensure their contributions are valued and lifted up?",
+      "position": 6,
+      "type": "text",
+      "options": {},
+      "required": false,
+      "answer": null
+    }
+  ],
+  "inserted_at": "2024-09-13T16:56:58.884868Z",
+  "updated_at": "2024-11-08T16:38:32.453811Z",
+  "user_id": null,
+  "asset_errors": [],
+  "asset_map": {},
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"space-y-8\"><div class=\"space-y-6\"><div><form><div class=\"mb-5\"><div class=\"border-b border-slate-200\"><div class=\"sm:flex sm:items-baseline\"><h3 class=\"pb-4 text-lg leading-6 font-medium text-slate-900\">Test Form: </h3><div class=\"mt-4 sm:mt-0 sm:ml-10\"><nav class=\"-mb-px flex space-x-8\" aria-role=\"tabpanel\"></nav></div></div></div></div><div class=\"flex flex-col gap-4 sm:flex-row sm:justify-between\"><div class=\"w-full space-y-5 bg-white rounded-md shadow-md p-4\"><label for=\"07a01a09-8147-44d2-b63d-ad13d56df0bc\" class=\"block text-sm font-medium text-slate-700\">\n  Networks can empower members and individuals to participate in the advocacy process by:\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"07a01a09-8147-44d2-b63d-ad13d56df0bc\" class=\"mt-4\"><legend class=\"sr-only\">\n    Networks can empower members and individuals to participate in the advocacy process by:\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-07a01a09-8147-44d2-b63d-ad13d56df0bc-0\" name=\"radio[0]\" value=\"0\" title=\"Networks can empower members and individuals to participate in the advocacy process by: radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-07a01a09-8147-44d2-b63d-ad13d56df0bc-0\" class=\"block text-sm font-medium text-slate-700\">\n  Co-creating a policy agenda\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-07a01a09-8147-44d2-b63d-ad13d56df0bc-1\" name=\"radio[0]\" value=\"1\" title=\"Networks can empower members and individuals to participate in the advocacy process by: radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-07a01a09-8147-44d2-b63d-ad13d56df0bc-1\" class=\"block text-sm font-medium text-slate-700\">\n  Publishing research\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-07a01a09-8147-44d2-b63d-ad13d56df0bc-2\" name=\"radio[0]\" value=\"2\" title=\"Networks can empower members and individuals to participate in the advocacy process by: radio choice 2\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-07a01a09-8147-44d2-b63d-ad13d56df0bc-2\" class=\"block text-sm font-medium text-slate-700\">\n  Soliciting community feedback\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-07a01a09-8147-44d2-b63d-ad13d56df0bc-3\" name=\"radio[0]\" value=\"3\" title=\"Networks can empower members and individuals to participate in the advocacy process by: radio choice 3\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-07a01a09-8147-44d2-b63d-ad13d56df0bc-3\" class=\"block text-sm font-medium text-slate-700\">\n  Attending decision-maker meetings\n  \n</label></div></div></fieldset><label for=\"682a6765-0586-42dd-8e94-bd7e259ed5ea\" class=\"block text-sm font-medium text-slate-700\">\n  The benefits of engaging in collaborative advocacy practices do not include:\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"682a6765-0586-42dd-8e94-bd7e259ed5ea\" class=\"mt-4\"><legend class=\"sr-only\">\n    The benefits of engaging in collaborative advocacy practices do not include:\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-682a6765-0586-42dd-8e94-bd7e259ed5ea-0\" name=\"radio[1]\" value=\"0\" title=\"The benefits of engaging in collaborative advocacy practices do not include: radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-682a6765-0586-42dd-8e94-bd7e259ed5ea-0\" class=\"block text-sm font-medium text-slate-700\">\n  Gaining access to a diverse set of decision-makers\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-682a6765-0586-42dd-8e94-bd7e259ed5ea-1\" name=\"radio[1]\" value=\"1\" title=\"The benefits of engaging in collaborative advocacy practices do not include: radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-682a6765-0586-42dd-8e94-bd7e259ed5ea-1\" class=\"block text-sm font-medium text-slate-700\">\n  Increasing advocacy capacity\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-682a6765-0586-42dd-8e94-bd7e259ed5ea-2\" name=\"radio[1]\" value=\"2\" title=\"The benefits of engaging in collaborative advocacy practices do not include: radio choice 2\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-682a6765-0586-42dd-8e94-bd7e259ed5ea-2\" class=\"block text-sm font-medium text-slate-700\">\n  The sharing of information and resources\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-682a6765-0586-42dd-8e94-bd7e259ed5ea-3\" name=\"radio[1]\" value=\"3\" title=\"The benefits of engaging in collaborative advocacy practices do not include: radio choice 3\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-682a6765-0586-42dd-8e94-bd7e259ed5ea-3\" class=\"block text-sm font-medium text-slate-700\">\n  Cultivating competition\n  \n</label></div></div></fieldset><label for=\"9c1feaee-c982-462d-9a28-2632a0d1e1cd\" class=\"block text-sm font-medium text-slate-700\">\n  Collaborating with organizations outside of your policy area or expertise can detract from your advocacy goals.\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"9c1feaee-c982-462d-9a28-2632a0d1e1cd\" class=\"mt-4\"><legend class=\"sr-only\">\n    Collaborating with organizations outside of your policy area or expertise can detract from your advocacy goals.\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-9c1feaee-c982-462d-9a28-2632a0d1e1cd-0\" name=\"radio[2]\" value=\"0\" title=\"Collaborating with organizations outside of your policy area or expertise can detract from your advocacy goals. radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-9c1feaee-c982-462d-9a28-2632a0d1e1cd-0\" class=\"block text-sm font-medium text-slate-700\">\n  True\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-9c1feaee-c982-462d-9a28-2632a0d1e1cd-1\" name=\"radio[2]\" value=\"1\" title=\"Collaborating with organizations outside of your policy area or expertise can detract from your advocacy goals. radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-9c1feaee-c982-462d-9a28-2632a0d1e1cd-1\" class=\"block text-sm font-medium text-slate-700\">\n  False\n  \n</label></div></div></fieldset><label for=\"013408ba-b347-47fe-9ec3-5219344b0472\" class=\"block text-sm font-medium text-slate-700\">\n  Creating working groups, task forces, and steering committees allows for:\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"013408ba-b347-47fe-9ec3-5219344b0472\" class=\"mt-4\"><legend class=\"sr-only\">\n    Creating working groups, task forces, and steering committees allows for:\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-013408ba-b347-47fe-9ec3-5219344b0472-0\" name=\"radio[3]\" value=\"0\" title=\"Creating working groups, task forces, and steering committees allows for: radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-013408ba-b347-47fe-9ec3-5219344b0472-0\" class=\"block text-sm font-medium text-slate-700\">\n  Deepening understanding of root causes\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-013408ba-b347-47fe-9ec3-5219344b0472-1\" name=\"radio[3]\" value=\"1\" title=\"Creating working groups, task forces, and steering committees allows for: radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-013408ba-b347-47fe-9ec3-5219344b0472-1\" class=\"block text-sm font-medium text-slate-700\">\n  Diverse perspectives to inform your policy advocacy strategy\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-013408ba-b347-47fe-9ec3-5219344b0472-2\" name=\"radio[3]\" value=\"2\" title=\"Creating working groups, task forces, and steering committees allows for: radio choice 2\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-013408ba-b347-47fe-9ec3-5219344b0472-2\" class=\"block text-sm font-medium text-slate-700\">\n  More nuanced and comprehensive policy recommendations\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-013408ba-b347-47fe-9ec3-5219344b0472-3\" name=\"radio[3]\" value=\"3\" title=\"Creating working groups, task forces, and steering committees allows for: radio choice 3\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-013408ba-b347-47fe-9ec3-5219344b0472-3\" class=\"block text-sm font-medium text-slate-700\">\n  All of the above\n  \n</label></div></div></fieldset><label for=\"205fc013-f33a-4222-a5c0-3da0907e2d78\" class=\"block text-sm font-medium text-slate-700\">\n  Partnerships lead to more sustainable advocacy strategies\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"205fc013-f33a-4222-a5c0-3da0907e2d78\" class=\"mt-4\"><legend class=\"sr-only\">\n    Partnerships lead to more sustainable advocacy strategies\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-205fc013-f33a-4222-a5c0-3da0907e2d78-0\" name=\"radio[4]\" value=\"0\" title=\"Partnerships lead to more sustainable advocacy strategies radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-205fc013-f33a-4222-a5c0-3da0907e2d78-0\" class=\"block text-sm font-medium text-slate-700\">\n  True\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-205fc013-f33a-4222-a5c0-3da0907e2d78-1\" name=\"radio[4]\" value=\"1\" title=\"Partnerships lead to more sustainable advocacy strategies radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-205fc013-f33a-4222-a5c0-3da0907e2d78-1\" class=\"block text-sm font-medium text-slate-700\">\n  False\n  \n</label></div></div></fieldset><div><label for=\"text[5]\" class=\"block text-sm font-medium text-slate-700\">\n  What intimidates you about building your network? What excites you about making more connections? Why?\n  \n</label><div class=\"mt-1\"><input id=\"text[5]\" label=\"What intimidates you about building your network? What excites you about making more connections? Why?\" name=\"text[5]\" type=\"text\" class=\"shadow-sm focus:ring-blue-500 focus:border-blue-500 block w-full sm:text-sm border-slate-300 rounded-md\" placeholder=\"\"/></div></div><div><label for=\"text[6]\" class=\"block text-sm font-medium text-slate-700\">\n  How can you invite more diverse voices and perspectives into your network? How can you ensure their contributions are valued and lifted up?\n  \n</label><div class=\"mt-1\"><input id=\"text[6]\" label=\"How can you invite more diverse voices and perspectives into your network? How can you ensure their contributions are valued and lifted up?\" name=\"text[6]\" type=\"text\" class=\"shadow-sm focus:ring-blue-500 focus:border-blue-500 block w-full sm:text-sm border-slate-300 rounded-md\" placeholder=\"\"/></div></div><div class=\"flex justify-end\"><button type=\"submit\" class=\"px-4 py-2 text-sm rounded-md inline-flex items-center border border-transparent font-medium shadow-sm text-white bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500  disabled:opacity-50\">\n  Submit\n</button></div></div></div></form></div></div></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

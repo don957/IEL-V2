@@ -1,0 +1,20 @@
+{
+  "id": "3a82da2f-093a-4772-a31c-243b7acdcd00",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-16T01:21:20.630258Z",
+  "updated_at": "2026-02-16T07:32:16.646181Z",
+  "doc_id": null,
+  "user_id": "13bf852a-f35e-4b43-b73b-8ba803a012ca",
+  "badge_id": "3d05231d-97d8-414e-8d65-087456626644",
+  "form_entry_id": "50eb0edf-a4ce-4422-a02f-8f9383f1e783",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/dd38278-IEL%20Badges%20%288%29.png": "assets/1-IEL_Badges__8_.png",
+    "public/dd38278-IEL Badges (8).png": "assets/1-IEL_Badges__8_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/dd38278-IEL%20Badges%20%288%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/sandra-latti-misciasci\" class=\"underline text-blue-600\">sandra Latti Misciasci</a></div><div><b>Badge:</b> <a href=\"/badge/3d05231d-97d8-414e-8d65-087456626644\" class=\"underline text-blue-600\">Knowledge Builder</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contributions here!:</div><div class=\"flex flex-col gap-2\"><p>One of my biggest takeaways is that collaboration is not just a strategy, it is how real impact happens. When people, organizations, and systems come together with a shared purpose, the work becomes stronger, more aligned, and more sustainable. It really reinforced for me that no single entity can do this work alone, especially when it comes to influencing policy and creating meaningful change.</p><p></p><p>I also keep coming back to the importance of relationships. The work moves at the speed of trust. When relationships are strong, there is more openness, more alignment, and a greater ability to move ideas into action. That is what creates access and ultimately influence.</p><p></p><p>At the same time, collaboration has to be intentional. It is not just about bringing people together, it is about being clear on roles, aligned in messaging, and focused on shared outcomes. When that happens, the impact multiplies.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

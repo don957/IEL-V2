@@ -1,0 +1,20 @@
+{
+  "id": "b0514179-c2c7-4c8e-a1ae-3a39fe56bb5b",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-23T05:22:39.291653Z",
+  "updated_at": "2026-02-23T14:40:06.047825Z",
+  "doc_id": null,
+  "user_id": "f57f7819-0f25-465f-9546-42ffa8b61914",
+  "badge_id": "507ac143-52fb-41d2-9d22-98887300cab9",
+  "form_entry_id": "24f1829d-b726-4e9e-863a-fe3188a20cb3",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/56ffe7c-IEL%20Badges%20%2823%29.png": "assets/1-IEL_Badges__23_.png",
+    "public/56ffe7c-IEL Badges (23).png": "assets/1-IEL_Badges__23_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/56ffe7c-IEL%20Badges%20%2823%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/ashley-askins\" class=\"underline text-blue-600\">Ashley Askins</a></div><div><b>Badge:</b> <a href=\"/badge/507ac143-52fb-41d2-9d22-98887300cab9\" class=\"underline text-blue-600\">Strategic Advisor</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>For this peer discussion I responded to Emily who expressed frustration with feeling like not everyone understood the assignment. As a helpful way to process, I commented the following on her post: &quot;Hi Emily! I too have left encounters where both parties were not on the same initial first page. I&#39;m sorry your still feeling like a redo, but what would that look like for you now? I&#39;m sure you&#39;ve replayed it in your head over and over, so what does the new version look like where everyone understood what you were talking about and why?&quot; This opportunity to reengage in a conversation that has already taken place can help prepare her for a different way to launch into a conversation with future decision makers. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

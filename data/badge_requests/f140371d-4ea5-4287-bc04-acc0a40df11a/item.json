@@ -1,0 +1,20 @@
+{
+  "id": "f140371d-4ea5-4287-bc04-acc0a40df11a",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-24T21:59:11.280100Z",
+  "updated_at": "2026-02-24T23:23:51.064772Z",
+  "doc_id": null,
+  "user_id": "f7de5f12-86fa-4112-a247-c1dd31235dba",
+  "badge_id": "88bca5e5-8d7f-4c7b-9ab9-153219e8fb35",
+  "form_entry_id": "1ff032b6-7d04-4caf-8d8c-448b42bea9f9",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png": "assets/1-IEL_Badges__22_.png",
+    "public/22c89dd-IEL Badges (22).png": "assets/1-IEL_Badges__22_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/peter-knox\" class=\"underline text-blue-600\">Peter Knox</a></div><div><b>Badge:</b> <a href=\"/badge/88bca5e5-8d7f-4c7b-9ab9-153219e8fb35\" class=\"underline text-blue-600\">Platform Specialist</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>How does platform selection affect the overall social media strategy for advocacy?</p><p>Platform selection becomes critical when thinking about who our audiences are and how they like to or are able to engage with the content we create. In our Community Schools work, we focus our efforts and research engagement using the platforms that school partners and families use the most - often Facebook or school websites. But also, when we&#39;re thinking about our own brand and messaging, we shift how we speak and what we speak about based on the platform that is in use. So if we&#39;re transitioning to X, or to more shortform communication, we utilize pithy, direct language that is often intended to drive folx to more in-depth information. </p><p></p><p>What are the most critical factors to consider when developing a content calendar and engagement plan?</p><p>A content calendar, in my mind, depends on two primary factors. One is the schedule of the audience and the events or opportunities that your campaign can tie into. The other is the schedule and capacity of those managing social media. Social media campaigns often take more time and effort than many people think, which means when creating a calendar and cadence plan, you have to consider and factor in the time it takes to create and manage content online. So aligning the creator&#39;s schedule with the schedule of the intended audience is critical. </p><p></p><p>How do you tailor your content and messaging to align with the strengths of each platform?</p><p>As noted above, the depth of content is what is primarily affected by different platforms. For platforms like X, we use pithy, catchy comments or links, usually intended to drive audiences to more in-depth information on our website or to a report or research elements. For newsletters and other platforms, we often take a more narrative approach that utilizes videos, imagery, etc., for greater engagement and to capture folx attention for greater periods of time. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "06ac5673-c90b-41da-8f8c-9279e24a112c",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-12T20:08:52.601732Z",
+  "updated_at": "2025-08-15T16:32:30.100741Z",
+  "doc_id": null,
+  "user_id": "b2fb43fc-49bd-47f0-af60-c998fbf19fc9",
+  "badge_id": "bef11cc6-3c2b-435f-a893-97df9d17ab2a",
+  "form_entry_id": "4d8ccb1c-df2c-4cd0-8437-cb53ba2c1be7",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/1605398-IEL%20Badges%20%289%29.png": "assets/1-IEL_Badges__9_.png",
+    "public/1605398-IEL Badges (9).png": "assets/1-IEL_Badges__9_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/1605398-IEL%20Badges%20%289%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/barbara-boone\" class=\"underline text-blue-600\">Barbara Boone</a></div><div><b>Badge:</b> <a href=\"/badge/bef11cc6-3c2b-435f-a893-97df9d17ab2a\" class=\"underline text-blue-600\">Problem Solver</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>Some Resources that I’ve found helpful that I don’t think are already listed: </p><p>National Center for School Mental Health (NCSMH)</p><p>https://www.schoolmentalhealth.org/</p><p>Center for School Mental Health Policy and Practice (NASP) </p><p> https://www.nasponline.org/resources-and-publications</p><p>Collaborative for Academic, Social, and Emotional Learning (CASEL)</p><p>https://casel.org/</p><p>National Council of Nonprofits</p><p>https://www.councilofnonprofits.org/ </p><p>American Educational Research Association (AERA) </p><p>https://www.aera.net/</p><p>Education Reimagined</p><p>https://education-reimagined.org/</p><p>National Educators Association</p><p>https://www.nea.org/</p><p>National Association for the Education of Young Children (NAEYC)</p><p>https://www.naeyc.org/</p><p></p><p>I have also really appreciated these readings to crystallize the work of emancipatory leadership:</p><p>Pedagogy of the Oppressed (Paulo Freire, 1970)</p><p>Whose culture has capital? A critical race theory discussion of community cultural wealth (Tara Yosso, 2005)</p><p></p><p>Thank you to everyone for a very extensive list of amazing resources. Some of them are new and I will be diving into them soon. I have taken a few of the online certification courses through Nonprofitready.org and found them very enlightening.</p><p></p><p>I have learned A LOT from all of these resources - but I feel like it’s just the tip of the iceberg. All of these resources show that strong coalitions work best when they share a clear vision, set up shared decision-making, include diverse voices, maintain transparent communication, and celebrate small wins. I can use these ideas by blending research with community input and co-creating fair ways for everyone to participate. In my community, these approaches could unite schools, families, and local partners to improve student mental health and SEL. By starting with shared goals, offering clear ways to contribute, and showing visible progress, we can build trust and momentum. Challenges like competing priorities, fading interest, or certain voices being left out can be addressed by setting common goals, tracking and sharing progress, and ensuring leadership is inclusive. Because every community is unique, these strategies should be adapted to fit local needs and contexts.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "e2944f9f-8642-47c3-bd6e-db19d0cdb3fa",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-16T00:14:26.954846Z",
+  "updated_at": "2026-02-16T07:37:20.829743Z",
+  "doc_id": null,
+  "user_id": "13bf852a-f35e-4b43-b73b-8ba803a012ca",
+  "badge_id": "bef11cc6-3c2b-435f-a893-97df9d17ab2a",
+  "form_entry_id": "1ebd7120-8217-46d1-9b1a-f305bd4b844c",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/1605398-IEL%20Badges%20%289%29.png": "assets/1-IEL_Badges__9_.png",
+    "public/1605398-IEL Badges (9).png": "assets/1-IEL_Badges__9_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/1605398-IEL%20Badges%20%289%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/sandra-latti-misciasci\" class=\"underline text-blue-600\">sandra Latti Misciasci</a></div><div><b>Badge:</b> <a href=\"/badge/bef11cc6-3c2b-435f-a893-97df9d17ab2a\" class=\"underline text-blue-600\">Problem Solver</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>I have learned that strong coalitions do not happen by chance. They are built with intention, sustained through relationships, and strengthened by shared responsibility. As I continue to grow in this work, I am grounding myself in resources that support effective advocacy, meaningful collaboration, and long term impact.</p><p></p><p>Below are resources that have helped me think more strategically about how we build, sustain, and lead coalitions. My hope is that these serve as a starting point for us to learn, share, and continue strengthening our collective work together.</p><p></p><p>Coalition Development for Advocacy Work</p><p></p><p>Harvard Family Research Project and Karen Mapp Frameworks</p><p>https://mappcenter.familiesandschools.org/</p><p></p><p>Focus on building partnerships rooted in trust, shared responsibility, and authentic engagement with strong emphasis on co creation</p><p></p><p>Community Tool Box</p><p>https://ctb.ku.edu/en</p><p></p><p>Step by step guidance on building coalitions including mission setting, stakeholder mapping, and practical tools</p><p></p><p>National Council of Nonprofits</p><p>https://www.councilofnonprofits.org/tools-resources/advocacy</p><p></p><p>Guidance on advocacy rules, coalition structures, and collaboration practices</p><p></p><p>Methods to Maintain Member Engagement and Policy Focus</p><p></p><p>The Aspen Institute</p><p>https://www.aspeninstitute.org/programs/</p><p></p><p>Resources on sustaining collaboration and aligning work to shared outcomes</p><p></p><p>Stanford Social Innovation Review</p><p>https://ssir.org/articles/entry/collective_impact</p><p></p><p>Research based strategies on collective impact including communication and accountability</p><p></p><p>Nonprofit AF</p><p>https://nonprofitaf.com/</p><p></p><p>Practical and equity focused strategies to keep partners engaged and avoid burnout</p><p></p><p>Strategies for Managing Diverse Coalition Partnerships</p><p></p><p>PolicyLink</p><p>https://www.policylink.org/our-work</p><p></p><p>Equity centered approaches to coalition building and community engagement</p><p></p><p>Alliance for Justice</p><p>https://afj.org/resource-library/</p><p></p><p>Advocacy tools and guidance for policy work and coalition alignment</p><p></p><p>Bridgespan Group</p><p>https://www.bridgespan.org/insights/library</p><p></p><p>Strategies for managing partnerships, leadership alignment, and scaling impact</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

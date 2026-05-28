@@ -1,0 +1,20 @@
+{
+  "id": "2483fe4a-529b-4156-a855-09048f3c7856",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-15T00:05:49.294649Z",
+  "updated_at": "2026-02-16T07:33:31.867278Z",
+  "doc_id": null,
+  "user_id": "d903126f-d992-4d11-a88b-56800cf2a7c5",
+  "badge_id": "1b2ce000-0095-4555-bb84-22f9280efe02",
+  "form_entry_id": "75420b10-4fcd-42df-8048-05db0170ddda",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png": "assets/1-IEL_Badges__24_.png",
+    "public/ed2e425-IEL Badges (24).png": "assets/1-IEL_Badges__24_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/nicole-barraza\" class=\"underline text-blue-600\">Nicole Barraza</a></div><div><b>Badge:</b> <a href=\"/badge/1b2ce000-0095-4555-bb84-22f9280efe02\" class=\"underline text-blue-600\">Solution Architect</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>I have not created toolkits previously, but a challenge I think about is accessibility and usability. As an educator, I think about times where I may have created information to share with families or other educators at my school site, but it is hard to know if they are actually engaging with the resources/materials or find it meaningful. I think because of this anticipated challenge, it is important to seek feedback about the toolkits you have created. Is it too much information at once? Was it easy to understand? What could be improved? Asking for feedback might also give you an insight on what additional learning is needed amongst your collaborators, stakeholders, and community members. This might also give you insight into what is most accessible for people and how they prefer to receive information. It is interesting to read through other people’s responses and see that my anticipated challenge is common amongst us. I appreciate others writing that you may just have to get creative with how you engage your community around you. Scheduling one-on-one sessions, offering a lot of ranges of meeting times, or tailoring your information to each section of your audience (caregivers vs. educators vs. policy makers) can be helpful. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

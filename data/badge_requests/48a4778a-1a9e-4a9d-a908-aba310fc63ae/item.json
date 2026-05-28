@@ -1,0 +1,20 @@
+{
+  "id": "48a4778a-1a9e-4a9d-a908-aba310fc63ae",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-11T06:41:30.655351Z",
+  "updated_at": "2025-08-11T13:35:42.569154Z",
+  "doc_id": null,
+  "user_id": "7b74ab2f-2f39-404a-8a3c-3c754352cf6f",
+  "badge_id": "bef11cc6-3c2b-435f-a893-97df9d17ab2a",
+  "form_entry_id": "ffad0e2e-7733-4416-ad92-dfe2763444e5",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/1605398-IEL%20Badges%20%289%29.png": "assets/1-IEL_Badges__9_.png",
+    "public/1605398-IEL Badges (9).png": "assets/1-IEL_Badges__9_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/1605398-IEL%20Badges%20%289%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/asha-villafa-e-hernandez\" class=\"underline text-blue-600\">Asha Villafañe Hernandez</a></div><div><b>Badge:</b> <a href=\"/badge/bef11cc6-3c2b-435f-a893-97df9d17ab2a\" class=\"underline text-blue-600\">Problem Solver</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p></p><p>A truly transformative community schools coalition must shift from a deficit-based mindset to one that recognizes and amplifies existing community assets and strengths.  By embracing the ABCD (Asset-Based Community Development) principles, we understand that every community, regardless of socioeconomic challenges, possesses rich social, cultural, and institutional assets that can drive positive change.  We uncover these assets through assuming a &quot;treasure hunt mentality,&quot; carefully and intentionally mapping and mobilizing local talents, skills, and relationships that already exist within our neighborhoods, faith communities, cultural organizations, and informal networks. When we center our coalition-building work around these community assets, we move away from the traditional &quot;service provider&quot; model toward genuine partnership and community leadership.  The key is recognizing that sustainable change emerges when local residents and associations are the primary actors in their community&#39;s development, with outside institutions playing a supporting rather than leading role.  In short, we lead by stepping back: co-discovering and connecting local assets, fostering community-led initiatives, and building relationships that strengthen the community&#39;s capacity to solve its own challenges.  By focusing on what&#39;s strong rather than what&#39;s wrong, we create space for communities to leverage their existing wisdom, cultural wealth, and social capital to drive transformation from within, while ensuring that external resources and partnerships complement rather than replace local leadership and initiative.</p><p></p><p>Kretzmann, J. P., &amp; McKnight, J. L. (1993). Building communities from the inside out: A path toward finding and mobilizing a community&#39;s assets. ACTA Publications.</p><p></p><p>Free resource: https://drive.google.com/file/d/1zc0Vv2wYGs7ONX_9g5nZV33re4Vdo9XP/view</p><p></p><p>Additional resources: https://abcdinstitute.org/content.aspx?page_id=22&amp;club_id=104994&amp;module_id=680373</p><p>Recursos en español: https://abcdinstitute.org/content.aspx?page_id=22&amp;club_id=104994&amp;module_id=644682</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

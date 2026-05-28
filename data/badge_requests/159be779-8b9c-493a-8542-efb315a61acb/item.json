@@ -1,0 +1,20 @@
+{
+  "id": "159be779-8b9c-493a-8542-efb315a61acb",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-24T01:52:44.496562Z",
+  "updated_at": "2026-02-24T02:11:58.257715Z",
+  "doc_id": null,
+  "user_id": "c5fa4293-93e5-41c0-87e5-9c767bcddc9b",
+  "badge_id": "88bca5e5-8d7f-4c7b-9ab9-153219e8fb35",
+  "form_entry_id": "0a479c49-a299-40df-8173-0e07fdbc41df",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png": "assets/1-IEL_Badges__22_.png",
+    "public/22c89dd-IEL Badges (22).png": "assets/1-IEL_Badges__22_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/sam-barnett\" class=\"underline text-blue-600\">Sam Barnett</a></div><div><b>Badge:</b> <a href=\"/badge/88bca5e5-8d7f-4c7b-9ab9-153219e8fb35\" class=\"underline text-blue-600\">Platform Specialist</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>How does platform selection affect the overall social media strategy for advocacy? Platforms emphasize different types of media. Instagram is more focused on photo video for instance, whereas Twitter/X is more written word. I think it depends what you&#39;re trying to stress. I&#39;ve often found that sharing videos and photos is a powerful tool programs can use to advocate for themselves, so we&#39;ll often encourage posting on Instagram, LinkedIN, and Facebook.</p><p></p><p>What are the most critical factors to consider when developing a content calendar and engagement plan? I think it&#39;s important to consider the times of year when policy issues are most relevant, such as the legislative session or during the budget cycle.</p><p></p><p>How do you tailor your content and messaging to align with the strengths of each platform? I emphasize written campaigns on text heavy media platforms and photo/video campaigns on more visual platforms.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

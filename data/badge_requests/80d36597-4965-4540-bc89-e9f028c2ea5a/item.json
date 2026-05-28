@@ -1,0 +1,20 @@
+{
+  "id": "80d36597-4965-4540-bc89-e9f028c2ea5a",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-20T19:01:00.854988Z",
+  "updated_at": "2025-08-20T19:26:14.251797Z",
+  "doc_id": null,
+  "user_id": "e8d76217-6a1b-40b5-adf4-8ef245245954",
+  "badge_id": "88bca5e5-8d7f-4c7b-9ab9-153219e8fb35",
+  "form_entry_id": "f3176872-f53b-4b1f-9ed6-0b7dcd040fc4",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png": "assets/1-IEL_Badges__22_.png",
+    "public/22c89dd-IEL Badges (22).png": "assets/1-IEL_Badges__22_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/jesse-eugene-herriott\" class=\"underline text-blue-600\">Jesse Eugene Herriott</a></div><div><b>Badge:</b> <a href=\"/badge/88bca5e5-8d7f-4c7b-9ab9-153219e8fb35\" class=\"underline text-blue-600\">Platform Specialist</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>Social media provides lots of opportunities to build community, survey qualitative feedback, and engage in realtime. Platforms such as Facebook and instagram may resonate with different age cohorts but their individual strengths such as the ability to deliver strong media, breakout into independent groups, and launch ideas via hashtags are powerful catalysts for change. Twitter still provides a strong platform which focuses on short statements, and YouTube allows communities to produce strong multimedia (scripted and non-scripted) that is both intuitive and large enough to handle quality productions. All social media platforms should be leveraged in order to carry messages far and wide and build a base across geographical and other lines.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

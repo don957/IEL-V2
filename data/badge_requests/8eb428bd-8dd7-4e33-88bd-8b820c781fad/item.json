@@ -1,0 +1,20 @@
+{
+  "id": "8eb428bd-8dd7-4e33-88bd-8b820c781fad",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-16T17:33:03.738156Z",
+  "updated_at": "2026-02-16T18:40:12.422509Z",
+  "doc_id": null,
+  "user_id": "880808ee-9df1-4054-a69a-ed44db948667",
+  "badge_id": "1b2ce000-0095-4555-bb84-22f9280efe02",
+  "form_entry_id": "7803511e-981a-44f4-8fc6-7526b3f31dc0",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png": "assets/1-IEL_Badges__24_.png",
+    "public/ed2e425-IEL Badges (24).png": "assets/1-IEL_Badges__24_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/dorcas-anima-donkor\" class=\"underline text-blue-600\">Dorcas Anima Donkor</a></div><div><b>Badge:</b> <a href=\"/badge/1b2ce000-0095-4555-bb84-22f9280efe02\" class=\"underline text-blue-600\">Solution Architect</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>Identifying the right content and resources for a toolkit is critical to its impact and usability. At its foundation, the toolkit must include clear, concise messaging that clearly articulates its purpose, goals, and call to action. Equally important is the inclusion of strong data that demonstrates the effectiveness of the course, such as measurable outcomes, impact metrics, and evidence of success. To ensure the toolkit is both credible and representative, it should elevate diverse voices by incorporating scholar and family stories that highlight lived experiences and real-world impact. For maximum reach and effectiveness, the toolkit should be shared during meetings, distributed via email, and made readily accessible on the organization’s website, especially during key advocacy periods,so stakeholders can easily engage with and use the materials when it matters most.</p><p></p><p></p><p></p><p>Tracking the effectiveness and reach of the toolkit after dissemination.</p><p></p><p></p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

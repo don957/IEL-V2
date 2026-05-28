@@ -1,0 +1,20 @@
+{
+  "id": "6fe928eb-445d-41ec-950a-cf0812155a5b",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-16T14:28:42.818055Z",
+  "updated_at": "2026-02-16T18:41:15.221456Z",
+  "doc_id": null,
+  "user_id": "a46895ee-9e43-45ba-bb52-48138ca5c00e",
+  "badge_id": "1b2ce000-0095-4555-bb84-22f9280efe02",
+  "form_entry_id": "cfe4b82b-87d7-4d70-bb25-7d484d63287f",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png": "assets/1-IEL_Badges__24_.png",
+    "public/ed2e425-IEL Badges (24).png": "assets/1-IEL_Badges__24_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/camryn-little\" class=\"underline text-blue-600\">Camryn Little</a></div><div><b>Badge:</b> <a href=\"/badge/1b2ce000-0095-4555-bb84-22f9280efe02\" class=\"underline text-blue-600\">Solution Architect</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>Camryn Little</p><p>9:26 am</p><p>When establishing a toolkit, some stakeholders may perceive it as too political, too advanced for certain age groups, or misaligned with school policies. It is key to use the correct language, making sure that one&#39;s voice is being mobilized and they are making their own decision and being taught to strategize on how to emphasize their personal opinion. Digitalizing toolkits and finding ways to make the information interactive can be key for users so that the information is digestible and not all reading. This can also pose as a challenge in creation of a toolkit.</p><p></p><p>Camryn Little</p><p>9:28 am</p><p>@carley-taronji In my organization, I have understood that the creation of a toolkit is no small feat. For a smaller organization or community, this could take years of editing to produce a scholarly toolkit because it is so in-depth. Relevancy is always important and something I am constantly working on in my day-to-day!</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

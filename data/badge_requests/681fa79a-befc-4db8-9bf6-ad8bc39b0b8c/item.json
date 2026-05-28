@@ -1,0 +1,20 @@
+{
+  "id": "681fa79a-befc-4db8-9bf6-ad8bc39b0b8c",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-05T20:40:09.875687Z",
+  "updated_at": "2025-08-06T17:10:12.493891Z",
+  "doc_id": null,
+  "user_id": "e154dfd1-d224-411c-9510-17390593a4d5",
+  "badge_id": "bef11cc6-3c2b-435f-a893-97df9d17ab2a",
+  "form_entry_id": "e90d2d2d-5311-49ea-b535-ce8f00ae40e1",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/1605398-IEL%20Badges%20%289%29.png": "assets/1-IEL_Badges__9_.png",
+    "public/1605398-IEL Badges (9).png": "assets/1-IEL_Badges__9_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/1605398-IEL%20Badges%20%289%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/jlindenstraus\" class=\"underline text-blue-600\">Jessica Lindenstraus</a></div><div><b>Badge:</b> <a href=\"/badge/bef11cc6-3c2b-435f-a893-97df9d17ab2a\" class=\"underline text-blue-600\">Problem Solver</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>Potential barriers to coalition-building are mostly related to resources and trust. The larger and more diverse the coalition, the more difficult it is to align its members. For this reason, one strategy is to recruit members with diverse backgrounds and skillsets whose activities are aligned with the mission. Further, it is essential for coalitions to build trusting relationships among its members and in the community. To build a foundation of trust and a common strategy within a coalition, members should establish a common mission, goals, and measures of success. To build relationships in the community, coalitions should engage in community events and highlight relevant issues that are important to its members by sharing powerful stories. Only when coalition and community members have trusting relationships and a common mission can resources effectively be distributed and shared, whether that be supportive materials, technical assistance, or funding.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

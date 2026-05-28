@@ -1,0 +1,20 @@
+{
+  "id": "1e53fc1d-ac80-4ec8-8e6d-b1133d0e5920",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-06T20:08:30.876332Z",
+  "updated_at": "2025-08-07T14:16:57.915014Z",
+  "doc_id": null,
+  "user_id": "79618e42-abd5-4f30-9fda-5052670521a8",
+  "badge_id": "bef11cc6-3c2b-435f-a893-97df9d17ab2a",
+  "form_entry_id": "bfaa5ed7-df49-428f-915f-b0f2e1d9294b",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/1605398-IEL%20Badges%20%289%29.png": "assets/1-IEL_Badges__9_.png",
+    "public/1605398-IEL Badges (9).png": "assets/1-IEL_Badges__9_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/1605398-IEL%20Badges%20%289%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/nkese-rankine\" class=\"underline text-blue-600\">Nkese Rankine</a></div><div><b>Badge:</b> <a href=\"/badge/bef11cc6-3c2b-435f-a893-97df9d17ab2a\" class=\"underline text-blue-600\">Problem Solver</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>Addressing the challenges of coalition building begins with identifying genuine opportunities to foster community, welcome newcomers, and honor the diverse lived experiences that inspire individuals to engage with a cause. Based on the resources provided in this unit, there are several strategies for establishing and sustaining coalitions. These frameworks present both practical and theoretical approaches to understanding how coalitions emerge, disappear, or endure within communities. When contemplating the formation of a coalition in public service sectors such as education, it is essential for individuals and organizers to recognize that achieving 100% consensus is not always feasible. However, what can be attained is a shared commitment to work towards a common purpose, understanding the underlying motivations(“The Why”) that drive collective efforts.</p><p></p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

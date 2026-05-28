@@ -1,0 +1,20 @@
+{
+  "id": "e6599480-575c-454c-8a9d-aedda605aa03",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-16T02:26:20.537100Z",
+  "updated_at": "2026-02-16T07:34:09.601243Z",
+  "doc_id": null,
+  "user_id": "13bf852a-f35e-4b43-b73b-8ba803a012ca",
+  "badge_id": "1b2ce000-0095-4555-bb84-22f9280efe02",
+  "form_entry_id": "6eebbaa7-0498-4eb1-968c-fa2c26103b1c",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png": "assets/1-IEL_Badges__24_.png",
+    "public/ed2e425-IEL Badges (24).png": "assets/1-IEL_Badges__24_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/sandra-latti-misciasci\" class=\"underline text-blue-600\">sandra Latti Misciasci</a></div><div><b>Badge:</b> <a href=\"/badge/1b2ce000-0095-4555-bb84-22f9280efe02\" class=\"underline text-blue-600\">Solution Architect</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>What really stood out to me is that effective collaboration with local government is not just about getting a seat at the table, it is about solving real problems with clarity, strategy, and shared ownership. The focus has to be on building the right conditions so the work can move forward, sustain over time, and actually improve outcomes.</p><p>*Start with readiness. Understand the political will, public trust, and current investments so you are not building on a weak foundation. Be clear on the problem and focus on root causes, not just reactions. </p><p>*Build the right table by including those most impacted as true decision makers, and stay intentional about strengthening relationships across sectors to reduce barriers and move work forward.</p><p></p><p>*Create a clear plan with defined roles, outcomes, and timelines so the work can outlast leadership changes. Establish shared accountability between the community and system leaders. </p><p>*Leverage policy and funding to sustain the work, and take time to understand how local government operates so you can navigate and influence effectively. </p><p></p><p>*Be strategic with timing, use existing commitments to hold the work accountable, maximize what already exists before seeking new resources, and stay focused so the work remains targeted, measurable, and impactful.</p><p></p><p></p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

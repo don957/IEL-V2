@@ -1,0 +1,20 @@
+{
+  "id": "7e50f37d-d4ef-462e-8fb0-e9ab455f16d7",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-11T06:22:53.500128Z",
+  "updated_at": "2025-08-11T13:12:03.860017Z",
+  "doc_id": null,
+  "user_id": "7b74ab2f-2f39-404a-8a3c-3c754352cf6f",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "1f314037-17d9-4364-8709-3efcd9ba4330",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/asha-villafa-e-hernandez\" class=\"underline text-blue-600\">Asha Villafañe Hernandez</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your learnings here!:</div><div class=\"flex flex-col gap-2\"><p>As I reflect on this collective community capacity-building activity, I&#39;m struck by how deeply interconnected everything truly is.  Through our cohort&#39;s collective wisdom, we can clearly see how authentic systemic change starts with acknowledging our own wounds and those of our communities.  We can&#39;t rush into &quot;fixing&quot; things without first creating brave spaces for healing and truth-telling.  I&#39;ve seen firsthand how powerful it is when we take time to listen to our elders&#39; stories, honor our youth&#39;s visions, and weave together traditional wisdom with new perspectives.  What&#39;s become clear to me is that trust isn&#39;t built through formal meetings or strategic plans alone.  It grows through shared meals, showing up consistently, celebrating together, and standing beside each other during challenging times.  In my own practice, I&#39;m learning to slow down, to recognize that sustainable change happens at the speed of trust, and that every community has its own rhythm and timeline for healing.  The most profound lesson from our work in New Mexico over the years has been understanding that effective community capacity-building isn&#39;t about implementing programs from the top down; it&#39;s about creating conditions where community wisdom can flourish, where multiple generations can lead together, and where we acknowledge that everyone brings valuable gifts to the table.  When we approach this work with humility, patience, and a genuine commitment to walking alongside our communities, we can begin to see the emergence of what we hope to be truly transformative and lasting change.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

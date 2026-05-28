@@ -1,0 +1,20 @@
+{
+  "id": "31afedd7-b591-441b-a058-223e4cdb7ba4",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-16T03:59:14.826041Z",
+  "updated_at": "2026-02-16T07:35:08.973216Z",
+  "doc_id": null,
+  "user_id": "6012a806-d25e-440e-b00f-423b9cdf883c",
+  "badge_id": "3d05231d-97d8-414e-8d65-087456626644",
+  "form_entry_id": "fc5f8506-3558-4a2b-a9cd-4956572d12ed",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/dd38278-IEL%20Badges%20%288%29.png": "assets/1-IEL_Badges__8_.png",
+    "public/dd38278-IEL Badges (8).png": "assets/1-IEL_Badges__8_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/dd38278-IEL%20Badges%20%288%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/emily-henley\" class=\"underline text-blue-600\">Emily Henley</a></div><div><b>Badge:</b> <a href=\"/badge/3d05231d-97d8-414e-8d65-087456626644\" class=\"underline text-blue-600\">Knowledge Builder</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contributions here!:</div><div class=\"flex flex-col gap-2\"><p>Through EPFP, I am learning a great deal from the shared resources and conversations around collaborative advocacy. While I am still in the learning phase and often taking in more than I am contributing, I immediately bring what I am learning back to the literacy coalition I serve. I share new ideas about policy, advocacy strategy, and coalition building with our team and help connect EPFP discussions to the real work we are doing to improve literacy in our state. Even as I grow in confidence within EPFP, I am actively using the knowledge gained to strengthen our coalition’s understanding and decision-making.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

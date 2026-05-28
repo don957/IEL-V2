@@ -1,0 +1,20 @@
+{
+  "id": "8f0eaac8-3289-4154-bb48-590bc359ea51",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-09T13:45:56.234703Z",
+  "updated_at": "2025-08-11T00:15:04.958393Z",
+  "doc_id": null,
+  "user_id": "01c5ec28-12d0-43b5-a312-180476d43d48",
+  "badge_id": "1b2ce000-0095-4555-bb84-22f9280efe02",
+  "form_entry_id": "b0cdbf07-b743-403f-94c8-16e6e2e03f7f",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png": "assets/1-IEL_Badges__24_.png",
+    "public/ed2e425-IEL Badges (24).png": "assets/1-IEL_Badges__24_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/kelly-sperduto\" class=\"underline text-blue-600\">Kelly Sperduto</a></div><div><b>Badge:</b> <a href=\"/badge/1b2ce000-0095-4555-bb84-22f9280efe02\" class=\"underline text-blue-600\">Solution Architect</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p></p><p>Kelly Sperduto</p><p>9:42 am</p><p>The toolkits I have created are more focused on messaging campaigns for Community Schools. While they are part of the advocacy toolkit they are only a piece of the puzzle. That being said, various challenges have emerged. First of all, identifying the audience can be tricky. Sometimes that means having various versions of the messaging available based on who the end user is. Sometimes it means narrowing your focus to only one stakeholder group at a time. Another challenge is making sure the content is meaningful, digestable, and palatable. The timing of dissemination as well as the vehicle for dissemination are important. How often will you share information? How much information will you share? How will you share it? Will you track how many people interact with the information? Can you assess if the sharing of information was helpful?</p><p></p><p>Kelly Sperduto</p><p>9:43 am</p><p>@nkese-rankine I agree! I have to keep reminding myself to existing toolkits and information instead of recreating the wheel!</p><p></p><p>Kelly Sperduto</p><p>9:45 am</p><p>@lanisha-makle-ridley I agree! In our most recent messaging our for the New York State Community Schools Network we made sure to bullet each stakeholder group and speak directly to them. &quot;Teachers - Community Schools help with...., Parents - Community Schools will...Community members - Community Schools is&quot;. I think the more explicit the better!</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

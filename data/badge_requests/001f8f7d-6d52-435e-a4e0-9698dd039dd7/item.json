@@ -1,0 +1,20 @@
+{
+  "id": "001f8f7d-6d52-435e-a4e0-9698dd039dd7",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-12T17:45:31.999922Z",
+  "updated_at": "2026-02-12T18:30:42.101936Z",
+  "doc_id": null,
+  "user_id": "f7de5f12-86fa-4112-a247-c1dd31235dba",
+  "badge_id": "bef11cc6-3c2b-435f-a893-97df9d17ab2a",
+  "form_entry_id": "b714e9e3-76ea-4869-8c46-14d5178c7208",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/1605398-IEL%20Badges%20%289%29.png": "assets/1-IEL_Badges__9_.png",
+    "public/1605398-IEL Badges (9).png": "assets/1-IEL_Badges__9_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/1605398-IEL%20Badges%20%289%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/peter-knox\" class=\"underline text-blue-600\">Peter Knox</a></div><div><b>Badge:</b> <a href=\"/badge/bef11cc6-3c2b-435f-a893-97df9d17ab2a\" class=\"underline text-blue-600\">Problem Solver</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>My suggestion/thinking here is to apply values, principles, and practices of research-practice partnerships and community-based participatory action research to coalition building and maintenance. Grounded in the idea of &quot;nothing about us, without us&quot;, RPPs offer a functional and effective method and framework for conducting research and immediately applying it. Part of this practice is to lead with relationships, information sharing, and collaborative leadership. These are all principles that seem essential to the creation and development of effective coalitions. </p><p></p><p>Farell et al., (2022) &#39;Learning at the Boundaries of Research and Practice: A Framework for Understanding Research–Practice Partnerships&#39; is a helpful and clear article to begin to understand some of the underpinnings of RPPs. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

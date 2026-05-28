@@ -1,0 +1,20 @@
+{
+  "id": "e2016e72-828a-4b19-9757-9d4ab0e38e50",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-25T01:53:55.764442Z",
+  "updated_at": "2026-02-25T15:22:54.770996Z",
+  "doc_id": null,
+  "user_id": "1029da32-0f76-49a3-80ea-9646c419bb7d",
+  "badge_id": "34de5ef1-fbbb-41c9-bb49-bd92ab6bd16c",
+  "form_entry_id": "621c2d81-9a96-4ad5-923a-a1f6aa32d2fe",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/0594e5a-IEL%20Badges%20%2814%29.png": "assets/1-IEL_Badges__14_.png",
+    "public/0594e5a-IEL Badges (14).png": "assets/1-IEL_Badges__14_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/0594e5a-IEL%20Badges%20%2814%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/erin-d-maughan\" class=\"underline text-blue-600\">Erin D Maughan</a></div><div><b>Badge:</b> <a href=\"/badge/34de5ef1-fbbb-41c9-bb49-bd92ab6bd16c\" class=\"underline text-blue-600\">Insightful Contributor</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>I liked the article on big data and policy. It made me think about how important data can be-not just in advocating for change but in tracking to see how policy impacts peoples&#39; lives (SDOH) and how the data shows inequities, but not having complete data may actually be telling an incomplete story related to disparities. I like how easy it is to create dashboards and visualize data. I think this helps people digest it better.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

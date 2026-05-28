@@ -1,0 +1,25 @@
+{
+  "id": "fdd6a1ac-8e12-4e3a-a7e9-93a2f33ff212",
+  "name": "Youth/Adult Partnership",
+  "public": true,
+  "type": "badge",
+  "type_value": "micro_credential",
+  "description": "This micro-credential recognizes individuals who have developed a deep understanding of the importance of combating adultism and fostering equitable partnerships with youth in civic engagement. Earners will have demonstrated the ability to create inclusive environments that amplify the voices of youth, ensuring their meaningful participation in community decision-making processes.",
+  "tags": [],
+  "image": "public/41e6aed-7.png",
+  "inserted_at": "2024-07-09T18:47:24.457503Z",
+  "updated_at": "2024-07-25T18:08:03.397007Z",
+  "user_id": null,
+  "criteria": "Engage in a community discussion on the importance of youth inclusion in civic engagement. Share your experiences, ask questions, and provide feedback on the approaches others have taken to create inclusive environments for youth.",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/41e6aed-7.png": "assets/1-7.png",
+    "https://participate.community/img/k/public/097de48-V2%20Community%20Logos%20%289%29.png": "assets/2-V2_Community_Logos__9_.png",
+    "public/097de48-V2 Community Logos (9).png": "assets/2-V2_Community_Logos__9_.png",
+    "public/41e6aed-7.png": "assets/1-7.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col items-stretch gap-8 md:flex-row\"><div class=\"space-y-4\"><div class=\"px-8 py-10 bg-white rounded-lg shadow flex justify-center items-center\"><div class=\"w-32 h-32 rounded-full overflow-hidden shadow-2xl\"><img class=\"w-full h-full object-cover\" src=\"/img/k/public/41e6aed-7.png\" alt=\"The image representing the Youth/Adult Partnership badge\"/></div></div><div title=\"This badge is automatically awarded.\"><button type=\"button\" class=\"px-4 py-2 text-sm rounded-md inline-flex items-center border border-transparent font-medium shadow-sm text-white bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 w-full justify-center disabled:opacity-50\" disabled=\"disabled\">\n  Auto-awarded\n</button></div></div><div class=\"flex flex-col gap-8 w-full px-8 py-10 bg-white rounded-lg shadow \"><div class=\"flex flex-col gap-4 md:gap-0 md:flex-row md:justify-between\"><div class=\"text-center md:text-left space-y-4 md:space-y-2\"><h1 class=\"text-4xl font-bold\">Youth/Adult Partnership</h1><h2 class=\"text-xl \">Micro-Credential</h2></div><div class=\"flex gap-4\"><div class=\"w-12 h-12 overflow-hidden\"><img class=\"w-full h-full object-cover\" src=\"https://participate.community/img/k/public/097de48-V2%20Community%20Logos%20%289%29.png\" alt=\"The image representing the Institute of Educational Leadership issuer\"/></div><div><div>Issuer</div><div><a href=\"https://participate.community/communities/53d5959e-7732-4198-9b8d-4de259517def\" class=\"text-blue-600 underline\">\n              Institute of Educational Leadership\n            </a></div></div></div></div><div class=\"border-b border-slate-200\"></div><div class=\"flex flex-col gap-y-6\"><div><h3 class=\"text-2xl font-bold\">Description</h3><div>This micro-credential recognizes individuals who have developed a deep understanding of the importance of combating adultism and fostering equitable partnerships with youth in civic engagement. Earners will have demonstrated the ability to create inclusive environments that amplify the voices of youth, ensuring their meaningful participation in community decision-making processes.</div></div><div><h3 class=\"text-2xl font-bold\">Criteria</h3><div class=\"prose prose-a:text-blue-600 marker:prose-li:text-black first:prose-p:mt-0 prose-p:my-4 last:prose-p:mb-0 text-black leading-normal\"><p>\nEngage in a community discussion on the importance of youth inclusion in civic engagement. Share your experiences, ask questions, and provide feedback on the approaches others have taken to create inclusive environments for youth.</p></div></div></div></div></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

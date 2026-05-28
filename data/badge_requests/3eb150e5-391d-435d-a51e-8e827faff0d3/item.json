@@ -1,0 +1,20 @@
+{
+  "id": "3eb150e5-391d-435d-a51e-8e827faff0d3",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-13T00:43:43.127311Z",
+  "updated_at": "2026-02-13T02:12:01.037253Z",
+  "doc_id": null,
+  "user_id": "77613239-9d13-4a88-920b-3e36fedfe029",
+  "badge_id": "bef11cc6-3c2b-435f-a893-97df9d17ab2a",
+  "form_entry_id": "7739842c-0a13-4143-a816-853a9f168e13",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/1605398-IEL%20Badges%20%289%29.png": "assets/1-IEL_Badges__9_.png",
+    "public/1605398-IEL Badges (9).png": "assets/1-IEL_Badges__9_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/1605398-IEL%20Badges%20%289%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/kelsey-hernandez\" class=\"underline text-blue-600\">Kelsey Hernandez</a></div><div><b>Badge:</b> <a href=\"/badge/bef11cc6-3c2b-435f-a893-97df9d17ab2a\" class=\"underline text-blue-600\">Problem Solver</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>https://www.numberanalytics.com/blog/sustaining-advocacy-coalitions - I added this resource to the discussion to provide guidance on sustaining long-term momentum. There are many resources focused on starting coalitions, but I&#39;d like to uplift some that are focused on coalition sustainability. I&#39;m considering reaching out to the current coalitions I participate in to see if they have a toolkit around this.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "9a86c631-c03d-49bf-8ba8-62da4a48f422",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-18T05:33:54.220449Z",
+  "updated_at": "2025-08-19T02:52:45.394179Z",
+  "doc_id": null,
+  "user_id": "fba9b897-fe75-47f2-8f22-1d9394e171b2",
+  "badge_id": "88bca5e5-8d7f-4c7b-9ab9-153219e8fb35",
+  "form_entry_id": "f5cc35cc-91de-4e52-ab8d-0309475ea23a",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png": "assets/1-IEL_Badges__22_.png",
+    "public/22c89dd-IEL Badges (22).png": "assets/1-IEL_Badges__22_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/schylar-meadows\" class=\"underline text-blue-600\">Schylar Meadows</a></div><div><b>Badge:</b> <a href=\"/badge/88bca5e5-8d7f-4c7b-9ab9-153219e8fb35\" class=\"underline text-blue-600\">Platform Specialist</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>Provide detailed insights on specific platforms and their strengths, helping others understand when to use each platform effectively.</p><p>LinkedIn: I would use for a professional or academic audience who is intellectually curious about issues. If you want to reach high level people or emerging leaders in business, industry, nonprofit, academics, or science, LinkedIn is the platform. Strengths: Consistency in usage, trusted platform, decision-makers and leaders use this platform. Engagement and discussion or sharing are strong.</p><p></p><p>Facebook/Meta: I would use for all audiences. This platform is considered a “town hall” or “community square”. Strengths: Broad reach, can use storytelling via reels, fb stories, or a post to be shared with other users. User friendly. Long form content is a possibility. High degree of engagement if content is interesting or controversial. Best platform for sharing content among supporters.</p><p></p><p>IG: Excellent platform for visual storytelling in short form or medium form. Strengths: Pairs well with Meta. Reach is intergenerational. Could push out more content for those with a short attention span or preference of visual, targeted messaging. Share and reposts are routine. Can increase SEO placement.</p><p></p><p>You Tube: I would use this platform for educational content on advocacy, mobilization, or full length discussion of issues. Intergenerational usage. “You Tube University”. Strengths: Great for visual storytelling, interfaces across platforms, globally known platform. Long-form, short-form, or YT shorts can emphasize messages on advocacy, policy, or mobilization. Can increase SEO placement.</p><p></p><p>WhatsApp  or Signal: I would use either of these apps as a platform for messaging and mobilization. Strengths: Targeted messaging would work well on this platform. Well suited for messaging and implementation of mobilization plans. </p><p></p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

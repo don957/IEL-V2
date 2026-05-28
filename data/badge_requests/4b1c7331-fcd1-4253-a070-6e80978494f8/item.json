@@ -1,0 +1,20 @@
+{
+  "id": "4b1c7331-fcd1-4253-a070-6e80978494f8",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-09T13:33:07.889666Z",
+  "updated_at": "2025-08-11T00:13:29.792258Z",
+  "doc_id": null,
+  "user_id": "01c5ec28-12d0-43b5-a312-180476d43d48",
+  "badge_id": "3d05231d-97d8-414e-8d65-087456626644",
+  "form_entry_id": "90efdb28-3703-4cdf-a47e-c34ac70adf05",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/dd38278-IEL%20Badges%20%288%29.png": "assets/1-IEL_Badges__8_.png",
+    "public/dd38278-IEL Badges (8).png": "assets/1-IEL_Badges__8_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/dd38278-IEL%20Badges%20%288%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/kelly-sperduto\" class=\"underline text-blue-600\">Kelly Sperduto</a></div><div><b>Badge:</b> <a href=\"/badge/3d05231d-97d8-414e-8d65-087456626644\" class=\"underline text-blue-600\">Knowledge Builder</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contributions here!:</div><div class=\"flex flex-col gap-2\"><p></p><p>Kelly Sperduto</p><p>9:25 am</p><p>@yuliana-rocio I made connections with a lot of the things you have said. First of all, when you described a &quot;self fulfilling ecosystem&quot; in reminded me of the PD I have participated in with IEL focused on the Building Systems Guide. This work is extremely intentional. When you mentioned politics this also resonated with me. It is so important to have historical context when building networks. Issues that arose decades ago somehow come back into play as you try to rebuild bridges with individuals and organizations. Immersing yourself in the history of a community is truly essential. Sharing information being critical, I completely agreed. Everytime we discuss policy/advocacy, we always need to discuss messaging and a communications plan. Without widespread and clear communication the efforts will be in vein. Being thoughtful in including diverse voices and perspectives is also necessary in this work. Sometimes, as a network develops, it is easy to identify who is missing from the group. Other times it can be more challening. If a network is formed and a specific stakeholder group is intentionally or unintentionally absent from the group or even worse, not invited, the consequences can have a lasting impact on the credibility of the group. Once again, I reference one of my favorite sayings &quot;Go slow to go fast&quot;. When forming a network we need to give time and space to think about all of the lasting implications of our work.</p><p></p><p></p><p>Kelly Sperduto</p><p>9:32 am</p><p>@jill-geden when you mentioned the possible challenge of not being as effective as you hope to be or not making the impact you hope to, this resonated with me. I have first hand experience with working diligently to form a network only to have it fizzle out due to a variety of reasons, many of which can be outside of your control. While it can be frustrating and tiring, we have to learn from these experierences to move forward.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

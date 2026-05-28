@@ -1,0 +1,20 @@
+{
+  "id": "49884262-c266-4aeb-940c-e1d9d784acb4",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-13T19:17:05.355525Z",
+  "updated_at": "2025-08-19T01:38:35.299721Z",
+  "doc_id": null,
+  "user_id": "d0012f51-f675-42ae-ab3f-10aea4191e75",
+  "badge_id": "507ac143-52fb-41d2-9d22-98887300cab9",
+  "form_entry_id": "1129dce6-61c5-4929-be6c-ec18caa54df4",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/56ffe7c-IEL%20Badges%20%2823%29.png": "assets/1-IEL_Badges__23_.png",
+    "public/56ffe7c-IEL Badges (23).png": "assets/1-IEL_Badges__23_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/56ffe7c-IEL%20Badges%20%2823%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/mario-mendoza\" class=\"underline text-blue-600\">Mario Mendoza</a></div><div><b>Badge:</b> <a href=\"/badge/507ac143-52fb-41d2-9d22-98887300cab9\" class=\"underline text-blue-600\">Strategic Advisor</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>Complex Solutions </p><p>Breaking through decision-maker inaction despite prior discussions. </p><p>Ensuring parent voices are central and visibly supported by other stakeholders. </p><p>The complexity lies in balancing relationship-building with accountability; you need the meeting to be constructive and move the issue forward.</p><p>Practical Solutions</p><p>Prepare a concise one-page summary outlining the concern, its impact on students/families, and the specific policy or practice change requested.</p><p>Decide in advance who will present data, who will share a personal story, and who will make the closing “ask.”</p><p>Invite at least one board member or influential community partner to observe or participate, increasing accountability for follow-up.</p><p>Ensure parent representatives feel prepared and confident, possibly through a short coaching session on public speaking and framing messages.</p><p>Send a thank-you email within 24 hours summarizing key points and confirming next steps.</p><p>Continue visibility through school site visits and updates to involved stakeholders.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

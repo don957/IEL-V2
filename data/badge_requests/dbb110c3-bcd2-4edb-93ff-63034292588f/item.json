@@ -1,0 +1,20 @@
+{
+  "id": "dbb110c3-bcd2-4edb-93ff-63034292588f",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-14T18:31:19.487168Z",
+  "updated_at": "2026-02-15T02:52:12.419312Z",
+  "doc_id": null,
+  "user_id": "d903126f-d992-4d11-a88b-56800cf2a7c5",
+  "badge_id": "bef11cc6-3c2b-435f-a893-97df9d17ab2a",
+  "form_entry_id": "6aad9de1-5ba1-4d76-a9d3-a52ef3728849",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/1605398-IEL%20Badges%20%289%29.png": "assets/1-IEL_Badges__9_.png",
+    "public/1605398-IEL Badges (9).png": "assets/1-IEL_Badges__9_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/1605398-IEL%20Badges%20%289%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/nicole-barraza\" class=\"underline text-blue-600\">Nicole Barraza</a></div><div><b>Badge:</b> <a href=\"/badge/bef11cc6-3c2b-435f-a893-97df9d17ab2a\" class=\"underline text-blue-600\">Problem Solver</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>This is the information I shared with our cohort in the discussion section: </p><p></p><p>I noticed there were many great articles posted as resources, so I decided to try and find some meaningful videos that can build our collective knowledge. This video showcases Gladys Vega, the current President and CEO of La Colaborativa, a collaborative group with 35 years of advocacy and equity work. https://youtu.be/jOX2e0B57X8?si=9baQ6_GVFG7awI00 She talks about her start in organizing and advocacy work. She is a prime example of coalition building; she is not afraid to talk to people about real life issues and engage them in joining her work. One quote that really stood out to me was: “We make things happen because we don’t have a choice.” I also spent some time looking at her organization&#39;s website, especially this community organizing tab: https://la-colaborativa.org/what-we-do/community-organizing/ I think this is another great example of how to maintain member engagement and policy focus. It showcases very clearly their key issues and goals they are working for. The website as a whole is easy to navigate and has a clear place to go if you are interested in joining their work. </p><p></p><p>In addition to this, I began looking for advice on managing diverse coalition partnerships. From working with my union, I have come to realize that the peer-to-peer dialogue is immensely important in maintaining structure, power, and community. It is truly relationship building that is at the core of everything. You have to put effort into your relationships with those you are working with if you are hoping to rely on each other to do your coalition work. I found this talk by Amber L. Wright to be interesting; she talks about how to leverage better questions to build better relationships with one another. https://youtu.be/_gzfIf1w7A8?si=W07blgmr_KFgFvkX Lastly, this is a talk by Celeste Headlee simply titled “How to Have a Good Conversation”. https://youtu.be/H6n3iNh4XLI?si=-No16fc3PYC8xVsj She gives some basic conversation skills to help people both talk and listen in a meaningful way. The video is from 2015 and it still feels relevant to today and extremely relevant to policy work, where you will likely be talking to a wide variety of diverse people.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "b2ac612e-c660-41a9-8b9b-7cc2bd3143e7",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-01-30T23:31:00.197767Z",
+  "updated_at": "2026-02-06T20:09:10.881999Z",
+  "doc_id": null,
+  "user_id": "e4854c91-65fd-429d-85a7-5449fc09a12b",
+  "badge_id": "bef11cc6-3c2b-435f-a893-97df9d17ab2a",
+  "form_entry_id": "f19e0ec2-ef2c-4728-b945-166ba11b0d32",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/1605398-IEL%20Badges%20%289%29.png": "assets/1-IEL_Badges__9_.png",
+    "public/1605398-IEL Badges (9).png": "assets/1-IEL_Badges__9_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/1605398-IEL%20Badges%20%289%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/fabiana-zorrilla\" class=\"underline text-blue-600\">Fabiana Zorrilla</a></div><div><b>Badge:</b> <a href=\"/badge/bef11cc6-3c2b-435f-a893-97df9d17ab2a\" class=\"underline text-blue-600\">Problem Solver</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>I think coalitions could be excellent ways to create movement for a specific policy. But, I do think that they need to be effectively organized to make a change. For example, have regular meetings where participants can discuss how to approach challenging the status quo to create change. People also need to be committed to giving their full potential and effort to make something happen.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

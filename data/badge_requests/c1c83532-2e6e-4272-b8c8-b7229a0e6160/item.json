@@ -1,0 +1,20 @@
+{
+  "id": "c1c83532-2e6e-4272-b8c8-b7229a0e6160",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-23T04:23:10.009505Z",
+  "updated_at": "2026-02-23T14:42:38.342982Z",
+  "doc_id": null,
+  "user_id": "6dee5e79-b0ac-41e6-bd64-7366f6166593",
+  "badge_id": "507ac143-52fb-41d2-9d22-98887300cab9",
+  "form_entry_id": "e9a93529-cbdb-458d-a198-9a9f4f24f3a8",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/56ffe7c-IEL%20Badges%20%2823%29.png": "assets/1-IEL_Badges__23_.png",
+    "public/56ffe7c-IEL Badges (23).png": "assets/1-IEL_Badges__23_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/56ffe7c-IEL%20Badges%20%2823%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/mikaela-dacanay\" class=\"underline text-blue-600\">Mikaela Dacanay</a></div><div><b>Badge:</b> <a href=\"/badge/507ac143-52fb-41d2-9d22-98887300cab9\" class=\"underline text-blue-600\">Strategic Advisor</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>In setting up or conducting meetings with decision makers, a problem I anticipate encountering might be ensuring community voices are heard during the meeting. I say this because there are so many diverse experiences within my community that I would want to be highlighted, but there is always the risk of certain voices or intersectional identities being overshadowed for a number of reasons. In order to address this issue, I have begun thinking of methods of ways to ensure that as many voices are highlighted as possible. For instance, my issue centers around English Language Learners. I would ensure that the perspectives of not just the student and their family members are heard, but individuals at different ELPAC levels, with varying time in the United States, and speakers of various languages.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

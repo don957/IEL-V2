@@ -1,0 +1,118 @@
+{
+  "id": "f4a7498c-9561-419d-81a8-c2dd15bdc204",
+  "name": null,
+  "type": "form",
+  "version": 3,
+  "type_value": "form",
+  "fields": [
+    {
+      "id": "47387c77-bc55-4b51-bfec-01fc8d541acb",
+      "label": "Individuals should join sign-on letters.",
+      "position": 0,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "True",
+          "False"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "d5db66e1-3304-4db6-bdcc-85c6888b5e0a",
+      "label": "Letter-writing campaigns be used to do the following:",
+      "position": 1,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "Educate decision-makers on a specific topic or policy ask",
+          "Consolidate organizations’ support for a policy ask into one document",
+          "Communicate interest in a topic or policy to the general public",
+          "Provide evidence-based resources to coalition members"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "441c151e-d096-4a26-bf1d-2dcac5a5c426",
+      "label": "Which is not a best practice in leading a sign-on letter campaign includes:",
+      "position": 2,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "Review and vet the organizations signing on to your letter to ensure fit and position alignment",
+          "Give your network at least one business week to respond to your sign-on letter request",
+          "Send a copy of your submitted sign-on letter to those who joined the letter for their records",
+          "Invite your network to send their own version of your sign-on letter to their decision-makers"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "b22cebd2-526a-4811-89d9-c5c8b472739f",
+      "label": "When is a good time to initiate a sign-on letter?",
+      "position": 3,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "When a bill is coming up for a vote",
+          "During the budget or appropriations process",
+          "When a policy issue arises in the public consciousness",
+          "Both A and B",
+          "Both B and C"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "d2ff3ceb-a55d-4fe7-a184-77e031edd0e7",
+      "label": "Sign-on Letters and Letter-Writing Campaigns should provide the research supporting your policy ask",
+      "position": 4,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "True",
+          "False"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "58440ec9-0277-4777-b976-83c6f9f0b796",
+      "label": "How can you mobilize your network through sign-ons or letter-writing campaigns? What tools do you need to invest in to make this happen?",
+      "position": 5,
+      "type": "text",
+      "options": {},
+      "required": false,
+      "answer": null
+    },
+    {
+      "id": "3ac5a8ca-e39f-41f7-be85-75b20fc9440b",
+      "label": "Are there caucuses, groups, coalitions, or decision-makers with whom you can cultivate relationships through these advocacy tactics?",
+      "position": 6,
+      "type": "text",
+      "options": {},
+      "required": false,
+      "answer": null
+    }
+  ],
+  "inserted_at": "2024-09-20T15:44:14.385617Z",
+  "updated_at": "2024-11-08T16:40:59.939520Z",
+  "user_id": null,
+  "asset_errors": [],
+  "asset_map": {},
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"space-y-8\"><div class=\"space-y-6\"><div><form><div class=\"mb-5\"><div class=\"border-b border-slate-200\"><div class=\"sm:flex sm:items-baseline\"><h3 class=\"pb-4 text-lg leading-6 font-medium text-slate-900\">Test Form: </h3><div class=\"mt-4 sm:mt-0 sm:ml-10\"><nav class=\"-mb-px flex space-x-8\" aria-role=\"tabpanel\"></nav></div></div></div></div><div class=\"flex flex-col gap-4 sm:flex-row sm:justify-between\"><div class=\"w-full space-y-5 bg-white rounded-md shadow-md p-4\"><label for=\"47387c77-bc55-4b51-bfec-01fc8d541acb\" class=\"block text-sm font-medium text-slate-700\">\n  Individuals should join sign-on letters.\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"47387c77-bc55-4b51-bfec-01fc8d541acb\" class=\"mt-4\"><legend class=\"sr-only\">\n    Individuals should join sign-on letters.\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-47387c77-bc55-4b51-bfec-01fc8d541acb-0\" name=\"radio[0]\" value=\"0\" title=\"Individuals should join sign-on letters. radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-47387c77-bc55-4b51-bfec-01fc8d541acb-0\" class=\"block text-sm font-medium text-slate-700\">\n  True\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-47387c77-bc55-4b51-bfec-01fc8d541acb-1\" name=\"radio[0]\" value=\"1\" title=\"Individuals should join sign-on letters. radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-47387c77-bc55-4b51-bfec-01fc8d541acb-1\" class=\"block text-sm font-medium text-slate-700\">\n  False\n  \n</label></div></div></fieldset><label for=\"d5db66e1-3304-4db6-bdcc-85c6888b5e0a\" class=\"block text-sm font-medium text-slate-700\">\n  Letter-writing campaigns be used to do the following:\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"d5db66e1-3304-4db6-bdcc-85c6888b5e0a\" class=\"mt-4\"><legend class=\"sr-only\">\n    Letter-writing campaigns be used to do the following:\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-d5db66e1-3304-4db6-bdcc-85c6888b5e0a-0\" name=\"radio[1]\" value=\"0\" title=\"Letter-writing campaigns be used to do the following: radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-d5db66e1-3304-4db6-bdcc-85c6888b5e0a-0\" class=\"block text-sm font-medium text-slate-700\">\n  Educate decision-makers on a specific topic or policy ask\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-d5db66e1-3304-4db6-bdcc-85c6888b5e0a-1\" name=\"radio[1]\" value=\"1\" title=\"Letter-writing campaigns be used to do the following: radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-d5db66e1-3304-4db6-bdcc-85c6888b5e0a-1\" class=\"block text-sm font-medium text-slate-700\">\n  Consolidate organizations’ support for a policy ask into one document\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-d5db66e1-3304-4db6-bdcc-85c6888b5e0a-2\" name=\"radio[1]\" value=\"2\" title=\"Letter-writing campaigns be used to do the following: radio choice 2\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-d5db66e1-3304-4db6-bdcc-85c6888b5e0a-2\" class=\"block text-sm font-medium text-slate-700\">\n  Communicate interest in a topic or policy to the general public\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-d5db66e1-3304-4db6-bdcc-85c6888b5e0a-3\" name=\"radio[1]\" value=\"3\" title=\"Letter-writing campaigns be used to do the following: radio choice 3\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-d5db66e1-3304-4db6-bdcc-85c6888b5e0a-3\" class=\"block text-sm font-medium text-slate-700\">\n  Provide evidence-based resources to coalition members\n  \n</label></div></div></fieldset><label for=\"441c151e-d096-4a26-bf1d-2dcac5a5c426\" class=\"block text-sm font-medium text-slate-700\">\n  Which is not a best practice in leading a sign-on letter campaign includes:\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"441c151e-d096-4a26-bf1d-2dcac5a5c426\" class=\"mt-4\"><legend class=\"sr-only\">\n    Which is not a best practice in leading a sign-on letter campaign includes:\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-441c151e-d096-4a26-bf1d-2dcac5a5c426-0\" name=\"radio[2]\" value=\"0\" title=\"Which is not a best practice in leading a sign-on letter campaign includes: radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-441c151e-d096-4a26-bf1d-2dcac5a5c426-0\" class=\"block text-sm font-medium text-slate-700\">\n  Review and vet the organizations signing on to your letter to ensure fit and position alignment\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-441c151e-d096-4a26-bf1d-2dcac5a5c426-1\" name=\"radio[2]\" value=\"1\" title=\"Which is not a best practice in leading a sign-on letter campaign includes: radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-441c151e-d096-4a26-bf1d-2dcac5a5c426-1\" class=\"block text-sm font-medium text-slate-700\">\n  Give your network at least one business week to respond to your sign-on letter request\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-441c151e-d096-4a26-bf1d-2dcac5a5c426-2\" name=\"radio[2]\" value=\"2\" title=\"Which is not a best practice in leading a sign-on letter campaign includes: radio choice 2\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-441c151e-d096-4a26-bf1d-2dcac5a5c426-2\" class=\"block text-sm font-medium text-slate-700\">\n  Send a copy of your submitted sign-on letter to those who joined the letter for their records\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-441c151e-d096-4a26-bf1d-2dcac5a5c426-3\" name=\"radio[2]\" value=\"3\" title=\"Which is not a best practice in leading a sign-on letter campaign includes: radio choice 3\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-441c151e-d096-4a26-bf1d-2dcac5a5c426-3\" class=\"block text-sm font-medium text-slate-700\">\n  Invite your network to send their own version of your sign-on letter to their decision-makers\n  \n</label></div></div></fieldset><label for=\"b22cebd2-526a-4811-89d9-c5c8b472739f\" class=\"block text-sm font-medium text-slate-700\">\n  When is a good time to initiate a sign-on letter?\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"b22cebd2-526a-4811-89d9-c5c8b472739f\" class=\"mt-4\"><legend class=\"sr-only\">\n    When is a good time to initiate a sign-on letter?\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-b22cebd2-526a-4811-89d9-c5c8b472739f-0\" name=\"radio[3]\" value=\"0\" title=\"When is a good time to initiate a sign-on letter? radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-b22cebd2-526a-4811-89d9-c5c8b472739f-0\" class=\"block text-sm font-medium text-slate-700\">\n  When a bill is coming up for a vote\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-b22cebd2-526a-4811-89d9-c5c8b472739f-1\" name=\"radio[3]\" value=\"1\" title=\"When is a good time to initiate a sign-on letter? radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-b22cebd2-526a-4811-89d9-c5c8b472739f-1\" class=\"block text-sm font-medium text-slate-700\">\n  During the budget or appropriations process\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-b22cebd2-526a-4811-89d9-c5c8b472739f-2\" name=\"radio[3]\" value=\"2\" title=\"When is a good time to initiate a sign-on letter? radio choice 2\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-b22cebd2-526a-4811-89d9-c5c8b472739f-2\" class=\"block text-sm font-medium text-slate-700\">\n  When a policy issue arises in the public consciousness\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-b22cebd2-526a-4811-89d9-c5c8b472739f-3\" name=\"radio[3]\" value=\"3\" title=\"When is a good time to initiate a sign-on letter? radio choice 3\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-b22cebd2-526a-4811-89d9-c5c8b472739f-3\" class=\"block text-sm font-medium text-slate-700\">\n  Both A and B\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-b22cebd2-526a-4811-89d9-c5c8b472739f-4\" name=\"radio[3]\" value=\"4\" title=\"When is a good time to initiate a sign-on letter? radio choice 4\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-b22cebd2-526a-4811-89d9-c5c8b472739f-4\" class=\"block text-sm font-medium text-slate-700\">\n  Both B and C\n  \n</label></div></div></fieldset><label for=\"d2ff3ceb-a55d-4fe7-a184-77e031edd0e7\" class=\"block text-sm font-medium text-slate-700\">\n  Sign-on Letters and Letter-Writing Campaigns should provide the research supporting your policy ask\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"d2ff3ceb-a55d-4fe7-a184-77e031edd0e7\" class=\"mt-4\"><legend class=\"sr-only\">\n    Sign-on Letters and Letter-Writing Campaigns should provide the research supporting your policy ask\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-d2ff3ceb-a55d-4fe7-a184-77e031edd0e7-0\" name=\"radio[4]\" value=\"0\" title=\"Sign-on Letters and Letter-Writing Campaigns should provide the research supporting your policy ask radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-d2ff3ceb-a55d-4fe7-a184-77e031edd0e7-0\" class=\"block text-sm font-medium text-slate-700\">\n  True\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-d2ff3ceb-a55d-4fe7-a184-77e031edd0e7-1\" name=\"radio[4]\" value=\"1\" title=\"Sign-on Letters and Letter-Writing Campaigns should provide the research supporting your policy ask radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-d2ff3ceb-a55d-4fe7-a184-77e031edd0e7-1\" class=\"block text-sm font-medium text-slate-700\">\n  False\n  \n</label></div></div></fieldset><div><label for=\"text[5]\" class=\"block text-sm font-medium text-slate-700\">\n  How can you mobilize your network through sign-ons or letter-writing campaigns? What tools do you need to invest in to make this happen?\n  \n</label><div class=\"mt-1\"><input id=\"text[5]\" label=\"How can you mobilize your network through sign-ons or letter-writing campaigns? What tools do you need to invest in to make this happen?\" name=\"text[5]\" type=\"text\" class=\"shadow-sm focus:ring-blue-500 focus:border-blue-500 block w-full sm:text-sm border-slate-300 rounded-md\" placeholder=\"\"/></div></div><div><label for=\"text[6]\" class=\"block text-sm font-medium text-slate-700\">\n  Are there caucuses, groups, coalitions, or decision-makers with whom you can cultivate relationships through these advocacy tactics?\n  \n</label><div class=\"mt-1\"><input id=\"text[6]\" label=\"Are there caucuses, groups, coalitions, or decision-makers with whom you can cultivate relationships through these advocacy tactics?\" name=\"text[6]\" type=\"text\" class=\"shadow-sm focus:ring-blue-500 focus:border-blue-500 block w-full sm:text-sm border-slate-300 rounded-md\" placeholder=\"\"/></div></div><div class=\"flex justify-end\"><button type=\"submit\" class=\"px-4 py-2 text-sm rounded-md inline-flex items-center border border-transparent font-medium shadow-sm text-white bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500  disabled:opacity-50\">\n  Submit\n</button></div></div></div></form></div></div></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "6fe762f9-771d-4d60-954c-32badf9bf133",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-03-03T19:26:22.782272Z",
+  "updated_at": "2026-03-03T23:41:22.087348Z",
+  "doc_id": null,
+  "user_id": "f3b98c2e-eca5-4f2b-9862-63c272399d22",
+  "badge_id": "507ac143-52fb-41d2-9d22-98887300cab9",
+  "form_entry_id": "ede3098d-3346-4a47-bc4b-5d3558b0a2a2",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/56ffe7c-IEL%20Badges%20%2823%29.png": "assets/1-IEL_Badges__23_.png",
+    "public/56ffe7c-IEL Badges (23).png": "assets/1-IEL_Badges__23_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/56ffe7c-IEL%20Badges%20%2823%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/leslie-muhammad\" class=\"underline text-blue-600\">Leslie Muhammad</a></div><div><b>Badge:</b> <a href=\"/badge/507ac143-52fb-41d2-9d22-98887300cab9\" class=\"underline text-blue-600\">Strategic Advisor</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>A real-world problem I have encountered in setting up meetings with decision-makers is difficulty in securing a time that aligns with both the official’s schedule and the availability of key stakeholders. For example, when attempting to schedule a meeting with a local public official to discuss student support programs, I found that their calendar was booked weeks in advance, and coordinating with other team members added additional complexity. To address this issue, I have taken several steps: I reached out early to the official’s office with multiple proposed dates and times, provided a clear agenda to emphasize the importance of the meeting, and coordinated with my team to remain flexible and prepared for last-minute changes. Additionally, I have explored alternative methods, such as virtual meetings or brief check-ins, to ensure the discussion can still take place even when schedules are tight. These strategies have helped me increase the likelihood of securing meaningful engagement with decision-makers.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

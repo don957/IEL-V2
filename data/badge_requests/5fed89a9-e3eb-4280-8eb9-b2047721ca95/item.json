@@ -1,0 +1,20 @@
+{
+  "id": "5fed89a9-e3eb-4280-8eb9-b2047721ca95",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-17T08:37:10.406038Z",
+  "updated_at": "2025-08-19T01:51:11.312982Z",
+  "doc_id": null,
+  "user_id": "96b53b22-a065-42a2-8cee-888b582bdb9c",
+  "badge_id": "88bca5e5-8d7f-4c7b-9ab9-153219e8fb35",
+  "form_entry_id": "6b48f321-7cfd-4a1d-bc93-54748d5a5e73",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png": "assets/1-IEL_Badges__22_.png",
+    "public/22c89dd-IEL Badges (22).png": "assets/1-IEL_Badges__22_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/legena-roberts-kpinkpin\" class=\"underline text-blue-600\">Legena Roberts-Kpinkpin</a></div><div><b>Badge:</b> <a href=\"/badge/88bca5e5-8d7f-4c7b-9ab9-153219e8fb35\" class=\"underline text-blue-600\">Platform Specialist</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>I explored the below social media platform as I considered its usage to advance advocacy campaigns - </p><p>Platform- Instagram</p><p>Best Content Types\t- Visuals, Reels, Stories\t</p><p>Tone &amp; Style - Casual, emotional, aesthetic</p><p>Engagement Tips - Use hashtags, polls, and DMs</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

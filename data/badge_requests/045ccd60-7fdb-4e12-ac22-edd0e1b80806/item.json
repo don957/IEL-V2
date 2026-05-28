@@ -1,0 +1,20 @@
+{
+  "id": "045ccd60-7fdb-4e12-ac22-edd0e1b80806",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-23T03:31:13.139155Z",
+  "updated_at": "2026-02-23T14:24:46.695182Z",
+  "doc_id": null,
+  "user_id": "6012a806-d25e-440e-b00f-423b9cdf883c",
+  "badge_id": "88bca5e5-8d7f-4c7b-9ab9-153219e8fb35",
+  "form_entry_id": "49037463-f781-4299-8249-649a3e6150b5",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png": "assets/1-IEL_Badges__22_.png",
+    "public/22c89dd-IEL Badges (22).png": "assets/1-IEL_Badges__22_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/emily-henley\" class=\"underline text-blue-600\">Emily Henley</a></div><div><b>Badge:</b> <a href=\"/badge/88bca5e5-8d7f-4c7b-9ab9-153219e8fb35\" class=\"underline text-blue-600\">Platform Specialist</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>In advocacy, each social media platform has its own strengths, and knowing how to use them effectively can make campaigns much stronger.</p><p></p><p>Twitter/X – Great for real-time updates, policy discussions, and tagging decision-makers. It’s ideal for advocacy that needs to influence policymakers quickly.</p><p></p><p>LinkedIn – Best for professional audiences, coalition-building, and sharing research or evidence-based updates. It helps position your coalition as a credible authority.</p><p></p><p>Facebook – Works well for reaching families, educators, and local communities. Groups and events allow for engagement and organizing.</p><p></p><p>Instagram – Strong for visual storytelling, highlighting impact stories, and connecting emotionally with supporters. Short videos and infographics perform well.</p><p></p><p>TikTok – Useful for creative, short-form content that can reach new audiences and build public awareness quickly.</p><p></p><p>By matching the content type and audience to the platform, advocates can maximize reach, engagement, and influence, ensuring the message lands with the right people at the right time.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

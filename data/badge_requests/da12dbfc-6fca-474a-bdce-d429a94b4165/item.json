@@ -1,0 +1,20 @@
+{
+  "id": "da12dbfc-6fca-474a-bdce-d429a94b4165",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-06T21:59:46.025045Z",
+  "updated_at": "2026-02-07T22:34:17.280788Z",
+  "doc_id": null,
+  "user_id": "2a025785-fee0-4368-aae6-856800649a06",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "6f7a101f-f815-49d3-ace3-30ff2f07fb29",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/prince-johnson\" class=\"underline text-blue-600\">Prince Johnson</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your learnings here!:</div><div class=\"flex flex-col gap-2\"><p>Through this work, I’ve learned that grassroots movements are most powerful when they are rooted in relationships, shared stories, and real opportunities for people to lead. Integrating sustainable CTE has shown me how hands-on learning and career pathways can make organizing feel relevant, practical, and deeply connected to students’ lives. I’ve also realized that starting locally doesn’t limit impact. Strong community-based work can be the foundation for scaling ideas across schools, districts, and eventually to the state and national level. Most importantly, I’ve learned that lasting change happens when people see themselves not just as participants, but as leaders in a movement they helped build.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

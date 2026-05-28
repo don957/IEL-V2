@@ -1,0 +1,20 @@
+{
+  "id": "c7fd05ca-786b-4527-b2d5-f668be9773fc",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-13T22:31:59.309011Z",
+  "updated_at": "2025-08-14T19:01:32.030351Z",
+  "doc_id": null,
+  "user_id": "d0012f51-f675-42ae-ab3f-10aea4191e75",
+  "badge_id": "88bca5e5-8d7f-4c7b-9ab9-153219e8fb35",
+  "form_entry_id": "738abc77-bedf-463f-8b6c-ba053f8aed90",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png": "assets/1-IEL_Badges__22_.png",
+    "public/22c89dd-IEL Badges (22).png": "assets/1-IEL_Badges__22_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/mario-mendoza\" class=\"underline text-blue-600\">Mario Mendoza</a></div><div><b>Badge:</b> <a href=\"/badge/88bca5e5-8d7f-4c7b-9ab9-153219e8fb35\" class=\"underline text-blue-600\">Platform Specialist</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>Facebook</p><p>Strengths: Great for long-form updates, event invites, group coordination, and sharing documents or flyers. Parents and community partners widely use it.</p><p>Advocacy edge: Excellent for building community groups where parents, teachers, and partners can engage, discuss, and mobilize. You can promote events, share reports, host livestreams, and create sustained conversation.</p><p>Instagram</p><p>Strengths: Visual storytelling through photos, short videos, and Stories. Ideal for engaging students and younger families.</p><p>Advocacy edge: Use Instagram to share snapshots of student-led programs, highlight community school events, and give a behind-the-scenes look at achievements. Its focus on visuals lets you humanize your message.</p><p>TikTok</p><p>Strengths: Short, creative video platform with high engagement among teens and young adults.</p><p>Advocacy edge: Perfect for student-led messaging and campaigns. TikTok videos can go viral quickly, spreading awareness compellingly and authentically.</p><p>LinkedIn</p><p>Strengths: Professional network focused on careers and recruitment.</p><p>Advocacy edge: Useful for sharing program successes, building partnerships, and attracting staff or collaborators for community school initiatives.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

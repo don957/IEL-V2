@@ -1,0 +1,20 @@
+{
+  "id": "16875091-432f-4fd7-ae80-6bf873a296bc",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-13T17:42:47.961053Z",
+  "updated_at": "2025-08-19T01:34:36.980017Z",
+  "doc_id": null,
+  "user_id": "b2fb43fc-49bd-47f0-af60-c998fbf19fc9",
+  "badge_id": "1b2ce000-0095-4555-bb84-22f9280efe02",
+  "form_entry_id": "2337e1e7-1c61-4df1-9b45-056cb06bbafe",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png": "assets/1-IEL_Badges__24_.png",
+    "public/ed2e425-IEL Badges (24).png": "assets/1-IEL_Badges__24_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/barbara-boone\" class=\"underline text-blue-600\">Barbara Boone</a></div><div><b>Badge:</b> <a href=\"/badge/1b2ce000-0095-4555-bb84-22f9280efe02\" class=\"underline text-blue-600\">Solution Architect</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>Since I have never created or used an advocacy toolkit before, one challenge I anticipate is making sure the toolkit is both engaging and truly useful for its intended audience. I worry that without prior experience, I might include too much information - and make it too overwhelming. Another possible challenge might be distribution and accessibility. It’s one thing to design a well-thought-out toolkit; it’s another to get it into the hands of the right people in a way that encourages them to actually use it. For example, parents, teachers, and community members may have different preferred formats (print, online, visual, audio) and different amounts of time (and energy) to engage with the material. It would be important for distribution and accessibility - to meet people where they are. The last thing I can think of is in tracking the toolkits effectiveness. I’d like to know whether it led to meaningful action or change. Since I have never used a toolkit before, I’m unsure which metrics or feedback loops are most realistic to implement, especially in busy school or community environments.</p><p></p><p>Some solutions to these challenges might be: </p><p>Building in a short feedback form or quick survey linked by QR code.</p><p>Combining the toolkit distribution with an event or training session to encourage its use.</p><p>Using a modular structure so that core content remains consistent while certain sections can be tailored for specific audiences.</p><p></p><p></p><p> I’m especially interested in reading the rest of the posts to get a better understanding of the challenges and potential solutions.</p><p></p><p></p><p>Luciano’s point about making sure a toolkit doesn’t feel like “another item on everyone&#39;s long to-do list ” really resonated with me. I haven’t created a toolkit before either, but I’m also thinking a lot about how to present it so people actually want to use it. I like the idea of framing it as something that saves time or makes an existing process easier rather than adding work. Maybe combining it with a short, interactive session - or even a quick video walkthrough - could help create interest and show its value right away. I’m also curious if gamifying parts of it, like checklists or challenges, might make it more engaging.</p><p></p><p></p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

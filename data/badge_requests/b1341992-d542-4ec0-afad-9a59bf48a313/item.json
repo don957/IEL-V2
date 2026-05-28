@@ -1,0 +1,20 @@
+{
+  "id": "b1341992-d542-4ec0-afad-9a59bf48a313",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-09T21:54:23.020595Z",
+  "updated_at": "2025-08-09T22:53:28.887545Z",
+  "doc_id": null,
+  "user_id": "6f526356-7cc3-4e3b-9162-17de3b64f21e",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "30e4504b-25da-4569-abf5-f4ca9da7f4be",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/tess-dul\" class=\"underline text-blue-600\">Tess Dul</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your learnings here!:</div><div class=\"flex flex-col gap-2\"><p>I really appreciate the idea of the concept map as a practice for building community and working together on shared goals. It helps to connect people who cannot be in the same physical space - however, it was a little tricky to keep scrolling back and forth and to keep zooming in and out to read all the text. I could see how people who are uncomfortable with technology might shy away from an activity like this, so we would need to keep that in mind with our grassroots communities. Since we are focused on community schools, we will probably be more likely to have most of our participants in a local range where we could meet in person and make a concept map like this together on paper.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

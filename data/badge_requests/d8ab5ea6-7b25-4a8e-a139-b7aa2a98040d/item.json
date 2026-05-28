@@ -1,0 +1,20 @@
+{
+  "id": "d8ab5ea6-7b25-4a8e-a139-b7aa2a98040d",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-12T06:09:51.010701Z",
+  "updated_at": "2025-08-12T13:29:59.182957Z",
+  "doc_id": null,
+  "user_id": "415f26cf-d234-495f-a57f-398c10d14e2c",
+  "badge_id": "bef11cc6-3c2b-435f-a893-97df9d17ab2a",
+  "form_entry_id": "645caed6-e0fa-445a-b498-8c548ee5065e",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/1605398-IEL%20Badges%20%289%29.png": "assets/1-IEL_Badges__9_.png",
+    "public/1605398-IEL Badges (9).png": "assets/1-IEL_Badges__9_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/1605398-IEL%20Badges%20%289%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/dalia-escutia\" class=\"underline text-blue-600\">Dalia Escutia</a></div><div><b>Badge:</b> <a href=\"/badge/bef11cc6-3c2b-435f-a893-97df9d17ab2a\" class=\"underline text-blue-600\">Problem Solver</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>1. What patterns emerge from successful coalition examples?</p><p>Successful coalitions consistently engage diverse community voices, practice shared decision-making, and use data-informed strategies to guide action and sustain impact.</p><p></p><p>2. How can these approaches work in your community?</p><p>In my school community, these approaches can be applied by partnering with families, youth, and local organizations to co-lead initiatives that address student well-being, using tools that successfully align efforts with real needs.</p><p></p><p>3. What adaptations might different causes or communities require?</p><p>Different communities may need to adapt by ensuring culturally relevant engagement, building trust with historically excluded groups, and offering solutions that align and understand the community’s pace, language, and lived experiences.</p><p></p><p>Sharing a source:</p><p>Annie E. Casey Foundation. (2025, July 10). Building coalitions for community-led change. https://www.aecf.org/blog/building-coalitions-for-community-led-change</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

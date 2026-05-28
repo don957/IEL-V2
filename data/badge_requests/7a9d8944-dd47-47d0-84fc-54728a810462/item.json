@@ -1,0 +1,20 @@
+{
+  "id": "7a9d8944-dd47-47d0-84fc-54728a810462",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-05T14:35:57.290409Z",
+  "updated_at": "2025-08-05T17:01:51.342709Z",
+  "doc_id": null,
+  "user_id": "127c2c2f-79f5-495d-809f-490d002b58ad",
+  "badge_id": "bef11cc6-3c2b-435f-a893-97df9d17ab2a",
+  "form_entry_id": "3d35d681-006d-4b87-91d0-721905fb891d",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/1605398-IEL%20Badges%20%289%29.png": "assets/1-IEL_Badges__9_.png",
+    "public/1605398-IEL Badges (9).png": "assets/1-IEL_Badges__9_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/1605398-IEL%20Badges%20%289%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/tina-ye\" class=\"underline text-blue-600\">Tina Ye</a></div><div><b>Badge:</b> <a href=\"/badge/bef11cc6-3c2b-435f-a893-97df9d17ab2a\" class=\"underline text-blue-600\">Problem Solver</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>How to demonstrate resourcefulness in addressing barriers to coalition-building, offer actionable strategies, and foster collaboration to make meaningful community progress can be broken down into different steps. First,  identify and adapt to barriers can be done by proactively listening to stakeholders and identify the root causes of disagreement. Second an actionable strategy would be proposing clear steps in solving the disagreement. This represents that we are clear and transparent with issues, but also acknowledge that these issues are essential for grow. One way to foster collaboration is to understand that it is the coalition vs the problem not members vs each other. It is essential to ensure that all voices are heard and that underrepresented groups voices are heard in decision making processes. Define and share successes even if it&#39;s small milestones to ensure that everybody feels a meaning within the coalition. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

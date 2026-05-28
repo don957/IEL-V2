@@ -1,0 +1,20 @@
+{
+  "id": "99366dd6-47fc-4d4c-bd86-b4204de43b1c",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-18T15:30:15.086143Z",
+  "updated_at": "2025-08-19T02:56:20.472546Z",
+  "doc_id": null,
+  "user_id": "da443d9b-641e-49a9-abd3-d9cc743e5641",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "0ba03d2d-6b20-47fe-a9c8-d724c86afc56",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/natalie-avitia\" class=\"underline text-blue-600\">Natalie Avitia</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your learnings here!:</div><div class=\"flex flex-col gap-2\"><p>During the mind map I came across a wealth of knowledge and new information. Some things that particularly stood out but should have been in my tool kit since the beginning of my work was to ask stakeholders what their definitions of what we are set out to achieve and impact are. For example, I have not asked parents, students. staff, admin etc. what they feel leadership is, let alone shared power and leadership as a community school tenant. That is an example of something I will be implementing this year going forward in order to get a grasp of what stakeholders are looking for and to overall gain collective ownership of what we are all set out to achieve. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

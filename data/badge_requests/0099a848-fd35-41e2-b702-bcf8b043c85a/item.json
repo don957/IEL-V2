@@ -1,0 +1,20 @@
+{
+  "id": "0099a848-fd35-41e2-b702-bcf8b043c85a",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-09-16T22:35:17.207604Z",
+  "updated_at": "2025-09-19T18:44:09.878672Z",
+  "doc_id": null,
+  "user_id": "64a32844-966b-4ce7-bc7f-2686cb8b77a1",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "9939f079-ac33-443d-a8de-c7663c19841a",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/wendy-gavini\" class=\"underline text-blue-600\">Wendy Gavini</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your learnings here!:</div><div class=\"flex flex-col gap-2\"><p>This article talks about Collaborative Concept Mapping, which is a fun way for people to team up and visually sort out their ideas. The aim is to deepen our understanding of community movement strategies.</p><p></p><p>It focuses on two main points:  Working together: This is all about a group tackling a project, like creating a concept map. Everyone pitches in, sharing their experiences and perspectives, which helps everyone grow as a team. Sharing Knowledge:  This involves exchanging info and insights among group members. It means everyone gets to share their unique skills, which helps clarify tricky concepts and build new abilities.</p><p></p><p>The article also throws in some discussion questions to get people thinking about how shared resources can enhance our grasp of grassroots movements and how these strategies can be applied in communities or schools. Lastly, it notes that joining in on these activities helps strengthen the community, and there are various ways to acknowledge everyone&#39;s contributions.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

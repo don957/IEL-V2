@@ -1,0 +1,20 @@
+{
+  "id": "591a8230-d67d-4cb6-9a66-b0b96b17b74b",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-24T00:36:45.532410Z",
+  "updated_at": "2026-02-24T02:19:32.751542Z",
+  "doc_id": null,
+  "user_id": "52badfe3-f228-44b2-80b2-853853a4232f",
+  "badge_id": "3d05231d-97d8-414e-8d65-087456626644",
+  "form_entry_id": "5cdf57c8-8913-434b-bb73-c9f66ee6a8bf",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/dd38278-IEL%20Badges%20%288%29.png": "assets/1-IEL_Badges__8_.png",
+    "public/dd38278-IEL Badges (8).png": "assets/1-IEL_Badges__8_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/dd38278-IEL%20Badges%20%288%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/allison-wilson\" class=\"underline text-blue-600\">allison wilson</a></div><div><b>Badge:</b> <a href=\"/badge/3d05231d-97d8-414e-8d65-087456626644\" class=\"underline text-blue-600\">Knowledge Builder</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contributions here!:</div><div class=\"flex flex-col gap-2\"><p>This module resonated with me, especially through the lens of the Early Learning Fellows network. I have seen firsthand how advocacy becomes stronger when relationships are cultivated intentionally across sectors. The Fellows model reinforces that networking is not about collecting contacts. It is about building trust, shared purpose, and collective responsibility over time.</p><p></p><p>In the Fellows network, we have learned that sustained communication, shared leadership, and visible progress matter. When members see how their voice influences direction, engagement deepens. Inviting educators, administrators, and community partners into co-creating priorities shifts the work from compliance to ownership. That mirrors the module’s emphasis on empowering networks to help shape policy goals rather than simply mobilizing them after decisions are made.</p><p></p><p>I was also reminded that celebrating one another’s wins and showing up consistently builds relational equity. In early childhood systems work, where leaders are often stretched thin, advocacy networks must feel energizing rather than extractive.</p><p></p><p>What stands out most is that diverse voices lead to stronger policy solutions. The Fellows experience has shown me that when classroom educators, families, and system leaders are in conversation together, the resulting recommendations are more grounded and more implementable. Networking, in that sense, becomes not just a strategy for influence but a structure for shared learning and sustained change.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

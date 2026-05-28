@@ -1,0 +1,20 @@
+{
+  "id": "92f2c202-fa4a-4bb2-b559-d234b37296de",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-28T05:44:19.471529Z",
+  "updated_at": "2026-03-02T14:15:53.649752Z",
+  "doc_id": null,
+  "user_id": "233cb2c6-d61d-4d35-a1ec-209b35c57711",
+  "badge_id": "507ac143-52fb-41d2-9d22-98887300cab9",
+  "form_entry_id": "f1493be6-5fb0-498c-a679-97be5e174df9",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/56ffe7c-IEL%20Badges%20%2823%29.png": "assets/1-IEL_Badges__23_.png",
+    "public/56ffe7c-IEL Badges (23).png": "assets/1-IEL_Badges__23_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/56ffe7c-IEL%20Badges%20%2823%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/nada-anasseri\" class=\"underline text-blue-600\">Nada Anasseri</a></div><div><b>Badge:</b> <a href=\"/badge/507ac143-52fb-41d2-9d22-98887300cab9\" class=\"underline text-blue-600\">Strategic Advisor</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>I contributed to the Community Problem Bank by analyzing common challenges in meeting with decision makers, including difficulty securing meetings and ensuring community voices are meaningfully centered. I offered practical strategies such as leveraging warm introductions, aligning requests with district priorities, assigning clear speaking roles, pairing lived experience with data, preparing concise collateral, and sending a timely follow up within one business day. My responses provided actionable guidance that supports peers in strengthening preparation, refining their pitch, and building sustained relationships with policymakers.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

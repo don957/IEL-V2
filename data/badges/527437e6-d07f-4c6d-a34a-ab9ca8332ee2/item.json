@@ -1,0 +1,25 @@
+{
+  "id": "527437e6-d07f-4c6d-a34a-ab9ca8332ee2",
+  "name": "Workshop Value Creation Story",
+  "public": true,
+  "type": "badge",
+  "type_value": "credential",
+  "description": "The Value Creation Story credential recognizes individuals who have deeply reflected on and benefited from meaningful experiences, leading to enhanced practices, better results, and an evolved understanding of success.",
+  "tags": [],
+  "image": "public/1ba8f71-e20db81-v2 Card Images (50).png",
+  "inserted_at": "2023-10-06T15:22:53.829538Z",
+  "updated_at": "2024-05-08T17:56:42.634580Z",
+  "user_id": "8620cb1b-e31d-432b-9315-641871da6c8b",
+  "criteria": "Earners of this credential have shared their story on how they were able to derive and articulate value from their experiences, contributing to personal, professional, and organizational growth.",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/1ba8f71-e20db81-v2%20Card%20Images%20%2850%29.png": "assets/1-e20db81-v2_Card_Images__50_.png",
+    "https://participate.community/img/k/public/bd26439-Profile%20Picture.png": "assets/2-Profile_Picture.png",
+    "public/1ba8f71-e20db81-v2 Card Images (50).png": "assets/1-e20db81-v2_Card_Images__50_.png",
+    "public/bd26439-Profile Picture.png": "assets/2-Profile_Picture.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col items-stretch gap-8 md:flex-row\"><div class=\"space-y-4\"><div class=\"px-8 py-10 bg-white rounded-lg shadow flex justify-center items-center\"><div class=\"w-32 h-32 rounded-full overflow-hidden shadow-2xl\"><img class=\"w-full h-full object-cover\" src=\"/img/k/public/1ba8f71-e20db81-v2%20Card%20Images%20%2850%29.png\" alt=\"The image representing the Workshop Value Creation Story badge\"/></div></div><div title=\"Submit documentation to earn this badge\"><button type=\"button\" class=\"px-4 py-2 text-sm rounded-md inline-flex items-center border border-transparent font-medium shadow-sm text-white bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 w-full justify-center disabled:opacity-50\">\n  Get Started\n</button></div></div><div class=\"flex flex-col gap-8 w-full px-8 py-10 bg-white rounded-lg shadow \"><div class=\"flex flex-col gap-4 md:gap-0 md:flex-row md:justify-between\"><div class=\"text-center md:text-left space-y-4 md:space-y-2\"><h1 class=\"text-4xl font-bold\">Workshop Value Creation Story</h1><h2 class=\"text-xl \">Credential</h2></div><div class=\"flex gap-4\"><div class=\"w-12 h-12 overflow-hidden\"><img class=\"w-full h-full object-cover\" src=\"https://participate.community/img/k/public/bd26439-Profile%20Picture.png\" alt=\"The image representing the Greg Tanner issuer\"/></div><div><div>Issuer</div><div><a href=\"https://participate.community/u/iel-admin\" class=\"text-blue-600 underline\">\n              Greg Tanner\n            </a></div></div></div></div><div class=\"border-b border-slate-200\"></div><div class=\"flex flex-col gap-y-6\"><div><h3 class=\"text-2xl font-bold\">Description</h3><div>The Value Creation Story credential recognizes individuals who have deeply reflected on and benefited from meaningful experiences, leading to enhanced practices, better results, and an evolved understanding of success.</div></div><div><h3 class=\"text-2xl font-bold\">Criteria</h3><div class=\"prose prose-a:text-blue-600 marker:prose-li:text-black first:prose-p:mt-0 prose-p:my-4 last:prose-p:mb-0 text-black leading-normal\"><p>\nEarners of this credential have shared their story on how they were able to derive and articulate value from their experiences, contributing to personal, professional, and organizational growth.</p></div></div></div></div></div>",
+  "ownership_reason": "published_to_space",
+  "source_place_type": "space",
+  "source_place_id": "976010b8-a137-4bb1-ad3b-5474eb71dda5"
+}

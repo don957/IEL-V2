@@ -1,0 +1,20 @@
+{
+  "id": "798b1763-c25d-4b0b-98bd-8203804056f4",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2024-09-16T21:00:03.078733Z",
+  "updated_at": "2024-09-24T13:16:40.647746Z",
+  "doc_id": null,
+  "user_id": "717ee4fe-a42f-4d36-acc5-f0e3c1764701",
+  "badge_id": "f91f1a65-ac9a-458f-bb2e-243f24a05a47",
+  "form_entry_id": null,
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/851fa23-Badge%20%2829%29.png": "assets/1-Badge__29_.png",
+    "public/851fa23-Badge (29).png": "assets/1-Badge__29_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/851fa23-Badge%20%2829%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/basmat-ahmed\" class=\"underline text-blue-600\">Basmat Ahmed</a></div><div><b>Badge:</b> <a href=\"/badge/f91f1a65-ac9a-458f-bb2e-243f24a05a47\" class=\"underline text-blue-600\">Supporting Leaders of Tomorrow: Civic Engagement</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p></p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

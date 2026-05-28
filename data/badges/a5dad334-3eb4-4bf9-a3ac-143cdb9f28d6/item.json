@@ -1,0 +1,25 @@
+{
+  "id": "a5dad334-3eb4-4bf9-a3ac-143cdb9f28d6",
+  "name": "Building a Coalition",
+  "public": true,
+  "type": "badge",
+  "type_value": "micro_credential",
+  "description": "This micro credential recognizes the recipient's understanding of the key concepts related to coalition-building and policy advocacy. Through successfully answering assessment questions, the recipient demonstrates knowledge of coalition purposes, best practices, and strategies for mobilizing efforts toward shared policy goals.",
+  "tags": [],
+  "image": "public/eaf2d56-41_360.png",
+  "inserted_at": "2024-09-13T15:30:40.325055Z",
+  "updated_at": "2024-10-25T21:06:02.071791Z",
+  "user_id": null,
+  "criteria": "Demonstrate understanding of the role of coalitions in advocacy, the challenges and benefits of coalition-building, and best practices for maintaining a coalition.",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/eaf2d56-41_360.png": "assets/1-41_360.png",
+    "https://participate.community/img/k/public/097de48-V2%20Community%20Logos%20%289%29.png": "assets/2-V2_Community_Logos__9_.png",
+    "public/097de48-V2 Community Logos (9).png": "assets/2-V2_Community_Logos__9_.png",
+    "public/eaf2d56-41_360.png": "assets/1-41_360.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col items-stretch gap-8 md:flex-row\"><div class=\"space-y-4\"><div class=\"px-8 py-10 bg-white rounded-lg shadow flex justify-center items-center\"><div class=\"w-32 h-32 rounded-full overflow-hidden shadow-2xl\"><img class=\"w-full h-full object-cover\" src=\"/img/k/public/eaf2d56-41_360.png\" alt=\"The image representing the Building a Coalition badge\"/></div></div><div title=\"Submit documentation to earn this badge\"><button type=\"button\" class=\"px-4 py-2 text-sm rounded-md inline-flex items-center border border-transparent font-medium shadow-sm text-white bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 w-full justify-center disabled:opacity-50\">\n  Get Started\n</button></div></div><div class=\"flex flex-col gap-8 w-full px-8 py-10 bg-white rounded-lg shadow \"><div class=\"flex flex-col gap-4 md:gap-0 md:flex-row md:justify-between\"><div class=\"text-center md:text-left space-y-4 md:space-y-2\"><h1 class=\"text-4xl font-bold\">Building a Coalition</h1><h2 class=\"text-xl \">Micro-Credential</h2></div><div class=\"flex gap-4\"><div class=\"w-12 h-12 overflow-hidden\"><img class=\"w-full h-full object-cover\" src=\"https://participate.community/img/k/public/097de48-V2%20Community%20Logos%20%289%29.png\" alt=\"The image representing the Institute of Educational Leadership issuer\"/></div><div><div>Issuer</div><div><a href=\"https://participate.community/communities/53d5959e-7732-4198-9b8d-4de259517def\" class=\"text-blue-600 underline\">\n              Institute of Educational Leadership\n            </a></div></div></div></div><div class=\"border-b border-slate-200\"></div><div class=\"flex flex-col gap-y-6\"><div><h3 class=\"text-2xl font-bold\">Description</h3><div>This micro credential recognizes the recipient&#39;s understanding of the key concepts related to coalition-building and policy advocacy. Through successfully answering assessment questions, the recipient demonstrates knowledge of coalition purposes, best practices, and strategies for mobilizing efforts toward shared policy goals.</div></div><div><h3 class=\"text-2xl font-bold\">Criteria</h3><div class=\"prose prose-a:text-blue-600 marker:prose-li:text-black first:prose-p:mt-0 prose-p:my-4 last:prose-p:mb-0 text-black leading-normal\"><p>\nDemonstrate understanding of the role of coalitions in advocacy, the challenges and benefits of coalition-building, and best practices for maintaining a coalition.</p></div></div></div></div></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "63a96184-f87e-45f0-88a8-163b8829959c",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2024-12-19T14:49:45.344773Z",
+  "updated_at": "2025-03-12T14:10:16.606351Z",
+  "doc_id": null,
+  "user_id": "e190e1bd-f7d6-46be-935c-7bac16436af2",
+  "badge_id": "8c93ec69-1536-49a8-8e60-27e3b08dff6f",
+  "form_entry_id": "01b34c1e-ed86-4a4f-9706-11786e3ece5a",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/5a00323-Leaders%20of%20Tomorrow%20%283%29.png": "assets/1-Leaders_of_Tomorrow__3_.png",
+    "public/5a00323-Leaders of Tomorrow (3).png": "assets/1-Leaders_of_Tomorrow__3_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/5a00323-Leaders%20of%20Tomorrow%20%283%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/melissa-stanley\" class=\"underline text-blue-600\">Melissa Stanley</a></div><div><b>Badge:</b> <a href=\"/badge/8c93ec69-1536-49a8-8e60-27e3b08dff6f\" class=\"underline text-blue-600\">Empowerment Through Connection - Embedding Mentoring to Support Immigrant and Refugee Youth</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p></p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

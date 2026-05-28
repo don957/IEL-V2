@@ -1,0 +1,20 @@
+{
+  "id": "50ea76f7-b2e6-4cb4-8924-0bb6f560963d",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-19T19:33:08.232484Z",
+  "updated_at": "2026-02-22T00:04:51.633632Z",
+  "doc_id": null,
+  "user_id": "06276ed4-9553-42a5-a484-a67eab83f714",
+  "badge_id": "88bca5e5-8d7f-4c7b-9ab9-153219e8fb35",
+  "form_entry_id": "a642b838-cd9d-431b-b9d7-192b73678d87",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png": "assets/1-IEL_Badges__22_.png",
+    "public/22c89dd-IEL Badges (22).png": "assets/1-IEL_Badges__22_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/kate-bauer-jones\" class=\"underline text-blue-600\">Kate Bauer-Jones</a></div><div><b>Badge:</b> <a href=\"/badge/88bca5e5-8d7f-4c7b-9ab9-153219e8fb35\" class=\"underline text-blue-600\">Platform Specialist</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>My summary of this module is that effective advocacy on social media comes down to knowing our audience, choosing platforms with intention, and delivering clear and purposeful content in service to keeping our core message focused and our community engaged! </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "340acd19-eee4-47b2-8078-772eae857668",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-24T19:26:51.252216Z",
+  "updated_at": "2026-02-24T23:23:52.419731Z",
+  "doc_id": null,
+  "user_id": "f3b98c2e-eca5-4f2b-9862-63c272399d22",
+  "badge_id": "3d05231d-97d8-414e-8d65-087456626644",
+  "form_entry_id": "46f70d27-ac1b-421f-a103-353a66c981c5",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/dd38278-IEL%20Badges%20%288%29.png": "assets/1-IEL_Badges__8_.png",
+    "public/dd38278-IEL Badges (8).png": "assets/1-IEL_Badges__8_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/dd38278-IEL%20Badges%20%288%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/leslie-muhammad\" class=\"underline text-blue-600\">Leslie Muhammad</a></div><div><b>Badge:</b> <a href=\"/badge/3d05231d-97d8-414e-8d65-087456626644\" class=\"underline text-blue-600\">Knowledge Builder</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contributions here!:</div><div class=\"flex flex-col gap-2\"><p>Creating the concept map helped me better understand collaborative advocacy because it allowed me to see how everything connects. Instead of thinking about advocacy as a straight line, I now see it as a cycle. Relationships influence strategy, strategy influences engagement, and engagement shapes policy. Then those policy outcomes impact relationships again. It showed me that collaboration is ongoing and interconnected.</p><p></p><p>One new insight I gained was noticing what was missing. We talk a lot about giving people access to information and opportunities to participate, but we do not always make sure the information is clear and easy to understand. I also realized that asking for community input is not enough. We have to explain how their input will be used. I also saw more clearly how power and politics play a role in every partnership.</p><p></p><p>I can apply these ideas in my own advocacy work by being more intentional about connecting organizations to the people they serve. I want to create more space for community members to share their experiences and help shape decisions. I can also make sure that planning, engagement, and evaluation are connected from the beginning instead of treated as separate steps.</p><p></p><p>Some challenges in maintaining strong collaborative networks include limited time, competing priorities, and lack of capacity. Building trust, especially with parents and youth, takes time and consistency. Without clear communication and shared goals, partnerships can lose focus.</p><p></p><p>To make sure diverse voices are meaningfully included in policymaking, we have to go beyond simply inviting people to the table. We must create real opportunities for them to influence decisions. This means being intentional about sharing power, providing support and resources, and centering the voices of those most impacted. When lived experience guides the work, advocacy becomes stronger and more effective.</p><p></p><p></p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "7223e064-5ca6-41dd-a8b3-75f0502d8191",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-17T21:48:01.870238Z",
+  "updated_at": "2025-08-19T01:50:24.825281Z",
+  "doc_id": null,
+  "user_id": "c70ff365-8820-4a16-a9d2-0fbd1ba0943b",
+  "badge_id": "1b2ce000-0095-4555-bb84-22f9280efe02",
+  "form_entry_id": "648ae24b-7e81-4620-812a-51cb7b78df39",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png": "assets/1-IEL_Badges__24_.png",
+    "public/ed2e425-IEL Badges (24).png": "assets/1-IEL_Badges__24_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/robert-popik\" class=\"underline text-blue-600\">Robert Popik</a></div><div><b>Badge:</b> <a href=\"/badge/1b2ce000-0095-4555-bb84-22f9280efe02\" class=\"underline text-blue-600\">Solution Architect</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>One challenge in utilizing toolkits that has come up multiple times in my experience as a Community School Director is using the National PTA’s Local Leader Toolkit to support our Parent Association Executive Board. While this is an excellent toolkit and resource for parents, we have found that our parent leaders did not always have the time to review the resource or the information was not accessible for some of our parents (be it language, literacy level, etc). One successful strategy to help build the capacity of our parent leaders was simply to conduct a peer-learning discussion session connected to the Local Leader Toolkit. Through the session, our parent coordinator was able to discuss various sections of the toolkit and parents shared their own knowledge and experience connected to the information within the toolkit. This proved to be a helpful solution to the issue of accessibility, however, this extra session dedicated to the effectiveness of the toolkit required time and resources that we do not always have. I welcome any and all additional resources/toolkits/ideas regarding the cultivation of parent leadership capacity.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

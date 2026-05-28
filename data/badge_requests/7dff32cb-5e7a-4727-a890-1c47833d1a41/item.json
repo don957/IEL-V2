@@ -1,0 +1,20 @@
+{
+  "id": "7dff32cb-5e7a-4727-a890-1c47833d1a41",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-15T22:03:30.480449Z",
+  "updated_at": "2026-02-15T22:31:02.816750Z",
+  "doc_id": null,
+  "user_id": "4c74e802-9a2f-4dbe-a14c-4ca2ee9faa97",
+  "badge_id": "3d05231d-97d8-414e-8d65-087456626644",
+  "form_entry_id": "067b1ad5-db39-4350-8192-25c8754d9a24",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/dd38278-IEL%20Badges%20%288%29.png": "assets/1-IEL_Badges__8_.png",
+    "public/dd38278-IEL Badges (8).png": "assets/1-IEL_Badges__8_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/dd38278-IEL%20Badges%20%288%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/deangela-n-hall\" class=\"underline text-blue-600\">DeAngela N Hall</a></div><div><b>Badge:</b> <a href=\"/badge/3d05231d-97d8-414e-8d65-087456626644\" class=\"underline text-blue-600\">Knowledge Builder</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contributions here!:</div><div class=\"flex flex-col gap-2\"><p>In Module 3, I learned how essential intentional networking is to policy advocacy.  I&#39;ve always known relationships matter, but this module showed how much ongoing work it takes to build, maintain, and strengthen true collaboration. Expanding a network means creating opportunities, identifying shared goals, and actively participating in spaces where collective impact can grow. </p><p></p><p>Alignment stood out as a key foundation-understanding where organizations agree, disagree, and share neutral ground helps build trust.  Collaboration isn&#39;t one-sided; it requires exchanging resources, showing up in meetings and conferences, and making sure every partner&#39;s voice is valued. Co-creation also signals trust and strengthens polity goals across committees, task forces, and working groups. </p><p></p><p>The concept-mapping activity highlighted gaps in accessibility withing my own network.  It reminded me how important it is to offer virtual options, provide language access and ensure everyone can fully participate.  This is especially relevant in my current work as my community continues to change.  Ensuring equitable access to advocacy spaces is essential for families to have their voices heard.</p><p></p><p>Overall, this module reinforced that collaborative advocacy is built on trust, alignment, accessibility, and shared purpose. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

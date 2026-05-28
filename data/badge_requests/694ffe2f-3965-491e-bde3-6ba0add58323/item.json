@@ -1,0 +1,20 @@
+{
+  "id": "694ffe2f-3965-491e-bde3-6ba0add58323",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-24T17:33:26.804129Z",
+  "updated_at": "2026-02-24T19:25:38.550940Z",
+  "doc_id": null,
+  "user_id": "f3b98c2e-eca5-4f2b-9862-63c272399d22",
+  "badge_id": "bef11cc6-3c2b-435f-a893-97df9d17ab2a",
+  "form_entry_id": "51d9ecbf-21e4-406f-befc-d5ebb9dac68d",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/1605398-IEL%20Badges%20%289%29.png": "assets/1-IEL_Badges__9_.png",
+    "public/1605398-IEL Badges (9).png": "assets/1-IEL_Badges__9_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/1605398-IEL%20Badges%20%289%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/leslie-muhammad\" class=\"underline text-blue-600\">Leslie Muhammad</a></div><div><b>Badge:</b> <a href=\"/badge/bef11cc6-3c2b-435f-a893-97df9d17ab2a\" class=\"underline text-blue-600\">Problem Solver</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p></p><p></p><p>Coalition development for advocacy work</p><p></p><p>A great resource to use that explains each component it through Aristotle. https://www.aristotle.com/blog/2024/09/what-is-coalition-building-in-advocacy-work/#:~:text=As%20a%20staunch%20member%20of,of%20advantages%20for%20everyone%20involved.</p><p></p><p>Best Practices for Effective Advocacy</p><p>Define Shared Goals: Clearly articulate a primary objective to unify diverse members.</p><p>Diverse Recruitment: Engage individuals and stakeholders with varied expertise and perspectives to enrich collective insights.</p><p>Formalize Structure: Establish clear rules for communication and decision-making to maintain motivation and adaptability.</p><p>Manage &quot;Turf&quot; Issues: Use tools like the Tension of Turf Guide to navigate organizational egos and competition.</p><p>Focus on Short-Term Wins: Set achievable milestones to foster momentum and a sense of accomplishment among partners.</p><p>Methods to maintain member engagement and policy focus</p><p></p><p>Strategies for managing diverse coalition partnerships</p><p></p><p>Interaction Institute for Social Change</p><p>The Interaction Institute for Social Change (IISC) is a nonprofit organization based in Boston, Massachusetts, dedicated to advancing racial equity, collaborative leadership, and social justice. It partners with nonprofits, foundations, and public agencies to design processes that strengthen networks, build shared vision, and transform systems for greater inclusion and impact.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

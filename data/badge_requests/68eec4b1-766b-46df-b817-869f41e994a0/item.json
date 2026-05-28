@@ -1,0 +1,20 @@
+{
+  "id": "68eec4b1-766b-46df-b817-869f41e994a0",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-18T02:17:32.515929Z",
+  "updated_at": "2025-08-19T01:50:55.869885Z",
+  "doc_id": null,
+  "user_id": "6f526356-7cc3-4e3b-9162-17de3b64f21e",
+  "badge_id": "88bca5e5-8d7f-4c7b-9ab9-153219e8fb35",
+  "form_entry_id": "f61652e5-a877-4371-a95b-711dca74977f",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png": "assets/1-IEL_Badges__22_.png",
+    "public/22c89dd-IEL Badges (22).png": "assets/1-IEL_Badges__22_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/tess-dul\" class=\"underline text-blue-600\">Tess Dul</a></div><div><b>Badge:</b> <a href=\"/badge/88bca5e5-8d7f-4c7b-9ab9-153219e8fb35\" class=\"underline text-blue-600\">Platform Specialist</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>I think platform selection is really important. Tik Tok would target a younger audience, and I would use it to spread a campaign to students! I would ask a student to be the star of the video and would ask them if we could tag their account so their followers see (with parent/guardian permission, if they&#39;re under 18 of course). I think videos are really compelling on Instagram and Facebook as well. On LinkedIn, I see mostly images with text below and a hyperlink to a website with more information. I think that is more effective than a video on that platform, but that&#39;s based on how I use the platform.</p><p></p><p>It&#39;s important to plan out what time of day you want to post and which day of the week. I would not post anything important on a Monday morning, because that&#39;s the time when most people are checking all of their emails at work and might be feeling sad that the weekend is over. I would post on a different weekday around lunch time, when people are most likely to be checking their phones and looking for a good distraction. If you are requesting people to engage in an action item, I would post once during the week and once on the weekend. It&#39;s important not to post too much or too little, so having a calendar will help with the pacing and the frequency.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

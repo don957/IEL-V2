@@ -1,0 +1,20 @@
+{
+  "id": "88dba015-9a6b-47f3-8041-d4171c94258a",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-10T01:21:30.410377Z",
+  "updated_at": "2026-02-10T15:35:35.125928Z",
+  "doc_id": null,
+  "user_id": "79093550-0560-4677-aa30-687cd2195220",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "b83e6df1-2138-452d-8bb4-36066b3caf29",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/daisy-hernandez\" class=\"underline text-blue-600\">Daisy Hernandez</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your learnings here!:</div><div class=\"flex flex-col gap-2\"><p>In discussing grassroots organizations, it is interesting to see how more political campaigns have adopted this method. It brings to mind Beto O&#39;Rourke&#39;s senate campaign in Texas as well as Mamdani&#39;s campaign in New York. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

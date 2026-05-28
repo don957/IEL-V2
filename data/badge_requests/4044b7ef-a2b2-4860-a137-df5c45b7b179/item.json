@@ -1,0 +1,20 @@
+{
+  "id": "4044b7ef-a2b2-4860-a137-df5c45b7b179",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-19T19:22:18.532846Z",
+  "updated_at": "2026-02-22T00:17:19.862064Z",
+  "doc_id": null,
+  "user_id": "06276ed4-9553-42a5-a484-a67eab83f714",
+  "badge_id": "507ac143-52fb-41d2-9d22-98887300cab9",
+  "form_entry_id": "8b3dd735-e32b-433e-b484-8a7daa1a23c6",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/56ffe7c-IEL%20Badges%20%2823%29.png": "assets/1-IEL_Badges__23_.png",
+    "public/56ffe7c-IEL Badges (23).png": "assets/1-IEL_Badges__23_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/56ffe7c-IEL%20Badges%20%2823%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/kate-bauer-jones\" class=\"underline text-blue-600\">Kate Bauer-Jones</a></div><div><b>Badge:</b> <a href=\"/badge/507ac143-52fb-41d2-9d22-98887300cab9\" class=\"underline text-blue-600\">Strategic Advisor</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>As I noted in my community post and answer to one of the check for understanding questions, my position related to my advocacy issue is maybe a little unusual, given both the geography of my work and my personal stakeholder role. I&#39;d love to chat or engage with someone on how to leverage these positions as assets and not challenges! </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

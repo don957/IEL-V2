@@ -1,0 +1,20 @@
+{
+  "id": "7d67fd28-e029-453a-aae9-b3d2a0ad6fde",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-15T19:02:31.410544Z",
+  "updated_at": "2025-08-16T02:04:11.547904Z",
+  "doc_id": null,
+  "user_id": "e154dfd1-d224-411c-9510-17390593a4d5",
+  "badge_id": "88bca5e5-8d7f-4c7b-9ab9-153219e8fb35",
+  "form_entry_id": "39056ad5-abe2-4eeb-a8f9-22902e7354fd",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png": "assets/1-IEL_Badges__22_.png",
+    "public/22c89dd-IEL Badges (22).png": "assets/1-IEL_Badges__22_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/jlindenstraus\" class=\"underline text-blue-600\">Jessica Lindenstraus</a></div><div><b>Badge:</b> <a href=\"/badge/88bca5e5-8d7f-4c7b-9ab9-153219e8fb35\" class=\"underline text-blue-600\">Platform Specialist</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>Social media platform selection is important for the overall advocacy strategy because it can determine the audience and appropriate content. The most critical factors to consider when developing a content calendar and engagement plan are the goal of the content and overall campaign, the audience, the type of content, the frequency of content and interactions with the audience, and the team&#39;s capacity. For example, Instagram content is reliant on visuals and videos, while LinkedIn emphasizes an engaging opening line and subsequent written content for those in relevant field and networks, while X is short and sweet taglines and back-and-forth conversations, and TikTok is a younger crowd that responds to short, engaging videos.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

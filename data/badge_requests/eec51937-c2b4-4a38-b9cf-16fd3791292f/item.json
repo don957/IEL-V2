@@ -1,0 +1,20 @@
+{
+  "id": "eec51937-c2b4-4a38-b9cf-16fd3791292f",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-24T05:56:58.207990Z",
+  "updated_at": "2026-02-24T14:25:47.994541Z",
+  "doc_id": null,
+  "user_id": "98ace41d-d701-4150-9d49-e49a8233874b",
+  "badge_id": "88bca5e5-8d7f-4c7b-9ab9-153219e8fb35",
+  "form_entry_id": "31b355ef-cfca-44ed-bb24-744f30a47919",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png": "assets/1-IEL_Badges__22_.png",
+    "public/22c89dd-IEL Badges (22).png": "assets/1-IEL_Badges__22_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/michael-reyes-andrillon\" class=\"underline text-blue-600\">Michael Reyes Andrillon</a></div><div><b>Badge:</b> <a href=\"/badge/88bca5e5-8d7f-4c7b-9ab9-153219e8fb35\" class=\"underline text-blue-600\">Platform Specialist</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>How does platform selection affect the overall social media strategy for advocacy?</p><p>It&#39;s vital to know which platforms the decision-makers you want to influence are using and paying attention to. Or if your campaign is about engaging voters and community constituents, you may needs to use a platform and a campaign with a broader impact.</p><p></p><p>What are the most critical factors to consider when developing a content calendar and engagement plan?</p><p>It needs to be part of a broader communications campaign which ensures consistency and alignment. The calendar of posting needs to respond to the campaign so if a decision will be voted on soon, the folks advocating need to increase their presence and posts accordingly.</p><p></p><p>How do you tailor your content and messaging to align with the strengths of each platform?</p><p>Each platform has a specific audience whether it&#39;s Facebook, LinkedIn, Twitter, Instagram, etc, you need to know what type of content and posts fit best for each platform and adjust accordingly. For example, IG is more about photos and videos while LinkedIn caters to career professionals.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

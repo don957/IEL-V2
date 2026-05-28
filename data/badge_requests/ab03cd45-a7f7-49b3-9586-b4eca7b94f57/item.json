@@ -1,0 +1,20 @@
+{
+  "id": "ab03cd45-a7f7-49b3-9586-b4eca7b94f57",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-14T11:08:31.273916Z",
+  "updated_at": "2026-02-15T02:31:12.750491Z",
+  "doc_id": null,
+  "user_id": "6856a212-8ef1-49e1-abe2-cb495d635375",
+  "badge_id": "3d05231d-97d8-414e-8d65-087456626644",
+  "form_entry_id": "da7250f8-defb-435e-8ebc-149e0b0e2455",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/dd38278-IEL%20Badges%20%288%29.png": "assets/1-IEL_Badges__8_.png",
+    "public/dd38278-IEL Badges (8).png": "assets/1-IEL_Badges__8_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/dd38278-IEL%20Badges%20%288%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/cgonzalez\" class=\"underline text-blue-600\">Cristina Gonzalez, EdD</a></div><div><b>Badge:</b> <a href=\"/badge/3d05231d-97d8-414e-8d65-087456626644\" class=\"underline text-blue-600\">Knowledge Builder</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contributions here!:</div><div class=\"flex flex-col gap-2\"><p>I think the concept map is interesting, visuals always reflect the brain connections that the creator has. For me the concept map would be more of a looping system that connects, Yes creating a network, but also creating processes of learning and engagement early on (phase 1) and then leading an assessment of resources, skillset, capacity, ideas, innovation, ideological alignment, landscape analysis/perception, etc. Then I&#39;d move towards development and co-creation processes, and then I&#39;d engage in another iteration of engaging a broader base and continuing the process. For tools and mobilization, an audience needs to be defined to understand if the interactions need to be in-person, virtually, hybrid. I think the concept map is helpful because it helps me understand how I&#39;d also organize my own engagement and how important it is that we voice and uplift how people define the WHAT, WHY, HOW, WHEN, etc. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

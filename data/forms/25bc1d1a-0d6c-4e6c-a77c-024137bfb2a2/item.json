@@ -1,0 +1,117 @@
+{
+  "id": "25bc1d1a-0d6c-4e6c-a77c-024137bfb2a2",
+  "name": null,
+  "type": "form",
+  "version": 6,
+  "type_value": "form",
+  "fields": [
+    {
+      "id": "5be492e1-11d0-4cdd-99bd-14c6344b4a0a",
+      "label": "Toolkits accomplish the following:",
+      "position": 0,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "Create a consistent message across coalition members and cross-sector partnerships",
+          "Empower individuals to engage in advocacy",
+          "Educate external stakeholders on a specific issue or policy campaign",
+          "All of the above"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "7a60c8cd-41e1-4e8c-b727-6d2f1641a281",
+      "label": "Toolkits can be used as collateral when meeting with decision-makers",
+      "position": 1,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "True",
+          "False"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "7322ccf9-2cc3-4510-938c-a353a5817b3d",
+      "label": "Which should not be included in a toolkit?",
+      "position": 2,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "Messaging guides",
+          "Contact information of decision makers",
+          "Examples of social media posts",
+          "Background on the policy issues promoted by the toolkit"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "0c7fc9f5-8e38-4065-9202-0f3ebfa9bef8",
+      "label": "A best practice in developing a toolkit is:",
+      "position": 3,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "Ask your network where they need advocacy support and capacity building",
+          "Vet the messaging guide with decision-makers to ensure alignment with their legislative priorities",
+          "Using the same toolkit year over year to ensure consistency",
+          "Release toolkits at any point to provide an on-demand resource to your network"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "5151632a-f6c7-4cdc-84e5-c1580e9f9916",
+      "label": "Tracking the use or engagement of your toolkit can help to improve the quality of your toolkit",
+      "position": 4,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "True",
+          "False"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "2cefaeb8-5ff1-4e9d-8e4a-b0cf6e36457e",
+      "label": "Have you used a toolkit before? If so, what was the most useful component? In what ways could the toolkit be improved?",
+      "position": 5,
+      "type": "text",
+      "options": {},
+      "required": false,
+      "answer": null
+    },
+    {
+      "id": "16f586ca-c0ae-4b33-9448-d661b0541972",
+      "label": "In what ways can you engage more of your network in developing toolkits for your organization or cause?",
+      "position": 6,
+      "type": "text",
+      "options": {},
+      "required": false,
+      "answer": null
+    }
+  ],
+  "inserted_at": "2024-09-18T15:19:29.877614Z",
+  "updated_at": "2024-11-08T16:54:16.251842Z",
+  "user_id": null,
+  "asset_errors": [],
+  "asset_map": {},
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"space-y-8\"><div class=\"space-y-6\"><div><form><div class=\"mb-5\"><div class=\"border-b border-slate-200\"><div class=\"sm:flex sm:items-baseline\"><h3 class=\"pb-4 text-lg leading-6 font-medium text-slate-900\">Test Form: </h3><div class=\"mt-4 sm:mt-0 sm:ml-10\"><nav class=\"-mb-px flex space-x-8\" aria-role=\"tabpanel\"></nav></div></div></div></div><div class=\"flex flex-col gap-4 sm:flex-row sm:justify-between\"><div class=\"w-full space-y-5 bg-white rounded-md shadow-md p-4\"><label for=\"5be492e1-11d0-4cdd-99bd-14c6344b4a0a\" class=\"block text-sm font-medium text-slate-700\">\n  Toolkits accomplish the following:\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"5be492e1-11d0-4cdd-99bd-14c6344b4a0a\" class=\"mt-4\"><legend class=\"sr-only\">\n    Toolkits accomplish the following:\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-5be492e1-11d0-4cdd-99bd-14c6344b4a0a-0\" name=\"radio[0]\" value=\"0\" title=\"Toolkits accomplish the following: radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-5be492e1-11d0-4cdd-99bd-14c6344b4a0a-0\" class=\"block text-sm font-medium text-slate-700\">\n  Create a consistent message across coalition members and cross-sector partnerships\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-5be492e1-11d0-4cdd-99bd-14c6344b4a0a-1\" name=\"radio[0]\" value=\"1\" title=\"Toolkits accomplish the following: radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-5be492e1-11d0-4cdd-99bd-14c6344b4a0a-1\" class=\"block text-sm font-medium text-slate-700\">\n  Empower individuals to engage in advocacy\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-5be492e1-11d0-4cdd-99bd-14c6344b4a0a-2\" name=\"radio[0]\" value=\"2\" title=\"Toolkits accomplish the following: radio choice 2\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-5be492e1-11d0-4cdd-99bd-14c6344b4a0a-2\" class=\"block text-sm font-medium text-slate-700\">\n  Educate external stakeholders on a specific issue or policy campaign\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-5be492e1-11d0-4cdd-99bd-14c6344b4a0a-3\" name=\"radio[0]\" value=\"3\" title=\"Toolkits accomplish the following: radio choice 3\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-5be492e1-11d0-4cdd-99bd-14c6344b4a0a-3\" class=\"block text-sm font-medium text-slate-700\">\n  All of the above\n  \n</label></div></div></fieldset><label for=\"7a60c8cd-41e1-4e8c-b727-6d2f1641a281\" class=\"block text-sm font-medium text-slate-700\">\n  Toolkits can be used as collateral when meeting with decision-makers\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"7a60c8cd-41e1-4e8c-b727-6d2f1641a281\" class=\"mt-4\"><legend class=\"sr-only\">\n    Toolkits can be used as collateral when meeting with decision-makers\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-7a60c8cd-41e1-4e8c-b727-6d2f1641a281-0\" name=\"radio[1]\" value=\"0\" title=\"Toolkits can be used as collateral when meeting with decision-makers radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-7a60c8cd-41e1-4e8c-b727-6d2f1641a281-0\" class=\"block text-sm font-medium text-slate-700\">\n  True\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-7a60c8cd-41e1-4e8c-b727-6d2f1641a281-1\" name=\"radio[1]\" value=\"1\" title=\"Toolkits can be used as collateral when meeting with decision-makers radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-7a60c8cd-41e1-4e8c-b727-6d2f1641a281-1\" class=\"block text-sm font-medium text-slate-700\">\n  False\n  \n</label></div></div></fieldset><label for=\"7322ccf9-2cc3-4510-938c-a353a5817b3d\" class=\"block text-sm font-medium text-slate-700\">\n  Which should not be included in a toolkit?\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"7322ccf9-2cc3-4510-938c-a353a5817b3d\" class=\"mt-4\"><legend class=\"sr-only\">\n    Which should not be included in a toolkit?\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-7322ccf9-2cc3-4510-938c-a353a5817b3d-0\" name=\"radio[2]\" value=\"0\" title=\"Which should not be included in a toolkit? radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-7322ccf9-2cc3-4510-938c-a353a5817b3d-0\" class=\"block text-sm font-medium text-slate-700\">\n  Messaging guides\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-7322ccf9-2cc3-4510-938c-a353a5817b3d-1\" name=\"radio[2]\" value=\"1\" title=\"Which should not be included in a toolkit? radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-7322ccf9-2cc3-4510-938c-a353a5817b3d-1\" class=\"block text-sm font-medium text-slate-700\">\n  Contact information of decision makers\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-7322ccf9-2cc3-4510-938c-a353a5817b3d-2\" name=\"radio[2]\" value=\"2\" title=\"Which should not be included in a toolkit? radio choice 2\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-7322ccf9-2cc3-4510-938c-a353a5817b3d-2\" class=\"block text-sm font-medium text-slate-700\">\n  Examples of social media posts\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-7322ccf9-2cc3-4510-938c-a353a5817b3d-3\" name=\"radio[2]\" value=\"3\" title=\"Which should not be included in a toolkit? radio choice 3\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-7322ccf9-2cc3-4510-938c-a353a5817b3d-3\" class=\"block text-sm font-medium text-slate-700\">\n  Background on the policy issues promoted by the toolkit\n  \n</label></div></div></fieldset><label for=\"0c7fc9f5-8e38-4065-9202-0f3ebfa9bef8\" class=\"block text-sm font-medium text-slate-700\">\n  A best practice in developing a toolkit is:\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"0c7fc9f5-8e38-4065-9202-0f3ebfa9bef8\" class=\"mt-4\"><legend class=\"sr-only\">\n    A best practice in developing a toolkit is:\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-0c7fc9f5-8e38-4065-9202-0f3ebfa9bef8-0\" name=\"radio[3]\" value=\"0\" title=\"A best practice in developing a toolkit is: radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-0c7fc9f5-8e38-4065-9202-0f3ebfa9bef8-0\" class=\"block text-sm font-medium text-slate-700\">\n  Ask your network where they need advocacy support and capacity building\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-0c7fc9f5-8e38-4065-9202-0f3ebfa9bef8-1\" name=\"radio[3]\" value=\"1\" title=\"A best practice in developing a toolkit is: radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-0c7fc9f5-8e38-4065-9202-0f3ebfa9bef8-1\" class=\"block text-sm font-medium text-slate-700\">\n  Vet the messaging guide with decision-makers to ensure alignment with their legislative priorities\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-0c7fc9f5-8e38-4065-9202-0f3ebfa9bef8-2\" name=\"radio[3]\" value=\"2\" title=\"A best practice in developing a toolkit is: radio choice 2\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-0c7fc9f5-8e38-4065-9202-0f3ebfa9bef8-2\" class=\"block text-sm font-medium text-slate-700\">\n  Using the same toolkit year over year to ensure consistency\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-0c7fc9f5-8e38-4065-9202-0f3ebfa9bef8-3\" name=\"radio[3]\" value=\"3\" title=\"A best practice in developing a toolkit is: radio choice 3\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-0c7fc9f5-8e38-4065-9202-0f3ebfa9bef8-3\" class=\"block text-sm font-medium text-slate-700\">\n  Release toolkits at any point to provide an on-demand resource to your network\n  \n</label></div></div></fieldset><label for=\"5151632a-f6c7-4cdc-84e5-c1580e9f9916\" class=\"block text-sm font-medium text-slate-700\">\n  Tracking the use or engagement of your toolkit can help to improve the quality of your toolkit\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"5151632a-f6c7-4cdc-84e5-c1580e9f9916\" class=\"mt-4\"><legend class=\"sr-only\">\n    Tracking the use or engagement of your toolkit can help to improve the quality of your toolkit\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-5151632a-f6c7-4cdc-84e5-c1580e9f9916-0\" name=\"radio[4]\" value=\"0\" title=\"Tracking the use or engagement of your toolkit can help to improve the quality of your toolkit radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-5151632a-f6c7-4cdc-84e5-c1580e9f9916-0\" class=\"block text-sm font-medium text-slate-700\">\n  True\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-5151632a-f6c7-4cdc-84e5-c1580e9f9916-1\" name=\"radio[4]\" value=\"1\" title=\"Tracking the use or engagement of your toolkit can help to improve the quality of your toolkit radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-5151632a-f6c7-4cdc-84e5-c1580e9f9916-1\" class=\"block text-sm font-medium text-slate-700\">\n  False\n  \n</label></div></div></fieldset><div><label for=\"text[5]\" class=\"block text-sm font-medium text-slate-700\">\n  Have you used a toolkit before? If so, what was the most useful component? In what ways could the toolkit be improved?\n  \n</label><div class=\"mt-1\"><input id=\"text[5]\" label=\"Have you used a toolkit before? If so, what was the most useful component? In what ways could the toolkit be improved?\" name=\"text[5]\" type=\"text\" class=\"shadow-sm focus:ring-blue-500 focus:border-blue-500 block w-full sm:text-sm border-slate-300 rounded-md\" placeholder=\"\"/></div></div><div><label for=\"text[6]\" class=\"block text-sm font-medium text-slate-700\">\n  In what ways can you engage more of your network in developing toolkits for your organization or cause?\n  \n</label><div class=\"mt-1\"><input id=\"text[6]\" label=\"In what ways can you engage more of your network in developing toolkits for your organization or cause?\" name=\"text[6]\" type=\"text\" class=\"shadow-sm focus:ring-blue-500 focus:border-blue-500 block w-full sm:text-sm border-slate-300 rounded-md\" placeholder=\"\"/></div></div><div class=\"flex justify-end\"><button type=\"submit\" class=\"px-4 py-2 text-sm rounded-md inline-flex items-center border border-transparent font-medium shadow-sm text-white bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500  disabled:opacity-50\">\n  Submit\n</button></div></div></div></form></div></div></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

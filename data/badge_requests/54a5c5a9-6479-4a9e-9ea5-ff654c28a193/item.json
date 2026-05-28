@@ -1,0 +1,20 @@
+{
+  "id": "54a5c5a9-6479-4a9e-9ea5-ff654c28a193",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-17T12:55:38.249497Z",
+  "updated_at": "2025-08-19T01:51:10.242445Z",
+  "doc_id": null,
+  "user_id": "437f8a6f-56d9-48f9-946e-58f3e249b544",
+  "badge_id": "507ac143-52fb-41d2-9d22-98887300cab9",
+  "form_entry_id": "4825aa6f-0d12-4d9c-8979-7e39b27d373c",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/56ffe7c-IEL%20Badges%20%2823%29.png": "assets/1-IEL_Badges__23_.png",
+    "public/56ffe7c-IEL Badges (23).png": "assets/1-IEL_Badges__23_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/56ffe7c-IEL%20Badges%20%2823%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/theresa-ann-pedersen\" class=\"underline text-blue-600\">Theresa Ann Pedersen</a></div><div><b>Badge:</b> <a href=\"/badge/507ac143-52fb-41d2-9d22-98887300cab9\" class=\"underline text-blue-600\">Strategic Advisor</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>Theresa Ann Pedersen</p><p>9:51 pm</p><p>@jill-geden I loved your story of the power of a grass-roots effort! Your needs assessment built a bridge that your team could walk over!</p><p></p><p>Avatar image</p><p>Theresa Ann Pedersen</p><p>9:55 pm</p><p>@melanie-maestas Your problem resonated with me the most. There is a need for authentic stories in the work we are doing to increase services and ensure our military-connected students are given what they need to be future-ready. I will be focused on two words you used: urgency and humanity, as I plan my strategy.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

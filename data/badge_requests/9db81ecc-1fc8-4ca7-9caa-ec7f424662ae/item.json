@@ -1,0 +1,20 @@
+{
+  "id": "9db81ecc-1fc8-4ca7-9caa-ec7f424662ae",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-03-02T19:24:10.506698Z",
+  "updated_at": "2026-03-02T23:15:18.802753Z",
+  "doc_id": null,
+  "user_id": "0865e504-e320-4967-8007-1301494ac161",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "21d48a34-faa5-47a8-89b2-3012f4040df2",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/cheyenne-glenn\" class=\"underline text-blue-600\">Cheyenne Glenn</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your learnings here!:</div><div class=\"flex flex-col gap-2\"><p>In development, a lot of community-based movements face barriers in the form of a lack of resources, community members needed to contribute to the mission, as well as scarcity of connections with individuals who can inform the mission through personal experience and vision. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

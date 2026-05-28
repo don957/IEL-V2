@@ -1,0 +1,20 @@
+{
+  "id": "cf4c3b63-afa2-4015-a0c2-f345da755006",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-16T03:58:49.562849Z",
+  "updated_at": "2026-02-16T07:35:11.626256Z",
+  "doc_id": null,
+  "user_id": "9ac4cc95-1619-4f11-b460-c41f71d25a25",
+  "badge_id": "3d05231d-97d8-414e-8d65-087456626644",
+  "form_entry_id": "e3d99234-33aa-4ab9-8ebb-9b1ec9afc1e1",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/dd38278-IEL%20Badges%20%288%29.png": "assets/1-IEL_Badges__8_.png",
+    "public/dd38278-IEL Badges (8).png": "assets/1-IEL_Badges__8_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/dd38278-IEL%20Badges%20%288%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/abigail-baker\" class=\"underline text-blue-600\">Abigail Baker</a></div><div><b>Badge:</b> <a href=\"/badge/3d05231d-97d8-414e-8d65-087456626644\" class=\"underline text-blue-600\">Knowledge Builder</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contributions here!:</div><div class=\"flex flex-col gap-2\"><p>I think an important note on this topic is the need for collaboration and not competition among facets of an advocacy network. This also speaks to a broader need for individuals and organizations to be mission-driven, and not motivated, at least primarily, by their personal or professional agenda. Authentic collaboration can take place when all members of a network are committed to the work and centering the cause that they are working on, and not their own personal career trajectory. I appreciate the emphasis in this module on lifting up others and using one&#39;s network to promote the voices of those whose network may not be as expansive. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

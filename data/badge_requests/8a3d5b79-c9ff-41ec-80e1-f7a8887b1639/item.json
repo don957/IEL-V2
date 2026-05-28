@@ -1,0 +1,20 @@
+{
+  "id": "8a3d5b79-c9ff-41ec-80e1-f7a8887b1639",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-23T02:34:46.549399Z",
+  "updated_at": "2026-02-23T03:12:24.868599Z",
+  "doc_id": null,
+  "user_id": "76005554-6ee3-462d-b199-128b749a56d8",
+  "badge_id": "88bca5e5-8d7f-4c7b-9ab9-153219e8fb35",
+  "form_entry_id": "fb3b9bcd-68e5-4bd3-a388-b68282a6a2c0",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png": "assets/1-IEL_Badges__22_.png",
+    "public/22c89dd-IEL Badges (22).png": "assets/1-IEL_Badges__22_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/tyler-groskinsky\" class=\"underline text-blue-600\">Tyler Groskinsky</a></div><div><b>Badge:</b> <a href=\"/badge/88bca5e5-8d7f-4c7b-9ab9-153219e8fb35\" class=\"underline text-blue-600\">Platform Specialist</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>•\tHow does platform selection affect the overall social media strategy for advocacy?</p><p>Different social media platforms appeal to different audiences and demographics, and also dictate the type of interaction, with certain platforms being more interactive than others with regards to the audience, thus it is important to consider the varying other parties utilizing the platform and what type of response this may gather to your issue.</p><p>•\tWhat are the most critical factors to consider when developing a content calendar and engagement plan?</p><p>Consistency is the most important factor with regards to developing a content calendar, and dignity with regards to the beneficiaries of the issue is the most important factor in the overall engagement plan and messaging, it is essential that the messaging around the issue find a balance between highlighting the need around the issue and respecting the humanity of those who would benefit from the implementation of the policy, ensuring this balance is met requires incorporating the voices of those close to the matter.</p><p>•\tHow do you tailor your content and messaging to align with the strengths of each platform?</p><p>I am not directly involved in the social media efforts around my organization’s current work but the content aligns with the intentions of the audience of the platform, for example, much of our content around linkedin is around opportunities for involvement with the organization as the platform is focused on professional development, while our presence on Instagram is focused on displaying our work and the individuals impacted, as it is a platform focused on pictures and imaging. </p><p></p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

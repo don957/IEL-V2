@@ -1,0 +1,20 @@
+{
+  "id": "7ba3aa7e-6b8a-424f-847c-8c1bb82c3d9c",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-20T19:30:05.602324Z",
+  "updated_at": "2026-02-21T23:56:19.940097Z",
+  "doc_id": null,
+  "user_id": "d903126f-d992-4d11-a88b-56800cf2a7c5",
+  "badge_id": "34de5ef1-fbbb-41c9-bb49-bd92ab6bd16c",
+  "form_entry_id": "f362a6a9-5c2b-457f-8ba7-c7ab5e87760b",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/0594e5a-IEL%20Badges%20%2814%29.png": "assets/1-IEL_Badges__14_.png",
+    "public/0594e5a-IEL Badges (14).png": "assets/1-IEL_Badges__14_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/0594e5a-IEL%20Badges%20%2814%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/nicole-barraza\" class=\"underline text-blue-600\">Nicole Barraza</a></div><div><b>Badge:</b> <a href=\"/badge/34de5ef1-fbbb-41c9-bb49-bd92ab6bd16c\" class=\"underline text-blue-600\">Insightful Contributor</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>This is what I shared on the discussion board: </p><p></p><p>I found this module particularly interesting because it is so closely tied to what educators do in classrooms every day: use data. As I read through the information and various articles, I kept thinking “That’s what teachers do!”. As we monitor our students with quizzes, tests, etc., we are constantly having to realign what we are doing to what the data is showing about our students. We have to use that data to reflect on our own practices. We might think our students have mastered a skill, but if the data says otherwise, that means there is a disconnect somewhere, and we have to figure out how to bridge that gap. If we are seeing data that does not align with our policy recommendations, then that means we also need to reflect, find the disconnect, and properly plan our next steps. </p><p></p><p>As I looked for resources to share, I came across this article from Times Higher Education regarding involving stakeholders in your data and research: https://www.timeshighereducation.com/campus/how-engage-stakeholders-research-matters The article talks about practical steps to involve stakeholders in your research process. I especially appreciate how it notes that stakeholders should be along for the process, not just for the end results. It is important to include them in the steps that you are taking, and possibly even consult them for inquiry guidance as you are starting out your research. Keeping them along for the ride helps ensure that they better understand the data you are collecting, and can better understand the results as well. Again, this idea also reminded me of what teachers do. When collecting data from our students, we have to constantly be in communication with caregivers about how their child is doing. We never want a parent to be shocked about a grade at the end of the year; they should be along for the ride all year long and have notice of how their child is doing and what their child’s data is telling us. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

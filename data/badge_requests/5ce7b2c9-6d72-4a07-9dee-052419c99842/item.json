@@ -1,0 +1,20 @@
+{
+  "id": "5ce7b2c9-6d72-4a07-9dee-052419c99842",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-16T02:12:40.854870Z",
+  "updated_at": "2026-02-16T07:36:03.580367Z",
+  "doc_id": null,
+  "user_id": "76005554-6ee3-462d-b199-128b749a56d8",
+  "badge_id": "3d05231d-97d8-414e-8d65-087456626644",
+  "form_entry_id": "30d0972e-3444-4ef3-b6c0-d470e51a5316",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/dd38278-IEL%20Badges%20%288%29.png": "assets/1-IEL_Badges__8_.png",
+    "public/dd38278-IEL Badges (8).png": "assets/1-IEL_Badges__8_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/dd38278-IEL%20Badges%20%288%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/tyler-groskinsky\" class=\"underline text-blue-600\">Tyler Groskinsky</a></div><div><b>Badge:</b> <a href=\"/badge/3d05231d-97d8-414e-8d65-087456626644\" class=\"underline text-blue-600\">Knowledge Builder</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contributions here!:</div><div class=\"flex flex-col gap-2\"><p>•\tHow did creating the concept map deepen your understanding of collaborative advocacy?</p><p>The concept map forced me to put greater consideration into the impact of each step in the process, as well as consideration into who will facilitate each of these steps as it requires consideration of every level of the organization in the implementation of it, with every role having significant value in the process of collaborative advocacy. </p><p>•\tWhat new insights did you gain from seeing how different concepts connect?</p><p>As stated above, the importance of the whole of the organization and every role in it is something that stood out to me in this process, from outreach, to maintaining staffing, to scheduling, to data reporting, every element plays a role maintaining collaboration. </p><p>•\tHow can you apply these concepts and connections in your own advocacy networks?</p><p>My work is entrenched in collaboration as form of collective impact, ensuring that partnerships with other non-profit organizations and private donors is essential to addressing the needs of the community I serve, one key take away in moving forward with the work is that more regular communication regarding the status of the work, outside of scheduled reporting, would be greatly beneficial to the work. </p><p>•\tWhat challenges might arise in maintaining effective collaborative advocacy networks?</p><p>Potential challenges that might arise may come in the form of competition over funding sources for meeting similar needs in the non-advocacy (direct service) work, thus potentially straining relationships. </p><p>•\tHow can you ensure diverse voices are meaningfully integrated into policy-making processes?</p><p>Community feedback and consideration of the demographics of the community are essential and must be taken into account together. Those involved in the process should reflect the community in that sense and recruitment should ensure this representation. Additionally, other organizations representing specifics interests in the community should consulted when the scope of the work is relevant to that interest. </p><p></p><p></p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "77b9564c-fbcb-4730-80e4-c2be6acd7d36",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-18T05:21:08.249810Z",
+  "updated_at": "2025-08-19T01:50:38.802350Z",
+  "doc_id": null,
+  "user_id": "8715e14e-ceea-4382-a6a3-54c546d874c7",
+  "badge_id": "88bca5e5-8d7f-4c7b-9ab9-153219e8fb35",
+  "form_entry_id": "7c0bec29-91ac-4172-b264-b0ed777c6224",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png": "assets/1-IEL_Badges__22_.png",
+    "public/22c89dd-IEL Badges (22).png": "assets/1-IEL_Badges__22_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/kaylin-hernandez\" class=\"underline text-blue-600\">Kaylin Hernandez</a></div><div><b>Badge:</b> <a href=\"/badge/88bca5e5-8d7f-4c7b-9ab9-153219e8fb35\" class=\"underline text-blue-600\">Platform Specialist</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>Every platform reaches a different subsect of the population, potentially varying by age, gender, and political party. More importantly, every platform utilizes algorithms that keep the user engaged based on what they are drawn to, further polarizing and separating people into different groups of thought. That is why successful activists and content creators use multiple forms of messaging to reach their target audience (meeting them where they are at) and playing to the strengths of each. </p><p></p><p>The most crucial factors to consider are the target audience, what engages that target audience, the main idea/takeaway/call to action, and what is typically more successful in reaching each, depending on the platform (e.g., creative visuals, hot takes, humor, etc.).</p><p></p><p>Speaking as a member of Generation Z, with the right trend, you can easily go viral on TikTok and reach the younger generations. However, in my experience, older generations (with arguably more buying power and influence) are usually concentrated on Facebook or LinkedIn, and content on either would look drastically different as opposed to the creatives on Instagram or the introspective, analytical, and blunt pop culture gurus on X (formerly Twitter).</p><p></p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

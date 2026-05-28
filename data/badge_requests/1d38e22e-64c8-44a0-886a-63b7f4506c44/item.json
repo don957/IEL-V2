@@ -1,0 +1,20 @@
+{
+  "id": "1d38e22e-64c8-44a0-886a-63b7f4506c44",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-11T00:06:49.283951Z",
+  "updated_at": "2025-08-11T03:16:17.528408Z",
+  "doc_id": null,
+  "user_id": "8715e14e-ceea-4382-a6a3-54c546d874c7",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "22d217db-8399-4c3f-bbc2-28ae3d49abe2",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/kaylin-hernandez\" class=\"underline text-blue-600\">Kaylin Hernandez</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your learnings here!:</div><div class=\"flex flex-col gap-2\"><p>These resources remind us that grassroots movements are where the seed of change is planted, and the most influential social movements started as such. However, building and maintaining a grassroots movement takes intentional work and community-building, so we, as leaders, need to be strategic in how we can collaborate and advance shared goals. </p><p></p><p>In looking at the concept map, I saw a lot of ideas centered around simple community gathering and surveying stakeholders/the affected populations. Going to where residents are is one thing, but building a movement in a polarized city that has little desire to collaborate and where public servants are burnt out is another. Yet, I’m curious as to how we can increase community-building opportunities, especially working for the City.</p><p></p><p>Practically, there is genuine potential in prioritizing community-centered leadership and canvassing various demographics to inform our work as grassroots organizers and public policy leaders because it could increase public buy-in, collaboration, and long-term support. However, it’s also time-consuming, difficult to fund, guaranteed to face opposition, and is an “add-on” to most of our lives. Hence, why we have to love what we do and make community-building honest and fun.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

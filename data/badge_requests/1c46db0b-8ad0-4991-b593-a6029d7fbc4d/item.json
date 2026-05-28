@@ -1,0 +1,20 @@
+{
+  "id": "1c46db0b-8ad0-4991-b593-a6029d7fbc4d",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-15T14:34:42.437683Z",
+  "updated_at": "2026-02-15T20:30:31.697594Z",
+  "doc_id": null,
+  "user_id": "eca3a8a8-be68-417f-80b8-cd515c9e7d6a",
+  "badge_id": "1b2ce000-0095-4555-bb84-22f9280efe02",
+  "form_entry_id": "0b33e924-6c3a-4562-94ae-544514ca1e38",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png": "assets/1-IEL_Badges__24_.png",
+    "public/ed2e425-IEL Badges (24).png": "assets/1-IEL_Badges__24_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/ed2e425-IEL%20Badges%20%2824%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/tyler-clark\" class=\"underline text-blue-600\">Tyler Clark</a></div><div><b>Badge:</b> <a href=\"/badge/1b2ce000-0095-4555-bb84-22f9280efe02\" class=\"underline text-blue-600\">Solution Architect</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>We often request increased funding through the Kentucky Association for Gifted Education. A toolkit could be very useful for helping folks clearly understand the ask of legislators, how to communicate various needs, and tips for talking with and scheduling times to meet with legislators. The challenge has really been on developing the plan early enough that we are able to intentionally put together a toolkit. This is a key idea I will bring back to my colleagues as we discuss ways to improve our advocacy efforts.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

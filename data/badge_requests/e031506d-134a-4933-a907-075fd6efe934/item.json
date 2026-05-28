@@ -1,0 +1,20 @@
+{
+  "id": "e031506d-134a-4933-a907-075fd6efe934",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-09T15:30:00.422844Z",
+  "updated_at": "2026-02-09T17:49:24.181079Z",
+  "doc_id": null,
+  "user_id": "d805ee76-e6ee-4350-9939-12e5ab218a80",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "79ad79f9-f602-4f79-80a2-9b4264000a5a",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/mallory-deprekel-7\" class=\"underline text-blue-600\">Mallory DePrekel</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your learnings here!:</div><div class=\"flex flex-col gap-2\"><p>Grassroots work, as we are seeing currently with the protests in Minnesota and the way citizens are rallying together, is imperative for buy in from the community. Drawing further into the connections in MN, it becomes clear that, the community voice and shared vision are going to be instrumental if they are to successfully achieve their end goal of harm reduction and ICE out of their communities. Creating documents, templates, group chats, etc. have all been successful because people are able to engage in ways that are suitable for them, and can contribute how they feel most comfortable. There is a clear vision, and, with that comes successful action. Grassroots work takes time, requires clear buy in from lots of communities, languages and voices, and just like the community schools work we do, requires action at the &quot;bottom.&quot; Advocacy doesn&#39;t have to be loud to be effective, it just needs to be clear, shared and organized. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

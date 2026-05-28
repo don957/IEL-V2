@@ -1,0 +1,20 @@
+{
+  "id": "1f326edf-a4b2-4101-a9e3-da3d997dcc86",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-10T02:16:24.549924Z",
+  "updated_at": "2025-08-11T02:55:28.621231Z",
+  "doc_id": null,
+  "user_id": "a01b02c1-e653-4b46-9e87-8a3b24b1f542",
+  "badge_id": "bef11cc6-3c2b-435f-a893-97df9d17ab2a",
+  "form_entry_id": "f00bbdea-f39a-4189-8bbb-fe8c2ee8963a",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/1605398-IEL%20Badges%20%289%29.png": "assets/1-IEL_Badges__9_.png",
+    "public/1605398-IEL Badges (9).png": "assets/1-IEL_Badges__9_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/1605398-IEL%20Badges%20%289%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/maliyah-mason\" class=\"underline text-blue-600\">Maliyah Mason</a></div><div><b>Badge:</b> <a href=\"/badge/bef11cc6-3c2b-435f-a893-97df9d17ab2a\" class=\"underline text-blue-600\">Problem Solver</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>This practice allowed me to understand the strategic advantage of coalitions for the advancements of our communities. It helps prevent multiple organizations and institutions from dispersing resources like time, manpower, and money towards the same problem. These coalitions don&#39;t have to be 501c3&#39;s which I initially thought they all were. Now that I&#39;m aware of the impact a coalition can create, I am more interested to share my skills in the causes and campaigns that inspire me. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

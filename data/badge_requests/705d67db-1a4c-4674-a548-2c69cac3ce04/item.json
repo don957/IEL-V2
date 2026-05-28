@@ -1,0 +1,20 @@
+{
+  "id": "705d67db-1a4c-4674-a548-2c69cac3ce04",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-17T18:08:16.469935Z",
+  "updated_at": "2026-02-21T23:56:33.760752Z",
+  "doc_id": null,
+  "user_id": "06276ed4-9553-42a5-a484-a67eab83f714",
+  "badge_id": "3d05231d-97d8-414e-8d65-087456626644",
+  "form_entry_id": "5a1d45b1-c2fe-42e6-b8ae-8d9b233040f9",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/dd38278-IEL%20Badges%20%288%29.png": "assets/1-IEL_Badges__8_.png",
+    "public/dd38278-IEL Badges (8).png": "assets/1-IEL_Badges__8_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/dd38278-IEL%20Badges%20%288%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/kate-bauer-jones\" class=\"underline text-blue-600\">Kate Bauer-Jones</a></div><div><b>Badge:</b> <a href=\"/badge/3d05231d-97d8-414e-8d65-087456626644\" class=\"underline text-blue-600\">Knowledge Builder</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contributions here!:</div><div class=\"flex flex-col gap-2\"><p>Effective advocacy rarely happens in isolation. It is built on the foundation of deep, genuine relationships across diverse partners and stakeholders who bring different lived experiences, expertise, and communities to the table. When coalitions are grounded in mutual respect and reciprocity, they become far more than the sum of their parts, creating the collective power needed to move policy agendas that no single organization could advance alone. This kind of coalition building requires an intentional, long-term investment of time and trust,  showing up not only when we need something, but consistently, in support of one another&#39;s work and priorities. Ultimately, the strength and diversity of our coalitions is often a direct reflection of the strength and reach of our policy impact.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

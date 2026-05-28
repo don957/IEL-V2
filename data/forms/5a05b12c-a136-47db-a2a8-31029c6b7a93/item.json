@@ -1,0 +1,119 @@
+{
+  "id": "5a05b12c-a136-47db-a2a8-31029c6b7a93",
+  "name": null,
+  "type": "form",
+  "version": 6,
+  "type_value": "form",
+  "fields": [
+    {
+      "id": "49c33542-2adf-4c65-966a-946685854c07",
+      "label": "Which of the following does has not used a grassroots strategy?",
+      "position": 0,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "The Civil Rights Movement",
+          "A political party’s national convention",
+          "Mothers Against Drunk Driving",
+          "Women’s suffrage"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "3946d339-64b4-4000-90fe-5c4202ad1fb7",
+      "label": "Which of the following is a grassroots organization model?",
+      "position": 1,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "Social Transformation",
+          "Citizen Action and Empowerment",
+          "Advocacy mobilization",
+          "All of the above"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "6f974384-d711-4100-85ad-6f09e654bd52",
+      "label": "True or False: A key strategy to growing a grassroots movement is to create a formal leadership structure.",
+      "position": 2,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "True",
+          "False"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "e774029f-fc6f-4016-8f9b-799db866a1b9",
+      "label": "Potential grassroots movement members can be found at:",
+      "position": 3,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "Faith communities",
+          "Community centers and hubs",
+          "Schools",
+          "All of the above"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "63a5e919-7862-42b3-a008-8451633bb43d",
+      "label": "How can grassroots movements promote sustainability over the long term?",
+      "position": 4,
+      "type": "radio",
+      "options": {
+        "draft_value": "",
+        "values": [
+          "Stay engaged with the community",
+          "Be adaptable to changing political conditions",
+          "Provide opportunities for people to share their stories",
+          "All of the above"
+        ]
+      },
+      "required": true,
+      "answer": null
+    },
+    {
+      "id": "86699f3c-5f04-4029-8f15-a073153d22c8",
+      "label": "How will you define success for your grassroots strategy?",
+      "position": 5,
+      "type": "text",
+      "options": {},
+      "required": false,
+      "answer": null
+    },
+    {
+      "id": "1405457b-eb28-4dfb-b6f2-b377fb686d79",
+      "label": "How can you create opportunities for intergenerational leadership and the sharing of stories within your grassroots strategy?",
+      "position": 6,
+      "type": "text",
+      "options": {},
+      "required": false,
+      "answer": null
+    }
+  ],
+  "inserted_at": "2024-09-06T15:55:20.715737Z",
+  "updated_at": "2024-11-20T18:11:07.254762Z",
+  "user_id": null,
+  "asset_errors": [],
+  "asset_map": {},
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"space-y-8\"><div class=\"space-y-6\"><div><form><div class=\"mb-5\"><div class=\"border-b border-slate-200\"><div class=\"sm:flex sm:items-baseline\"><h3 class=\"pb-4 text-lg leading-6 font-medium text-slate-900\">Test Form: </h3><div class=\"mt-4 sm:mt-0 sm:ml-10\"><nav class=\"-mb-px flex space-x-8\" aria-role=\"tabpanel\"></nav></div></div></div></div><div class=\"flex flex-col gap-4 sm:flex-row sm:justify-between\"><div class=\"w-full space-y-5 bg-white rounded-md shadow-md p-4\"><label for=\"49c33542-2adf-4c65-966a-946685854c07\" class=\"block text-sm font-medium text-slate-700\">\n  Which of the following does has not used a grassroots strategy?\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"49c33542-2adf-4c65-966a-946685854c07\" class=\"mt-4\"><legend class=\"sr-only\">\n    Which of the following does has not used a grassroots strategy?\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-49c33542-2adf-4c65-966a-946685854c07-0\" name=\"radio[0]\" value=\"0\" title=\"Which of the following does has not used a grassroots strategy? radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-49c33542-2adf-4c65-966a-946685854c07-0\" class=\"block text-sm font-medium text-slate-700\">\n  The Civil Rights Movement\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-49c33542-2adf-4c65-966a-946685854c07-1\" name=\"radio[0]\" value=\"1\" title=\"Which of the following does has not used a grassroots strategy? radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-49c33542-2adf-4c65-966a-946685854c07-1\" class=\"block text-sm font-medium text-slate-700\">\n  A political party’s national convention\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-49c33542-2adf-4c65-966a-946685854c07-2\" name=\"radio[0]\" value=\"2\" title=\"Which of the following does has not used a grassroots strategy? radio choice 2\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-49c33542-2adf-4c65-966a-946685854c07-2\" class=\"block text-sm font-medium text-slate-700\">\n  Mothers Against Drunk Driving\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-49c33542-2adf-4c65-966a-946685854c07-3\" name=\"radio[0]\" value=\"3\" title=\"Which of the following does has not used a grassroots strategy? radio choice 3\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-49c33542-2adf-4c65-966a-946685854c07-3\" class=\"block text-sm font-medium text-slate-700\">\n  Women’s suffrage\n  \n</label></div></div></fieldset><label for=\"3946d339-64b4-4000-90fe-5c4202ad1fb7\" class=\"block text-sm font-medium text-slate-700\">\n  Which of the following is a grassroots organization model?\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"3946d339-64b4-4000-90fe-5c4202ad1fb7\" class=\"mt-4\"><legend class=\"sr-only\">\n    Which of the following is a grassroots organization model?\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-3946d339-64b4-4000-90fe-5c4202ad1fb7-0\" name=\"radio[1]\" value=\"0\" title=\"Which of the following is a grassroots organization model? radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-3946d339-64b4-4000-90fe-5c4202ad1fb7-0\" class=\"block text-sm font-medium text-slate-700\">\n  Social Transformation\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-3946d339-64b4-4000-90fe-5c4202ad1fb7-1\" name=\"radio[1]\" value=\"1\" title=\"Which of the following is a grassroots organization model? radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-3946d339-64b4-4000-90fe-5c4202ad1fb7-1\" class=\"block text-sm font-medium text-slate-700\">\n  Citizen Action and Empowerment\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-3946d339-64b4-4000-90fe-5c4202ad1fb7-2\" name=\"radio[1]\" value=\"2\" title=\"Which of the following is a grassroots organization model? radio choice 2\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-3946d339-64b4-4000-90fe-5c4202ad1fb7-2\" class=\"block text-sm font-medium text-slate-700\">\n  Advocacy mobilization\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-3946d339-64b4-4000-90fe-5c4202ad1fb7-3\" name=\"radio[1]\" value=\"3\" title=\"Which of the following is a grassroots organization model? radio choice 3\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-3946d339-64b4-4000-90fe-5c4202ad1fb7-3\" class=\"block text-sm font-medium text-slate-700\">\n  All of the above\n  \n</label></div></div></fieldset><label for=\"6f974384-d711-4100-85ad-6f09e654bd52\" class=\"block text-sm font-medium text-slate-700\">\n  True or False: A key strategy to growing a grassroots movement is to create a formal leadership structure.\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"6f974384-d711-4100-85ad-6f09e654bd52\" class=\"mt-4\"><legend class=\"sr-only\">\n    True or False: A key strategy to growing a grassroots movement is to create a formal leadership structure.\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-6f974384-d711-4100-85ad-6f09e654bd52-0\" name=\"radio[2]\" value=\"0\" title=\"True or False: A key strategy to growing a grassroots movement is to create a formal leadership structure. radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-6f974384-d711-4100-85ad-6f09e654bd52-0\" class=\"block text-sm font-medium text-slate-700\">\n  True\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-6f974384-d711-4100-85ad-6f09e654bd52-1\" name=\"radio[2]\" value=\"1\" title=\"True or False: A key strategy to growing a grassroots movement is to create a formal leadership structure. radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-6f974384-d711-4100-85ad-6f09e654bd52-1\" class=\"block text-sm font-medium text-slate-700\">\n  False\n  \n</label></div></div></fieldset><label for=\"e774029f-fc6f-4016-8f9b-799db866a1b9\" class=\"block text-sm font-medium text-slate-700\">\n  Potential grassroots movement members can be found at:\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"e774029f-fc6f-4016-8f9b-799db866a1b9\" class=\"mt-4\"><legend class=\"sr-only\">\n    Potential grassroots movement members can be found at:\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-e774029f-fc6f-4016-8f9b-799db866a1b9-0\" name=\"radio[3]\" value=\"0\" title=\"Potential grassroots movement members can be found at: radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-e774029f-fc6f-4016-8f9b-799db866a1b9-0\" class=\"block text-sm font-medium text-slate-700\">\n  Faith communities\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-e774029f-fc6f-4016-8f9b-799db866a1b9-1\" name=\"radio[3]\" value=\"1\" title=\"Potential grassroots movement members can be found at: radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-e774029f-fc6f-4016-8f9b-799db866a1b9-1\" class=\"block text-sm font-medium text-slate-700\">\n  Community centers and hubs\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-e774029f-fc6f-4016-8f9b-799db866a1b9-2\" name=\"radio[3]\" value=\"2\" title=\"Potential grassroots movement members can be found at: radio choice 2\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-e774029f-fc6f-4016-8f9b-799db866a1b9-2\" class=\"block text-sm font-medium text-slate-700\">\n  Schools\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-e774029f-fc6f-4016-8f9b-799db866a1b9-3\" name=\"radio[3]\" value=\"3\" title=\"Potential grassroots movement members can be found at: radio choice 3\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-e774029f-fc6f-4016-8f9b-799db866a1b9-3\" class=\"block text-sm font-medium text-slate-700\">\n  All of the above\n  \n</label></div></div></fieldset><label for=\"63a5e919-7862-42b3-a008-8451633bb43d\" class=\"block text-sm font-medium text-slate-700\">\n  How can grassroots movements promote sustainability over the long term?\n  \n    <span class=\"text-red-600\">*</span></label><fieldset id=\"63a5e919-7862-42b3-a008-8451633bb43d\" class=\"mt-4\"><legend class=\"sr-only\">\n    How can grassroots movements promote sustainability over the long term?\n  </legend><div class=\"space-y-4\"><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-63a5e919-7862-42b3-a008-8451633bb43d-0\" name=\"radio[4]\" value=\"0\" title=\"How can grassroots movements promote sustainability over the long term? radio choice 0\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-63a5e919-7862-42b3-a008-8451633bb43d-0\" class=\"block text-sm font-medium text-slate-700\">\n  Stay engaged with the community\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-63a5e919-7862-42b3-a008-8451633bb43d-1\" name=\"radio[4]\" value=\"1\" title=\"How can grassroots movements promote sustainability over the long term? radio choice 1\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-63a5e919-7862-42b3-a008-8451633bb43d-1\" class=\"block text-sm font-medium text-slate-700\">\n  Be adaptable to changing political conditions\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-63a5e919-7862-42b3-a008-8451633bb43d-2\" name=\"radio[4]\" value=\"2\" title=\"How can grassroots movements promote sustainability over the long term? radio choice 2\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-63a5e919-7862-42b3-a008-8451633bb43d-2\" class=\"block text-sm font-medium text-slate-700\">\n  Provide opportunities for people to share their stories\n  \n</label></div><div class=\"flex gap-3 items-center\"><input type=\"radio\" id=\"radio-63a5e919-7862-42b3-a008-8451633bb43d-3\" name=\"radio[4]\" value=\"3\" title=\"How can grassroots movements promote sustainability over the long term? radio choice 3\" class=\"h-4 w-4 border-slate-300 text-blue-600 focus:ring-blue-600\" required=\"required\" data-required=\"data-required\"/><label for=\"radio-63a5e919-7862-42b3-a008-8451633bb43d-3\" class=\"block text-sm font-medium text-slate-700\">\n  All of the above\n  \n</label></div></div></fieldset><div><label for=\"text[5]\" class=\"block text-sm font-medium text-slate-700\">\n  How will you define success for your grassroots strategy?\n  \n</label><div class=\"mt-1\"><input id=\"text[5]\" label=\"How will you define success for your grassroots strategy?\" name=\"text[5]\" type=\"text\" class=\"shadow-sm focus:ring-blue-500 focus:border-blue-500 block w-full sm:text-sm border-slate-300 rounded-md\" placeholder=\"\"/></div></div><div><label for=\"text[6]\" class=\"block text-sm font-medium text-slate-700\">\n  How can you create opportunities for intergenerational leadership and the sharing of stories within your grassroots strategy?\n  \n</label><div class=\"mt-1\"><input id=\"text[6]\" label=\"How can you create opportunities for intergenerational leadership and the sharing of stories within your grassroots strategy?\" name=\"text[6]\" type=\"text\" class=\"shadow-sm focus:ring-blue-500 focus:border-blue-500 block w-full sm:text-sm border-slate-300 rounded-md\" placeholder=\"\"/></div></div><div class=\"flex justify-end\"><button type=\"submit\" class=\"px-4 py-2 text-sm rounded-md inline-flex items-center border border-transparent font-medium shadow-sm text-white bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500  disabled:opacity-50\">\n  Submit\n</button></div></div></div></form></div></div></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

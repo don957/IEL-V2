@@ -1,0 +1,20 @@
+{
+  "id": "d1dd0262-0f30-4427-a809-0367ec574efb",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-03-06T15:32:34.564864Z",
+  "updated_at": "2026-03-06T16:33:20.837201Z",
+  "doc_id": null,
+  "user_id": "4593d532-0006-441f-b0a1-062c2df0ee4b",
+  "badge_id": "88bca5e5-8d7f-4c7b-9ab9-153219e8fb35",
+  "form_entry_id": "7c654b57-b9c0-44fd-876c-a0c3aa5b37ba",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png": "assets/1-IEL_Badges__22_.png",
+    "public/22c89dd-IEL Badges (22).png": "assets/1-IEL_Badges__22_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/meagan-christel\" class=\"underline text-blue-600\">Meagan Christel</a></div><div><b>Badge:</b> <a href=\"/badge/88bca5e5-8d7f-4c7b-9ab9-153219e8fb35\" class=\"underline text-blue-600\">Platform Specialist</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>Different platforms serve different roles in an advocacy ecosystem:</p><p>X (Twitter): Policy conversation and real-time engagement</p><p>LinkedIn: Professional analysis and policy leadership</p><p>Facebook: Community mobilization and storytelling</p><p>Instagram: Visual advocacy and awareness</p><p>YouTube: Deep explanations and educational content</p><p>TikTok: Short-form awareness and youth engagement</p><p></p><p>Effective advocacy strategies often combine multiple platforms to reach different audiences—from policymakers and researchers to families and community members.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

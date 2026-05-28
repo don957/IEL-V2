@@ -1,0 +1,20 @@
+{
+  "id": "c2f297f8-0d3c-4102-a6eb-4662e3cba24d",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-23T23:35:26.373611Z",
+  "updated_at": "2026-02-23T23:45:11.050846Z",
+  "doc_id": null,
+  "user_id": "08ba98ad-ffcf-4f95-98e5-a8c04435c6ad",
+  "badge_id": "88bca5e5-8d7f-4c7b-9ab9-153219e8fb35",
+  "form_entry_id": "89405c19-0f5c-4da5-886c-b3f1d922c61b",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png": "assets/1-IEL_Badges__22_.png",
+    "public/22c89dd-IEL Badges (22).png": "assets/1-IEL_Badges__22_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/mytzy-rodriguez-kufner-6\" class=\"underline text-blue-600\">Mytzy Rodriguez-Kufner</a></div><div><b>Badge:</b> <a href=\"/badge/88bca5e5-8d7f-4c7b-9ab9-153219e8fb35\" class=\"underline text-blue-600\">Platform Specialist</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>Social media has been something I have been trying to understand the formula for some time.  Sometimes there is none.  People become relatable and a persona is born.  Authenticiy is important when creating a persona, because in an age where there are phones everywhere it is important to be real.  So, creating this brand is important.  Keeping to the brand will be as important and one will have to follow it. For influencers, getting that formula right takes time, as will doing this for us as well when we are becoming a presence on social media.  I created a handout that I put in the other discussion thread on how to go about doing social media.  FOr an ultra shy person who does not like to post permanent videos on the web, this is one of those risky endeavors I still fight with myself with.  However, if done right, it can produce visibility to take you places. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

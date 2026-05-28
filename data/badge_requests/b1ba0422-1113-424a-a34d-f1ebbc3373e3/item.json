@@ -1,0 +1,20 @@
+{
+  "id": "b1ba0422-1113-424a-a34d-f1ebbc3373e3",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-16T03:18:16.439201Z",
+  "updated_at": "2026-02-16T07:35:58.455170Z",
+  "doc_id": null,
+  "user_id": "9ac4cc95-1619-4f11-b460-c41f71d25a25",
+  "badge_id": "bef11cc6-3c2b-435f-a893-97df9d17ab2a",
+  "form_entry_id": "135999d9-0a63-42f5-be05-bcbd7d3c727b",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/1605398-IEL%20Badges%20%289%29.png": "assets/1-IEL_Badges__9_.png",
+    "public/1605398-IEL Badges (9).png": "assets/1-IEL_Badges__9_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/1605398-IEL%20Badges%20%289%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/abigail-baker\" class=\"underline text-blue-600\">Abigail Baker</a></div><div><b>Badge:</b> <a href=\"/badge/bef11cc6-3c2b-435f-a893-97df9d17ab2a\" class=\"underline text-blue-600\">Problem Solver</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contribution here!:</div><div class=\"flex flex-col gap-2\"><p>Some challenges of building coalitions include the need for funding, as well as shifting goals and priorities of coalition members in such a way that not everyone is consistently in alignment. In terms of the need for funding, networking, fundraising, and applying for applicable grants can mitigate the financial costs of coalition work. In terms of coalition members shifting priorities, creating a culture within the coalition of open dialogue and general support is important. The culture of the coalition is ideally mission-driven, and so therefore, even if coalition members might disagree about how to achieve the mission, the mission itself is the goal of the work, as opposed to any particular stakeholder&#39;s personal agenda or interests. To create this culture, it is essential for the coalition to organize opportunities for coalition members to spend time together, bond, and build trust. It is also important to celebrate all wins, even seemingly small ones, to create momentum and a positive (not defeatist) attitude. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

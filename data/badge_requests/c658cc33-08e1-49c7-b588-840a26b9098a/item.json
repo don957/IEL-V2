@@ -1,0 +1,20 @@
+{
+  "id": "c658cc33-08e1-49c7-b588-840a26b9098a",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-14T01:43:06.071586Z",
+  "updated_at": "2025-08-14T18:35:04.022051Z",
+  "doc_id": null,
+  "user_id": "55128900-ae89-44ef-908a-5ac51867de19",
+  "badge_id": "34de5ef1-fbbb-41c9-bb49-bd92ab6bd16c",
+  "form_entry_id": "d4d9b5d0-9118-49e1-ac49-80252c6d723b",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/0594e5a-IEL%20Badges%20%2814%29.png": "assets/1-IEL_Badges__14_.png",
+    "public/0594e5a-IEL Badges (14).png": "assets/1-IEL_Badges__14_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/0594e5a-IEL%20Badges%20%2814%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/lanisha-makle-ridley\" class=\"underline text-blue-600\">Lanisha Makle-Ridley</a></div><div><b>Badge:</b> <a href=\"/badge/34de5ef1-fbbb-41c9-bb49-bd92ab6bd16c\" class=\"underline text-blue-600\">Insightful Contributor</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>1. New data-driven strategies or techniques learned:</p><p>From this activity, I learned about the importance of storytelling with data, using data visualization to reach broader audiences, and applying real-time or localized data to make advocacy more timely and relevant.</p><p></p><p>2. Application of similar tactics in advocacy work – benefits and challenges:</p><p>Yes, I’ve used similar tactics like creating infographics from survey data and framing policy recommendations using evidence.</p><p></p><p>Benefits: Improved credibility, stronger engagement with stakeholders, and more persuasive messaging.</p><p></p><p>Challenges: Limited access to up-to-date or disaggregated data, difficulty simplifying complex data without losing accuracy, and resistance to data among some audiences.</p><p></p><p>3. Organizational, technological, or cultural factors to consider:</p><p></p><p>Organizational: Capacity to collect, analyze, and interpret data; availability of trained staff.</p><p></p><p>Technological: Tools for data analysis and visualization (e.g., Tableau, Excel, GIS tools).</p><p></p><p>Cultural: Internal openness to evidence-based practices; external audience trust in data; inclusivity in data interpretation.</p><p></p><p>4. Tailoring data strategies to fit specific advocacy needs:</p><p>To adapt strategies effectively:</p><p></p><p>Focus on accessible tools (e.g., mobile-friendly surveys or free visualization platforms).</p><p></p><p>Use community-based participatory data collection to ensure relevance and local trust.</p><p></p><p>Prioritize data storytelling that resonates with target audiences&#39; values and lived experiences.</p><p></p><p>Choose scalable tactics, like using small pilot studies or case examples where large-scale data isn’t feasible.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

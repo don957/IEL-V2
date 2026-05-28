@@ -1,0 +1,20 @@
+{
+  "id": "7b9f24dc-2dbe-4660-9b5d-65bbf2f60078",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-16T06:34:21.577042Z",
+  "updated_at": "2026-02-16T07:32:26.834300Z",
+  "doc_id": null,
+  "user_id": "f3aa6ce0-f55a-4da2-b9d3-a12e756ae2ba",
+  "badge_id": "3d05231d-97d8-414e-8d65-087456626644",
+  "form_entry_id": "ae642a7d-a708-4dd4-8815-44b4aab88e87",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/dd38278-IEL%20Badges%20%288%29.png": "assets/1-IEL_Badges__8_.png",
+    "public/dd38278-IEL Badges (8).png": "assets/1-IEL_Badges__8_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/dd38278-IEL%20Badges%20%288%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/carley-taronji\" class=\"underline text-blue-600\">Carley Taronji</a></div><div><b>Badge:</b> <a href=\"/badge/3d05231d-97d8-414e-8d65-087456626644\" class=\"underline text-blue-600\">Knowledge Builder</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contributions here!:</div><div class=\"flex flex-col gap-2\"><p>This module pushed me to think more critically about the assumptions I&#39;ve held about coalition and advocacy work, particularly around who gets meaningfully invited to the table and plays a role in real decision-making and what it actually means to center diverse voices versus simply including them. I am aiming to bridge the conceptual frameworks from the readings, resources, and activities with the real, on-the-ground tensions in the day-to-day work. I found the discussion thread to be very translatable in this sense - people building on each others&#39; ideas, naming honest challenges, and bringing their unique contexts and perspectives to deepen everyone&#39;s understanding. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

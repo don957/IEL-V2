@@ -1,0 +1,20 @@
+{
+  "id": "3b2616a4-6335-43df-a559-1093c6ebd0bc",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-06T02:52:12.621277Z",
+  "updated_at": "2025-08-06T19:18:41.188633Z",
+  "doc_id": null,
+  "user_id": "b43df84a-6fae-4aff-b611-75c7b7c48653",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "14297ff6-d75a-4253-a793-3ba5e88208c6",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/courtney-gibbs\" class=\"underline text-blue-600\">Courtney Gibbs</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your learnings here!:</div><div class=\"flex flex-col gap-2\"><p>Before completing this module, I had some familiarity with grassroots movements through my work with the Obama campaign; however, this module helped me reflect on the power of community and the importance of mobilizing resources to support my school. The concept of social transformation particularly resonated with me, as it emphasizes that change truly begins at the grassroots level and requires a shift in mindsets to be effective. I know that there are more opportunities for me to establish relationships with grassroots organizations, and I am inspired to walk through the neighborhood of my school community to do outreach and meet new organizations. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

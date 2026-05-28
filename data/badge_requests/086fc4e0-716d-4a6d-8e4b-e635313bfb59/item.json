@@ -1,0 +1,20 @@
+{
+  "id": "086fc4e0-716d-4a6d-8e4b-e635313bfb59",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-21T20:48:45.034856Z",
+  "updated_at": "2026-02-22T00:12:05.293335Z",
+  "doc_id": null,
+  "user_id": "0265ab40-02c1-4304-bb9c-e97fcbb275ae",
+  "badge_id": "3d05231d-97d8-414e-8d65-087456626644",
+  "form_entry_id": "0a7ac0cf-a2ff-4830-86b6-9a230238ddaa",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/dd38278-IEL%20Badges%20%288%29.png": "assets/1-IEL_Badges__8_.png",
+    "public/dd38278-IEL Badges (8).png": "assets/1-IEL_Badges__8_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/dd38278-IEL%20Badges%20%288%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/emony\" class=\"underline text-blue-600\">Emony</a></div><div><b>Badge:</b> <a href=\"/badge/3d05231d-97d8-414e-8d65-087456626644\" class=\"underline text-blue-600\">Knowledge Builder</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contributions here!:</div><div class=\"flex flex-col gap-2\"><p>Education policies always directly impact schools for young people. I believe that youth should be a part of every process, and there is a way for them to contribute and participate. The way I have been able to put this into practice is by running a paid summer program for 6th-8th-grade students. During this program over the last 5 years, I have taught advocacy skills. I created the curriculum by using community resources, my own expertise, and CPS&#39;s civic engagement and student voice committee curricula.  In week one, we focus on introductions; students take the week to let their peers know who they are through icebreakers and skill mapping. Week 2, we talk through what they do and do not know. During this time, we do some basic foundational work and definitions of terms. Week 3, we focus on the history of youth advocacy and civic engagement. Week 4, they can spend the week making connections to their own experiences, talking through what they think is an issue that needs to be addressed in the community and in the school. Week 5, they start to get specific with what they want to address and how they want to address it. Week 6, learning to identify stakeholders, resources, and connections they need to address their issue. Week 7-8, they are perfecting their plan and putting together a presentation to present as a final project. This ofc is not my detailed plans, but this level of intense and intentional youth work is necessary to meaningfully add youth voice to larger advocacy work. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

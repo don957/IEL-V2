@@ -1,0 +1,20 @@
+{
+  "id": "c0996ce6-9ad8-4dbe-8583-e1f24791a96c",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-14T20:33:35.727507Z",
+  "updated_at": "2025-08-15T16:54:59.072081Z",
+  "doc_id": null,
+  "user_id": "b2fb43fc-49bd-47f0-af60-c998fbf19fc9",
+  "badge_id": "88bca5e5-8d7f-4c7b-9ab9-153219e8fb35",
+  "form_entry_id": "451daf6f-da8b-4515-a241-3a370f6b5186",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png": "assets/1-IEL_Badges__22_.png",
+    "public/22c89dd-IEL Badges (22).png": "assets/1-IEL_Badges__22_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/22c89dd-IEL%20Badges%20%2822%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/barbara-boone\" class=\"underline text-blue-600\">Barbara Boone</a></div><div><b>Badge:</b> <a href=\"/badge/88bca5e5-8d7f-4c7b-9ab9-153219e8fb35\" class=\"underline text-blue-600\">Platform Specialist</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>How does platform selection affect the overall social media strategy for advocacy?</p><p>Platform selection affects who you are able to reach and how you are able to engage with them.</p><p>Although I don’t have personal experience - my understanding is that each platform has different user groups (e.g., TikTok may attract a younger crowd, while LinkedIn is more professional).</p><p>The platforms also have different modalities for reaching the users - Instagram and TikTok use short video clips and visuals, Twitter/X uses a more concise text, and Facebook supports longer posts and community groups.</p><p>Choosing the wrong platform for your targeted audience can waste time and resources</p><p></p><p>What are the most critical factors to consider when developing a content calendar and engagement plan?</p><p>You need to have a clear objective. What’s the campaign’s core purpose (e.g., policy change, community mobilization, awareness)?</p><p>Be sure to set the frequency of posts to something you can maintain over time</p><p>I think it’s important to blend educational posts, calls-to-action, personal stories, visuals, and relevant news updates.</p><p>Include important dates - like legislative sessions, hearings, awareness days, and campaign milestones.</p><p></p><p></p><p>How do you tailor your content and messaging to align with the strengths of each platform?</p><p>This is a really good question and one that I’m not as familiar with. I can’t wait to see how everyone else responds.</p><p>My guess would be to follow the modalities for the different platforms. If you are new to a platform - it might help to review other posts to see how it’s done. So for example: </p><p>With Twitter/X - you might use short updates and links to other things - like petitions or news.</p><p>With Instagram - you might use short videos of your message - maybe sharing short stories from the community</p><p>With LinkedIn - you might share leadership posts, more in-depth articles, and policy briefs</p><p></p><p></p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

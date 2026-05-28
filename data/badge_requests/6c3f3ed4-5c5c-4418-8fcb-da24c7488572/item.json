@@ -1,0 +1,20 @@
+{
+  "id": "6c3f3ed4-5c5c-4418-8fcb-da24c7488572",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-04T17:03:35.990293Z",
+  "updated_at": "2025-08-05T16:23:18.733445Z",
+  "doc_id": null,
+  "user_id": "b9cc7e54-82d8-4b88-a3fe-dbdb23ee1ac2",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "b8279e37-07c9-41f8-9e1c-e0cc8c691fdf",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/melanie-maestas\" class=\"underline text-blue-600\">Melanie Maestas</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Documentation:</div><div class=\"flex flex-col gap-2\"><p>How do these resources contribute to our understanding of grassroots movements?</p><p>These resources contribute by fostering a collective understanding of how real change starts from the bottom up. They help us see that grassroots movements are built on shared values, trust, and community ownership. By examining case studies, tools, and examples, we learn how collaboration, local leadership, and cultural relevance drive long-lasting impact. They also highlight the power of storytelling, advocacy, and organizing around common goals, especially when traditional systems have left certain groups unheard or underserved.</p><p></p><p>How could these tools or strategies be applied to organizing within your own community or school?</p><p>These tools and strategies can be applied by providing everyone—students, parents, educators, and community members—with a meaningful voice to challenge and change the system. For example:</p><p>Hosting listening sessions to elevate community concerns.</p><p>Creating student or family leadership councils.</p><p>Using culturally relevant practices to build relationships and trust.</p><p>Training emerging leaders in organizing and advocacy.</p><p>By doing so, we move from “doing for” the community to “doing with” the community, which shifts power and builds ownership of the solutions.</p><p></p><p>What are the strengths and limitations of the shared resources in terms of practical application?</p><p>Strengths:</p><p>Equity of Voice: These resources emphasize the importance of including all voices, particularly those who are often left out of decision-making. This creates more inclusive and effective outcomes.</p><p>Adaptability: Many tools can be tailored to fit specific school or community contexts.</p><p>Capacity Building: They provide strategies that help build leadership skills and strengthen community networks.</p><p>Empowerment: Resources often focus on developing local leadership and self-advocacy rather than relying on outside experts.</p><p></p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

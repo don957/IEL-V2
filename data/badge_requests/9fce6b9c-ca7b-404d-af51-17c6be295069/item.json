@@ -1,0 +1,20 @@
+{
+  "id": "9fce6b9c-ca7b-404d-af51-17c6be295069",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-16T17:01:55.970927Z",
+  "updated_at": "2026-02-16T18:51:03.702652Z",
+  "doc_id": null,
+  "user_id": "880808ee-9df1-4054-a69a-ed44db948667",
+  "badge_id": "3d05231d-97d8-414e-8d65-087456626644",
+  "form_entry_id": "4eddae9f-8674-4a0c-8dcc-18409153da61",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/dd38278-IEL%20Badges%20%288%29.png": "assets/1-IEL_Badges__8_.png",
+    "public/dd38278-IEL Badges (8).png": "assets/1-IEL_Badges__8_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/dd38278-IEL%20Badges%20%288%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/dorcas-anima-donkor\" class=\"underline text-blue-600\">Dorcas Anima Donkor</a></div><div><b>Badge:</b> <a href=\"/badge/3d05231d-97d8-414e-8d65-087456626644\" class=\"underline text-blue-600\">Knowledge Builder</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contributions here!:</div><div class=\"flex flex-col gap-2\"><p>What new insights did you gain from seeing how different concepts connect?</p><p>It is compelling to see how interconnected these elements are. For example, building a sustainable network requires more than holding consistent meetings; it depends on a clearly coordinated values agenda rooted in a shared mission and collective leadership. When purpose and leadership are aligned, collaboration becomes more intentional, effective, and enduring.</p><p></p><p>How can you apply these concepts and connections in your own advocacy networks?</p><p>The first step is conducting a needs assessment to identify the group’s priorities and intentionally invite additional voices, such as students and families, into the network. These are the individuals most directly affected by our work, and their perspectives are essential to shaping meaningful solutions. Another important practice is celebrating small wins, which helps build momentum, strengthen relationships, and reinforce shared commitment to the work.</p><p>What challenges might arise in maintaining effective collaborative advocacy networks?</p><p>Some of the challenges that may arise are the time and effort needed to make it work. Being unorganized is not an option; intentionality is essential in making everything work. Another challenge may be the funds to move some of our efforts forward.</p><p>How can you ensure diverse voices are meaningfully integrated into policy-making processes?</p><p>Clearly communicating how stakeholders&#39; inputs are utilized, providing a way for everyone to provide feedback, and celebrating individuals/groups when their contributions work. Sharing leadership, rotating facilitation roles, and elevating lived experience alongside professional expertise signal that all perspectives matter. When people see their voices reflected in outcomes, trust grows, collaboration deepens, and the network becomes stronger and more equitable.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

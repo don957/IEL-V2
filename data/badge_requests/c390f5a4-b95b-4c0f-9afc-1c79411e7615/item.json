@@ -1,0 +1,20 @@
+{
+  "id": "c390f5a4-b95b-4c0f-9afc-1c79411e7615",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-07-16T13:30:02.762547Z",
+  "updated_at": "2025-08-11T03:19:57.494826Z",
+  "doc_id": null,
+  "user_id": "57bc64ce-3eee-4ade-b3fc-d48f176cc6b0",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "900f3a8a-c3ce-46a5-b0cf-031a86e071f2",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/brooke-battle\" class=\"underline text-blue-600\">Brooke Battle</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your learnings here!:</div><div class=\"flex flex-col gap-2\"><p>This module on understanding grassroots strategy emphasized the importance of community-driven advocacy in creating lasting social and policy change. I learned that grassroots efforts center the voices and power of those most affected by issues, relying on local knowledge, collective action, and authentic relationships. The module showed me how organizing at the grassroots level can build momentum, hold decision-makers accountable, and amplify marginalized perspectives. My key takeaway is that effective grassroots strategy is about empowering communities to lead and shape the advocacy process, making change more inclusive and sustainable.</p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

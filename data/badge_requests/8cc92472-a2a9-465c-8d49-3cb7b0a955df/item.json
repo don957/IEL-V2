@@ -1,0 +1,20 @@
+{
+  "id": "8cc92472-a2a9-465c-8d49-3cb7b0a955df",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-08-10T21:00:57.308247Z",
+  "updated_at": "2025-08-11T19:55:52.585574Z",
+  "doc_id": null,
+  "user_id": "c70ff365-8820-4a16-a9d2-0fbd1ba0943b",
+  "badge_id": "322b2d75-9c09-438a-9e07-26a5421ba02b",
+  "form_entry_id": "6987a990-f0d4-453b-ae26-2296537efed9",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/315cec2-IEL%20Badges%20%2810%29.png": "assets/1-IEL_Badges__10_.png",
+    "public/315cec2-IEL Badges (10).png": "assets/1-IEL_Badges__10_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/315cec2-IEL%20Badges%20%2810%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/robert-popik\" class=\"underline text-blue-600\">Robert Popik</a></div><div><b>Badge:</b> <a href=\"/badge/322b2d75-9c09-438a-9e07-26a5421ba02b\" class=\"underline text-blue-600\">Connector</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your learnings here!:</div><div class=\"flex flex-col gap-2\"><p>This module has not only offered some helpful background on grassroots movements but it also has offered a reflective entry point into the intersectionality of policy and practice as I begin to reframe how I think about my own work as a Community School Director. </p><p></p><p>For me, grassroots movements are fundamentally democratic. They are for the people, by the people. </p><p>The outcome of a grassroots movement is the empowerment of the voice of a person or group of people. The input? Listening. Often, as leaders with dynamic plans and visions for our communities, we get caught in thinking that we have all of the answers and/or that we need to find all of the answers before constructing a theory of change. But in reality, the role of leadership within a grassroots movement is about listening to people. I think this focus on listening is a foundational point when conceptualizing any grassroots movement and it is one that I will continue to build upon in this program. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}

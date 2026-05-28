@@ -1,0 +1,20 @@
+{
+  "id": "7aa48f4d-405c-4e76-a9ac-3d13026adedc",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2026-02-16T23:38:43.477176Z",
+  "updated_at": "2026-02-17T02:20:42.640738Z",
+  "doc_id": null,
+  "user_id": "08ba98ad-ffcf-4f95-98e5-a8c04435c6ad",
+  "badge_id": "3d05231d-97d8-414e-8d65-087456626644",
+  "form_entry_id": "695c5a94-12aa-4b79-a713-77bf886719bf",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/dd38278-IEL%20Badges%20%288%29.png": "assets/1-IEL_Badges__8_.png",
+    "public/dd38278-IEL Badges (8).png": "assets/1-IEL_Badges__8_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/dd38278-IEL%20Badges%20%288%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/mytzy-rodriguez-kufner-6\" class=\"underline text-blue-600\">Mytzy Rodriguez-Kufner</a></div><div><b>Badge:</b> <a href=\"/badge/3d05231d-97d8-414e-8d65-087456626644\" class=\"underline text-blue-600\">Knowledge Builder</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Share your contributions here!:</div><div class=\"flex flex-col gap-2\"><p>As I think about how our grant was discontinued and how to keep the programs going at the two school districts we are working with, it is crucial to think that we can sustain these programs, even when the school districts are focused on the money, we are focused on the mindset and framework of the Essentials to Community school transformation.  So, in beginning to think about how to advocate for more funding for our two little districts in Lake County, Illinois, I put together a tool kit that may help me communicate with my constituents.  Please see attached under documents.  NO where to upload, I will add it in the comments area for this module. </p></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "53d5959e-7732-4198-9b8d-4de259517def"
+}
